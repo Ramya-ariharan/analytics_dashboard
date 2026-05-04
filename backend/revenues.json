@@ -1,0 +1,8002 @@
+[
+  {
+    "branch_id": 7,
+    "category": "Groceries",
+    "brand": "Tata",
+    "dealer": "ABC Traders",
+    "amount": 50240.72,
+    "transaction_date": "2026-03-30"
+  },
+  {
+    "branch_id": 13,
+    "category": "Clothing",
+    "brand": "H&M",
+    "dealer": "ElectroWorld",
+    "amount": 80719.67,
+    "transaction_date": "2026-02-09"
+  },
+  {
+    "branch_id": 7,
+    "category": "Furniture",
+    "brand": "Ikea",
+    "dealer": "SuperMart",
+    "amount": 46327.28,
+    "transaction_date": "2026-03-13"
+  },
+  {
+    "branch_id": 11,
+    "category": "Furniture",
+    "brand": "Pepperfry",
+    "dealer": "TechStore",
+    "amount": 49571.4,
+    "transaction_date": "2026-01-23"
+  },
+  {
+    "branch_id": 7,
+    "category": "Electronics",
+    "brand": "Apple",
+    "dealer": "XYZ Distributors",
+    "amount": 76185.3,
+    "transaction_date": "2026-01-27"
+  },
+  {
+    "branch_id": 11,
+    "category": "Clothing",
+    "brand": "H&M",
+    "dealer": "ABC Traders",
+    "amount": 73408.77,
+    "transaction_date": "2026-03-10"
+  },
+  {
+    "branch_id": 7,
+    "category": "Electronics",
+    "brand": "Dell",
+    "dealer": "FashionHub",
+    "amount": 65339.15,
+    "transaction_date": "2026-03-26"
+  },
+  {
+    "branch_id": 12,
+    "category": "Electronics",
+    "brand": "Apple",
+    "dealer": "TechStore",
+    "amount": 91090.05,
+    "transaction_date": "2026-02-05"
+  },
+  {
+    "branch_id": 12,
+    "category": "Groceries",
+    "brand": "Tata",
+    "dealer": "SuperMart",
+    "amount": 5638.5,
+    "transaction_date": "2026-01-29"
+  },
+  {
+    "branch_id": 12,
+    "category": "Electronics",
+    "brand": "LG",
+    "dealer": "XYZ Distributors",
+    "amount": 48731.45,
+    "transaction_date": "2026-03-14"
+  },
+  {
+    "branch_id": 13,
+    "category": "Clothing",
+    "brand": "Zara",
+    "dealer": "ABC Traders",
+    "amount": 84188.34,
+    "transaction_date": "2026-01-17"
+  },
+  {
+    "branch_id": 13,
+    "category": "Groceries",
+    "brand": "Aashirvaad",
+    "dealer": "TechStore",
+    "amount": 9636.46,
+    "transaction_date": "2026-01-13"
+  },
+  {
+    "branch_id": 12,
+    "category": "Electronics",
+    "brand": "Apple",
+    "dealer": "SuperMart",
+    "amount": 80914.01,
+    "transaction_date": "2026-01-18"
+  },
+  {
+    "branch_id": 13,
+    "category": "Electronics",
+    "brand": "Sony",
+    "dealer": "DailyNeeds",
+    "amount": 66504.89,
+    "transaction_date": "2026-03-08"
+  },
+  {
+    "branch_id": 13,
+    "category": "Electronics",
+    "brand": "LG",
+    "dealer": "ElectroWorld",
+    "amount": 60259.8,
+    "transaction_date": "2026-01-19"
+  },
+  {
+    "branch_id": 12,
+    "category": "Furniture",
+    "brand": "UrbanLadder",
+    "dealer": "FashionHub",
+    "amount": 69585.0,
+    "transaction_date": "2026-03-05"
+  },
+  {
+    "branch_id": 12,
+    "category": "Groceries",
+    "brand": "Aashirvaad",
+    "dealer": "SuperMart",
+    "amount": 35003.98,
+    "transaction_date": "2026-01-03"
+  },
+  {
+    "branch_id": 12,
+    "category": "Clothing",
+    "brand": "Zara",
+    "dealer": "ABC Traders",
+    "amount": 10832.48,
+    "transaction_date": "2026-02-09"
+  },
+  {
+    "branch_id": 11,
+    "category": "Clothing",
+    "brand": "Levis",
+    "dealer": "DailyNeeds",
+    "amount": 28963.18,
+    "transaction_date": "2026-01-27"
+  },
+  {
+    "branch_id": 7,
+    "category": "Groceries",
+    "brand": "Tata",
+    "dealer": "ElectroWorld",
+    "amount": 35240.56,
+    "transaction_date": "2026-03-27"
+  },
+  {
+    "branch_id": 10,
+    "category": "Clothing",
+    "brand": "Levis",
+    "dealer": "FashionHub",
+    "amount": 37739.1,
+    "transaction_date": "2026-02-03"
+  },
+  {
+    "branch_id": 13,
+    "category": "Furniture",
+    "brand": "Ikea",
+    "dealer": "XYZ Distributors",
+    "amount": 6291.62,
+    "transaction_date": "2026-03-17"
+  },
+  {
+    "branch_id": 10,
+    "category": "Groceries",
+    "brand": "Aashirvaad",
+    "dealer": "XYZ Distributors",
+    "amount": 64240.84,
+    "transaction_date": "2026-02-15"
+  },
+  {
+    "branch_id": 12,
+    "category": "Groceries",
+    "brand": "Tata",
+    "dealer": "HomeNeeds",
+    "amount": 36200.05,
+    "transaction_date": "2026-01-19"
+  },
+  {
+    "branch_id": 11,
+    "category": "Furniture",
+    "brand": "UrbanLadder",
+    "dealer": "FashionHub",
+    "amount": 28942.81,
+    "transaction_date": "2026-03-09"
+  },
+  {
+    "branch_id": 7,
+    "category": "Groceries",
+    "brand": "Aashirvaad",
+    "dealer": "SuperMart",
+    "amount": 35764.01,
+    "transaction_date": "2026-03-07"
+  },
+  {
+    "branch_id": 7,
+    "category": "Groceries",
+    "brand": "Aashirvaad",
+    "dealer": "SuperMart",
+    "amount": 36990.42,
+    "transaction_date": "2026-03-14"
+  },
+  {
+    "branch_id": 8,
+    "category": "Clothing",
+    "brand": "H&M",
+    "dealer": "ElectroWorld",
+    "amount": 42852.14,
+    "transaction_date": "2026-02-10"
+  },
+  {
+    "branch_id": 9,
+    "category": "Furniture",
+    "brand": "Pepperfry",
+    "dealer": "HomeNeeds",
+    "amount": 83462.86,
+    "transaction_date": "2026-03-03"
+  },
+  {
+    "branch_id": 13,
+    "category": "Groceries",
+    "brand": "Aashirvaad",
+    "dealer": "ElectroWorld",
+    "amount": 53049.24,
+    "transaction_date": "2026-02-25"
+  },
+  {
+    "branch_id": 8,
+    "category": "Clothing",
+    "brand": "Levis",
+    "dealer": "DailyNeeds",
+    "amount": 46948.69,
+    "transaction_date": "2026-03-18"
+  },
+  {
+    "branch_id": 9,
+    "category": "Electronics",
+    "brand": "OnePlus",
+    "dealer": "FashionHub",
+    "amount": 29257.24,
+    "transaction_date": "2026-01-06"
+  },
+  {
+    "branch_id": 11,
+    "category": "Clothing",
+    "brand": "Zara",
+    "dealer": "FashionHub",
+    "amount": 45628.42,
+    "transaction_date": "2026-01-25"
+  },
+  {
+    "branch_id": 7,
+    "category": "Electronics",
+    "brand": "OnePlus",
+    "dealer": "DailyNeeds",
+    "amount": 91672.65,
+    "transaction_date": "2026-01-25"
+  },
+  {
+    "branch_id": 13,
+    "category": "Furniture",
+    "brand": "UrbanLadder",
+    "dealer": "ABC Traders",
+    "amount": 46384.6,
+    "transaction_date": "2026-03-09"
+  },
+  {
+    "branch_id": 9,
+    "category": "Furniture",
+    "brand": "Ikea",
+    "dealer": "ABC Traders",
+    "amount": 89484.06,
+    "transaction_date": "2026-02-12"
+  },
+  {
+    "branch_id": 13,
+    "category": "Furniture",
+    "brand": "Pepperfry",
+    "dealer": "ElectroWorld",
+    "amount": 63121.67,
+    "transaction_date": "2026-02-25"
+  },
+  {
+    "branch_id": 7,
+    "category": "Clothing",
+    "brand": "Levis",
+    "dealer": "ABC Traders",
+    "amount": 26159.02,
+    "transaction_date": "2026-01-19"
+  },
+  {
+    "branch_id": 11,
+    "category": "Electronics",
+    "brand": "Apple",
+    "dealer": "HomeNeeds",
+    "amount": 69478.32,
+    "transaction_date": "2026-01-14"
+  },
+  {
+    "branch_id": 11,
+    "category": "Clothing",
+    "brand": "H&M",
+    "dealer": "TechStore",
+    "amount": 19912.11,
+    "transaction_date": "2026-02-14"
+  },
+  {
+    "branch_id": 12,
+    "category": "Clothing",
+    "brand": "Levis",
+    "dealer": "TechStore",
+    "amount": 76656.76,
+    "transaction_date": "2026-03-20"
+  },
+  {
+    "branch_id": 8,
+    "category": "Furniture",
+    "brand": "UrbanLadder",
+    "dealer": "HomeNeeds",
+    "amount": 70099.0,
+    "transaction_date": "2026-02-11"
+  },
+  {
+    "branch_id": 10,
+    "category": "Clothing",
+    "brand": "H&M",
+    "dealer": "HomeNeeds",
+    "amount": 12441.46,
+    "transaction_date": "2026-02-01"
+  },
+  {
+    "branch_id": 11,
+    "category": "Groceries",
+    "brand": "Aashirvaad",
+    "dealer": "HomeNeeds",
+    "amount": 72987.66,
+    "transaction_date": "2026-02-13"
+  },
+  {
+    "branch_id": 8,
+    "category": "Clothing",
+    "brand": "H&M",
+    "dealer": "XYZ Distributors",
+    "amount": 31056.98,
+    "transaction_date": "2026-02-12"
+  },
+  {
+    "branch_id": 8,
+    "category": "Electronics",
+    "brand": "Apple",
+    "dealer": "SuperMart",
+    "amount": 36571.38,
+    "transaction_date": "2026-02-14"
+  },
+  {
+    "branch_id": 12,
+    "category": "Furniture",
+    "brand": "Pepperfry",
+    "dealer": "FashionHub",
+    "amount": 32159.55,
+    "transaction_date": "2026-01-02"
+  },
+  {
+    "branch_id": 11,
+    "category": "Clothing",
+    "brand": "Zara",
+    "dealer": "TechStore",
+    "amount": 64048.67,
+    "transaction_date": "2026-03-07"
+  },
+  {
+    "branch_id": 7,
+    "category": "Electronics",
+    "brand": "LG",
+    "dealer": "SuperMart",
+    "amount": 51641.1,
+    "transaction_date": "2026-02-07"
+  },
+  {
+    "branch_id": 7,
+    "category": "Furniture",
+    "brand": "Pepperfry",
+    "dealer": "FashionHub",
+    "amount": 71764.53,
+    "transaction_date": "2026-03-29"
+  },
+  {
+    "branch_id": 11,
+    "category": "Electronics",
+    "brand": "Samsung",
+    "dealer": "SuperMart",
+    "amount": 41065.74,
+    "transaction_date": "2026-02-07"
+  },
+  {
+    "branch_id": 11,
+    "category": "Groceries",
+    "brand": "Tata",
+    "dealer": "ABC Traders",
+    "amount": 98059.04,
+    "transaction_date": "2026-03-24"
+  },
+  {
+    "branch_id": 9,
+    "category": "Electronics",
+    "brand": "Dell",
+    "dealer": "DailyNeeds",
+    "amount": 93711.84,
+    "transaction_date": "2026-03-23"
+  },
+  {
+    "branch_id": 7,
+    "category": "Furniture",
+    "brand": "UrbanLadder",
+    "dealer": "HomeNeeds",
+    "amount": 12925.7,
+    "transaction_date": "2026-01-03"
+  },
+  {
+    "branch_id": 8,
+    "category": "Electronics",
+    "brand": "Samsung",
+    "dealer": "ABC Traders",
+    "amount": 87008.89,
+    "transaction_date": "2026-01-19"
+  },
+  {
+    "branch_id": 7,
+    "category": "Clothing",
+    "brand": "H&M",
+    "dealer": "DailyNeeds",
+    "amount": 76166.13,
+    "transaction_date": "2026-03-24"
+  },
+  {
+    "branch_id": 7,
+    "category": "Furniture",
+    "brand": "Pepperfry",
+    "dealer": "HomeNeeds",
+    "amount": 28309.75,
+    "transaction_date": "2026-03-13"
+  },
+  {
+    "branch_id": 12,
+    "category": "Groceries",
+    "brand": "Tata",
+    "dealer": "FashionHub",
+    "amount": 72494.86,
+    "transaction_date": "2026-03-24"
+  },
+  {
+    "branch_id": 10,
+    "category": "Electronics",
+    "brand": "Sony",
+    "dealer": "SuperMart",
+    "amount": 78110.99,
+    "transaction_date": "2026-02-26"
+  },
+  {
+    "branch_id": 7,
+    "category": "Clothing",
+    "brand": "Zara",
+    "dealer": "HomeNeeds",
+    "amount": 41390.41,
+    "transaction_date": "2026-02-10"
+  },
+  {
+    "branch_id": 9,
+    "category": "Groceries",
+    "brand": "Tata",
+    "dealer": "HomeNeeds",
+    "amount": 67163.72,
+    "transaction_date": "2026-03-16"
+  },
+  {
+    "branch_id": 7,
+    "category": "Clothing",
+    "brand": "H&M",
+    "dealer": "HomeNeeds",
+    "amount": 51267.9,
+    "transaction_date": "2026-03-29"
+  },
+  {
+    "branch_id": 7,
+    "category": "Groceries",
+    "brand": "Aashirvaad",
+    "dealer": "FashionHub",
+    "amount": 50356.64,
+    "transaction_date": "2026-02-27"
+  },
+  {
+    "branch_id": 9,
+    "category": "Groceries",
+    "brand": "Aashirvaad",
+    "dealer": "ElectroWorld",
+    "amount": 26607.59,
+    "transaction_date": "2026-02-19"
+  },
+  {
+    "branch_id": 10,
+    "category": "Groceries",
+    "brand": "Aashirvaad",
+    "dealer": "ElectroWorld",
+    "amount": 59354.66,
+    "transaction_date": "2026-01-06"
+  },
+  {
+    "branch_id": 9,
+    "category": "Electronics",
+    "brand": "LG",
+    "dealer": "DailyNeeds",
+    "amount": 75176.5,
+    "transaction_date": "2026-02-01"
+  },
+  {
+    "branch_id": 12,
+    "category": "Clothing",
+    "brand": "Zara",
+    "dealer": "FashionHub",
+    "amount": 34955.82,
+    "transaction_date": "2026-01-29"
+  },
+  {
+    "branch_id": 9,
+    "category": "Groceries",
+    "brand": "Tata",
+    "dealer": "TechStore",
+    "amount": 11889.95,
+    "transaction_date": "2026-03-04"
+  },
+  {
+    "branch_id": 8,
+    "category": "Electronics",
+    "brand": "Sony",
+    "dealer": "TechStore",
+    "amount": 39894.73,
+    "transaction_date": "2026-02-01"
+  },
+  {
+    "branch_id": 12,
+    "category": "Clothing",
+    "brand": "Levis",
+    "dealer": "TechStore",
+    "amount": 40396.02,
+    "transaction_date": "2026-01-27"
+  },
+  {
+    "branch_id": 11,
+    "category": "Furniture",
+    "brand": "Pepperfry",
+    "dealer": "ABC Traders",
+    "amount": 89565.49,
+    "transaction_date": "2026-02-14"
+  },
+  {
+    "branch_id": 10,
+    "category": "Electronics",
+    "brand": "Dell",
+    "dealer": "SuperMart",
+    "amount": 77696.15,
+    "transaction_date": "2026-03-30"
+  },
+  {
+    "branch_id": 9,
+    "category": "Electronics",
+    "brand": "Sony",
+    "dealer": "ABC Traders",
+    "amount": 80443.09,
+    "transaction_date": "2026-03-23"
+  },
+  {
+    "branch_id": 12,
+    "category": "Groceries",
+    "brand": "Aashirvaad",
+    "dealer": "XYZ Distributors",
+    "amount": 44722.48,
+    "transaction_date": "2026-01-13"
+  },
+  {
+    "branch_id": 10,
+    "category": "Groceries",
+    "brand": "Tata",
+    "dealer": "HomeNeeds",
+    "amount": 82502.94,
+    "transaction_date": "2026-02-23"
+  },
+  {
+    "branch_id": 12,
+    "category": "Electronics",
+    "brand": "OnePlus",
+    "dealer": "ABC Traders",
+    "amount": 37564.44,
+    "transaction_date": "2026-03-31"
+  },
+  {
+    "branch_id": 11,
+    "category": "Groceries",
+    "brand": "Aashirvaad",
+    "dealer": "FashionHub",
+    "amount": 89889.03,
+    "transaction_date": "2026-01-15"
+  },
+  {
+    "branch_id": 7,
+    "category": "Electronics",
+    "brand": "OnePlus",
+    "dealer": "HomeNeeds",
+    "amount": 64643.37,
+    "transaction_date": "2026-01-23"
+  },
+  {
+    "branch_id": 8,
+    "category": "Clothing",
+    "brand": "H&M",
+    "dealer": "HomeNeeds",
+    "amount": 51194.07,
+    "transaction_date": "2026-01-22"
+  },
+  {
+    "branch_id": 10,
+    "category": "Furniture",
+    "brand": "Ikea",
+    "dealer": "SuperMart",
+    "amount": 35693.14,
+    "transaction_date": "2026-01-06"
+  },
+  {
+    "branch_id": 9,
+    "category": "Clothing",
+    "brand": "Levis",
+    "dealer": "SuperMart",
+    "amount": 43728.4,
+    "transaction_date": "2026-01-07"
+  },
+  {
+    "branch_id": 8,
+    "category": "Groceries",
+    "brand": "Tata",
+    "dealer": "TechStore",
+    "amount": 31747.07,
+    "transaction_date": "2026-03-06"
+  },
+  {
+    "branch_id": 7,
+    "category": "Clothing",
+    "brand": "Zara",
+    "dealer": "TechStore",
+    "amount": 9582.93,
+    "transaction_date": "2026-02-15"
+  },
+  {
+    "branch_id": 11,
+    "category": "Clothing",
+    "brand": "Zara",
+    "dealer": "FashionHub",
+    "amount": 61928.62,
+    "transaction_date": "2026-01-01"
+  },
+  {
+    "branch_id": 9,
+    "category": "Clothing",
+    "brand": "H&M",
+    "dealer": "DailyNeeds",
+    "amount": 10631.32,
+    "transaction_date": "2026-01-27"
+  },
+  {
+    "branch_id": 13,
+    "category": "Electronics",
+    "brand": "LG",
+    "dealer": "XYZ Distributors",
+    "amount": 66320.04,
+    "transaction_date": "2026-03-28"
+  },
+  {
+    "branch_id": 9,
+    "category": "Furniture",
+    "brand": "Ikea",
+    "dealer": "TechStore",
+    "amount": 79969.87,
+    "transaction_date": "2026-03-04"
+  },
+  {
+    "branch_id": 9,
+    "category": "Furniture",
+    "brand": "Ikea",
+    "dealer": "DailyNeeds",
+    "amount": 15331.58,
+    "transaction_date": "2026-02-02"
+  },
+  {
+    "branch_id": 7,
+    "category": "Groceries",
+    "brand": "Tata",
+    "dealer": "FashionHub",
+    "amount": 32138.44,
+    "transaction_date": "2026-01-28"
+  },
+  {
+    "branch_id": 11,
+    "category": "Electronics",
+    "brand": "Sony",
+    "dealer": "XYZ Distributors",
+    "amount": 54874.87,
+    "transaction_date": "2026-02-26"
+  },
+  {
+    "branch_id": 12,
+    "category": "Groceries",
+    "brand": "Aashirvaad",
+    "dealer": "FashionHub",
+    "amount": 91370.09,
+    "transaction_date": "2026-02-11"
+  },
+  {
+    "branch_id": 10,
+    "category": "Groceries",
+    "brand": "Aashirvaad",
+    "dealer": "TechStore",
+    "amount": 7715.12,
+    "transaction_date": "2026-02-27"
+  },
+  {
+    "branch_id": 9,
+    "category": "Groceries",
+    "brand": "Tata",
+    "dealer": "TechStore",
+    "amount": 70742.61,
+    "transaction_date": "2026-01-25"
+  },
+  {
+    "branch_id": 7,
+    "category": "Clothing",
+    "brand": "Levis",
+    "dealer": "ElectroWorld",
+    "amount": 80165.19,
+    "transaction_date": "2026-02-24"
+  },
+  {
+    "branch_id": 9,
+    "category": "Clothing",
+    "brand": "Levis",
+    "dealer": "TechStore",
+    "amount": 31511.0,
+    "transaction_date": "2026-02-12"
+  },
+  {
+    "branch_id": 9,
+    "category": "Groceries",
+    "brand": "Tata",
+    "dealer": "SuperMart",
+    "amount": 72043.08,
+    "transaction_date": "2026-01-26"
+  },
+  {
+    "branch_id": 7,
+    "category": "Electronics",
+    "brand": "OnePlus",
+    "dealer": "ABC Traders",
+    "amount": 65489.1,
+    "transaction_date": "2026-01-03"
+  },
+  {
+    "branch_id": 11,
+    "category": "Clothing",
+    "brand": "H&M",
+    "dealer": "HomeNeeds",
+    "amount": 32497.3,
+    "transaction_date": "2026-02-06"
+  },
+  {
+    "branch_id": 11,
+    "category": "Clothing",
+    "brand": "Levis",
+    "dealer": "DailyNeeds",
+    "amount": 92012.77,
+    "transaction_date": "2026-01-22"
+  },
+  {
+    "branch_id": 8,
+    "category": "Electronics",
+    "brand": "Apple",
+    "dealer": "ABC Traders",
+    "amount": 55673.94,
+    "transaction_date": "2026-04-01"
+  },
+  {
+    "branch_id": 12,
+    "category": "Electronics",
+    "brand": "Dell",
+    "dealer": "DailyNeeds",
+    "amount": 95030.93,
+    "transaction_date": "2026-03-06"
+  },
+  {
+    "branch_id": 10,
+    "category": "Groceries",
+    "brand": "Tata",
+    "dealer": "TechStore",
+    "amount": 36818.84,
+    "transaction_date": "2026-02-11"
+  },
+  {
+    "branch_id": 10,
+    "category": "Clothing",
+    "brand": "Zara",
+    "dealer": "HomeNeeds",
+    "amount": 47704.34,
+    "transaction_date": "2026-02-11"
+  },
+  {
+    "branch_id": 13,
+    "category": "Clothing",
+    "brand": "H&M",
+    "dealer": "ElectroWorld",
+    "amount": 52523.06,
+    "transaction_date": "2026-03-18"
+  },
+  {
+    "branch_id": 10,
+    "category": "Clothing",
+    "brand": "H&M",
+    "dealer": "HomeNeeds",
+    "amount": 58744.31,
+    "transaction_date": "2026-02-28"
+  },
+  {
+    "branch_id": 9,
+    "category": "Electronics",
+    "brand": "Dell",
+    "dealer": "HomeNeeds",
+    "amount": 15352.25,
+    "transaction_date": "2026-03-07"
+  },
+  {
+    "branch_id": 13,
+    "category": "Furniture",
+    "brand": "Pepperfry",
+    "dealer": "SuperMart",
+    "amount": 29725.38,
+    "transaction_date": "2026-02-14"
+  },
+  {
+    "branch_id": 13,
+    "category": "Groceries",
+    "brand": "Tata",
+    "dealer": "XYZ Distributors",
+    "amount": 35574.67,
+    "transaction_date": "2026-01-05"
+  },
+  {
+    "branch_id": 12,
+    "category": "Furniture",
+    "brand": "UrbanLadder",
+    "dealer": "ABC Traders",
+    "amount": 6663.91,
+    "transaction_date": "2026-02-16"
+  },
+  {
+    "branch_id": 12,
+    "category": "Furniture",
+    "brand": "Ikea",
+    "dealer": "ABC Traders",
+    "amount": 47213.18,
+    "transaction_date": "2026-03-22"
+  },
+  {
+    "branch_id": 10,
+    "category": "Clothing",
+    "brand": "H&M",
+    "dealer": "ElectroWorld",
+    "amount": 52705.17,
+    "transaction_date": "2026-01-21"
+  },
+  {
+    "branch_id": 11,
+    "category": "Clothing",
+    "brand": "Zara",
+    "dealer": "HomeNeeds",
+    "amount": 40617.7,
+    "transaction_date": "2026-01-08"
+  },
+  {
+    "branch_id": 13,
+    "category": "Clothing",
+    "brand": "H&M",
+    "dealer": "SuperMart",
+    "amount": 20622.05,
+    "transaction_date": "2026-03-13"
+  },
+  {
+    "branch_id": 12,
+    "category": "Groceries",
+    "brand": "Tata",
+    "dealer": "SuperMart",
+    "amount": 59093.6,
+    "transaction_date": "2026-03-28"
+  },
+  {
+    "branch_id": 13,
+    "category": "Groceries",
+    "brand": "Aashirvaad",
+    "dealer": "SuperMart",
+    "amount": 64343.55,
+    "transaction_date": "2026-02-28"
+  },
+  {
+    "branch_id": 12,
+    "category": "Electronics",
+    "brand": "Apple",
+    "dealer": "HomeNeeds",
+    "amount": 56071.44,
+    "transaction_date": "2026-03-04"
+  },
+  {
+    "branch_id": 10,
+    "category": "Clothing",
+    "brand": "Levis",
+    "dealer": "ElectroWorld",
+    "amount": 59368.4,
+    "transaction_date": "2026-03-10"
+  },
+  {
+    "branch_id": 7,
+    "category": "Groceries",
+    "brand": "Tata",
+    "dealer": "ABC Traders",
+    "amount": 15306.93,
+    "transaction_date": "2026-01-17"
+  },
+  {
+    "branch_id": 10,
+    "category": "Furniture",
+    "brand": "Pepperfry",
+    "dealer": "HomeNeeds",
+    "amount": 91115.55,
+    "transaction_date": "2026-03-21"
+  },
+  {
+    "branch_id": 8,
+    "category": "Electronics",
+    "brand": "LG",
+    "dealer": "TechStore",
+    "amount": 83753.0,
+    "transaction_date": "2026-03-13"
+  },
+  {
+    "branch_id": 11,
+    "category": "Groceries",
+    "brand": "Aashirvaad",
+    "dealer": "SuperMart",
+    "amount": 66284.19,
+    "transaction_date": "2026-02-01"
+  },
+  {
+    "branch_id": 13,
+    "category": "Electronics",
+    "brand": "Samsung",
+    "dealer": "ABC Traders",
+    "amount": 70663.27,
+    "transaction_date": "2026-01-28"
+  },
+  {
+    "branch_id": 7,
+    "category": "Clothing",
+    "brand": "Zara",
+    "dealer": "ElectroWorld",
+    "amount": 52720.38,
+    "transaction_date": "2026-01-06"
+  },
+  {
+    "branch_id": 12,
+    "category": "Clothing",
+    "brand": "Levis",
+    "dealer": "ABC Traders",
+    "amount": 20227.38,
+    "transaction_date": "2026-01-31"
+  },
+  {
+    "branch_id": 7,
+    "category": "Electronics",
+    "brand": "Apple",
+    "dealer": "DailyNeeds",
+    "amount": 38268.25,
+    "transaction_date": "2026-01-20"
+  },
+  {
+    "branch_id": 8,
+    "category": "Electronics",
+    "brand": "Sony",
+    "dealer": "DailyNeeds",
+    "amount": 83619.53,
+    "transaction_date": "2026-03-22"
+  },
+  {
+    "branch_id": 13,
+    "category": "Clothing",
+    "brand": "Zara",
+    "dealer": "SuperMart",
+    "amount": 79462.95,
+    "transaction_date": "2026-02-06"
+  },
+  {
+    "branch_id": 13,
+    "category": "Electronics",
+    "brand": "Sony",
+    "dealer": "HomeNeeds",
+    "amount": 10546.38,
+    "transaction_date": "2026-01-18"
+  },
+  {
+    "branch_id": 12,
+    "category": "Electronics",
+    "brand": "Apple",
+    "dealer": "HomeNeeds",
+    "amount": 86889.98,
+    "transaction_date": "2026-02-27"
+  },
+  {
+    "branch_id": 11,
+    "category": "Furniture",
+    "brand": "Ikea",
+    "dealer": "ElectroWorld",
+    "amount": 35838.94,
+    "transaction_date": "2026-03-14"
+  },
+  {
+    "branch_id": 7,
+    "category": "Electronics",
+    "brand": "Dell",
+    "dealer": "XYZ Distributors",
+    "amount": 39512.63,
+    "transaction_date": "2026-03-31"
+  },
+  {
+    "branch_id": 12,
+    "category": "Furniture",
+    "brand": "Ikea",
+    "dealer": "ElectroWorld",
+    "amount": 49342.56,
+    "transaction_date": "2026-03-16"
+  },
+  {
+    "branch_id": 11,
+    "category": "Electronics",
+    "brand": "LG",
+    "dealer": "ElectroWorld",
+    "amount": 25780.93,
+    "transaction_date": "2026-01-04"
+  },
+  {
+    "branch_id": 10,
+    "category": "Groceries",
+    "brand": "Tata",
+    "dealer": "ElectroWorld",
+    "amount": 13868.8,
+    "transaction_date": "2026-01-31"
+  },
+  {
+    "branch_id": 11,
+    "category": "Furniture",
+    "brand": "UrbanLadder",
+    "dealer": "TechStore",
+    "amount": 34682.49,
+    "transaction_date": "2026-03-19"
+  },
+  {
+    "branch_id": 12,
+    "category": "Furniture",
+    "brand": "UrbanLadder",
+    "dealer": "ABC Traders",
+    "amount": 81994.61,
+    "transaction_date": "2026-01-23"
+  },
+  {
+    "branch_id": 10,
+    "category": "Clothing",
+    "brand": "H&M",
+    "dealer": "ElectroWorld",
+    "amount": 83017.32,
+    "transaction_date": "2026-01-27"
+  },
+  {
+    "branch_id": 7,
+    "category": "Electronics",
+    "brand": "Dell",
+    "dealer": "ABC Traders",
+    "amount": 23290.42,
+    "transaction_date": "2026-04-01"
+  },
+  {
+    "branch_id": 9,
+    "category": "Electronics",
+    "brand": "Dell",
+    "dealer": "HomeNeeds",
+    "amount": 83746.45,
+    "transaction_date": "2026-01-21"
+  },
+  {
+    "branch_id": 11,
+    "category": "Electronics",
+    "brand": "Samsung",
+    "dealer": "ABC Traders",
+    "amount": 92932.68,
+    "transaction_date": "2026-03-19"
+  },
+  {
+    "branch_id": 10,
+    "category": "Clothing",
+    "brand": "Levis",
+    "dealer": "TechStore",
+    "amount": 18795.27,
+    "transaction_date": "2026-03-10"
+  },
+  {
+    "branch_id": 13,
+    "category": "Furniture",
+    "brand": "Ikea",
+    "dealer": "ABC Traders",
+    "amount": 94740.83,
+    "transaction_date": "2026-02-17"
+  },
+  {
+    "branch_id": 8,
+    "category": "Groceries",
+    "brand": "Tata",
+    "dealer": "TechStore",
+    "amount": 71122.32,
+    "transaction_date": "2026-03-01"
+  },
+  {
+    "branch_id": 7,
+    "category": "Electronics",
+    "brand": "Samsung",
+    "dealer": "DailyNeeds",
+    "amount": 83928.09,
+    "transaction_date": "2026-02-21"
+  },
+  {
+    "branch_id": 13,
+    "category": "Furniture",
+    "brand": "Pepperfry",
+    "dealer": "XYZ Distributors",
+    "amount": 23381.88,
+    "transaction_date": "2026-03-27"
+  },
+  {
+    "branch_id": 12,
+    "category": "Clothing",
+    "brand": "H&M",
+    "dealer": "FashionHub",
+    "amount": 69519.84,
+    "transaction_date": "2026-01-21"
+  },
+  {
+    "branch_id": 12,
+    "category": "Furniture",
+    "brand": "Pepperfry",
+    "dealer": "HomeNeeds",
+    "amount": 23102.17,
+    "transaction_date": "2026-01-17"
+  },
+  {
+    "branch_id": 11,
+    "category": "Furniture",
+    "brand": "Pepperfry",
+    "dealer": "XYZ Distributors",
+    "amount": 65911.76,
+    "transaction_date": "2026-02-07"
+  },
+  {
+    "branch_id": 7,
+    "category": "Electronics",
+    "brand": "OnePlus",
+    "dealer": "HomeNeeds",
+    "amount": 90332.08,
+    "transaction_date": "2026-02-13"
+  },
+  {
+    "branch_id": 7,
+    "category": "Groceries",
+    "brand": "Aashirvaad",
+    "dealer": "ElectroWorld",
+    "amount": 54229.58,
+    "transaction_date": "2026-01-17"
+  },
+  {
+    "branch_id": 13,
+    "category": "Groceries",
+    "brand": "Tata",
+    "dealer": "HomeNeeds",
+    "amount": 95437.96,
+    "transaction_date": "2026-02-27"
+  },
+  {
+    "branch_id": 8,
+    "category": "Clothing",
+    "brand": "Zara",
+    "dealer": "ElectroWorld",
+    "amount": 40925.2,
+    "transaction_date": "2026-02-14"
+  },
+  {
+    "branch_id": 7,
+    "category": "Clothing",
+    "brand": "H&M",
+    "dealer": "XYZ Distributors",
+    "amount": 18214.17,
+    "transaction_date": "2026-03-19"
+  },
+  {
+    "branch_id": 7,
+    "category": "Groceries",
+    "brand": "Aashirvaad",
+    "dealer": "HomeNeeds",
+    "amount": 48595.49,
+    "transaction_date": "2026-02-24"
+  },
+  {
+    "branch_id": 10,
+    "category": "Electronics",
+    "brand": "Samsung",
+    "dealer": "TechStore",
+    "amount": 79029.62,
+    "transaction_date": "2026-02-28"
+  },
+  {
+    "branch_id": 8,
+    "category": "Clothing",
+    "brand": "H&M",
+    "dealer": "FashionHub",
+    "amount": 68455.27,
+    "transaction_date": "2026-02-28"
+  },
+  {
+    "branch_id": 8,
+    "category": "Clothing",
+    "brand": "Levis",
+    "dealer": "ElectroWorld",
+    "amount": 26063.86,
+    "transaction_date": "2026-03-21"
+  },
+  {
+    "branch_id": 9,
+    "category": "Groceries",
+    "brand": "Aashirvaad",
+    "dealer": "DailyNeeds",
+    "amount": 94206.98,
+    "transaction_date": "2026-02-02"
+  },
+  {
+    "branch_id": 9,
+    "category": "Groceries",
+    "brand": "Aashirvaad",
+    "dealer": "ABC Traders",
+    "amount": 6800.53,
+    "transaction_date": "2026-01-05"
+  },
+  {
+    "branch_id": 8,
+    "category": "Furniture",
+    "brand": "Pepperfry",
+    "dealer": "XYZ Distributors",
+    "amount": 80171.34,
+    "transaction_date": "2026-03-11"
+  },
+  {
+    "branch_id": 13,
+    "category": "Groceries",
+    "brand": "Tata",
+    "dealer": "HomeNeeds",
+    "amount": 30469.51,
+    "transaction_date": "2026-02-18"
+  },
+  {
+    "branch_id": 12,
+    "category": "Electronics",
+    "brand": "OnePlus",
+    "dealer": "DailyNeeds",
+    "amount": 84652.66,
+    "transaction_date": "2026-01-21"
+  },
+  {
+    "branch_id": 9,
+    "category": "Electronics",
+    "brand": "OnePlus",
+    "dealer": "ElectroWorld",
+    "amount": 76974.23,
+    "transaction_date": "2026-01-20"
+  },
+  {
+    "branch_id": 8,
+    "category": "Clothing",
+    "brand": "Zara",
+    "dealer": "ABC Traders",
+    "amount": 65858.0,
+    "transaction_date": "2026-03-10"
+  },
+  {
+    "branch_id": 9,
+    "category": "Groceries",
+    "brand": "Aashirvaad",
+    "dealer": "DailyNeeds",
+    "amount": 98733.56,
+    "transaction_date": "2026-03-04"
+  },
+  {
+    "branch_id": 10,
+    "category": "Groceries",
+    "brand": "Aashirvaad",
+    "dealer": "ElectroWorld",
+    "amount": 29245.29,
+    "transaction_date": "2026-01-03"
+  },
+  {
+    "branch_id": 12,
+    "category": "Clothing",
+    "brand": "Zara",
+    "dealer": "ElectroWorld",
+    "amount": 77649.73,
+    "transaction_date": "2026-01-19"
+  },
+  {
+    "branch_id": 13,
+    "category": "Electronics",
+    "brand": "Samsung",
+    "dealer": "HomeNeeds",
+    "amount": 86249.06,
+    "transaction_date": "2026-03-14"
+  },
+  {
+    "branch_id": 8,
+    "category": "Groceries",
+    "brand": "Aashirvaad",
+    "dealer": "TechStore",
+    "amount": 18347.65,
+    "transaction_date": "2026-02-24"
+  },
+  {
+    "branch_id": 8,
+    "category": "Groceries",
+    "brand": "Tata",
+    "dealer": "FashionHub",
+    "amount": 78353.53,
+    "transaction_date": "2026-01-16"
+  },
+  {
+    "branch_id": 13,
+    "category": "Clothing",
+    "brand": "Zara",
+    "dealer": "HomeNeeds",
+    "amount": 13227.11,
+    "transaction_date": "2026-03-10"
+  },
+  {
+    "branch_id": 7,
+    "category": "Clothing",
+    "brand": "H&M",
+    "dealer": "FashionHub",
+    "amount": 75453.69,
+    "transaction_date": "2026-01-13"
+  },
+  {
+    "branch_id": 12,
+    "category": "Furniture",
+    "brand": "UrbanLadder",
+    "dealer": "DailyNeeds",
+    "amount": 62962.03,
+    "transaction_date": "2026-03-09"
+  },
+  {
+    "branch_id": 7,
+    "category": "Furniture",
+    "brand": "UrbanLadder",
+    "dealer": "DailyNeeds",
+    "amount": 66770.94,
+    "transaction_date": "2026-02-09"
+  },
+  {
+    "branch_id": 11,
+    "category": "Clothing",
+    "brand": "H&M",
+    "dealer": "HomeNeeds",
+    "amount": 48649.1,
+    "transaction_date": "2026-03-26"
+  },
+  {
+    "branch_id": 9,
+    "category": "Electronics",
+    "brand": "OnePlus",
+    "dealer": "HomeNeeds",
+    "amount": 48092.63,
+    "transaction_date": "2026-03-16"
+  },
+  {
+    "branch_id": 7,
+    "category": "Clothing",
+    "brand": "Levis",
+    "dealer": "ABC Traders",
+    "amount": 75864.25,
+    "transaction_date": "2026-02-23"
+  },
+  {
+    "branch_id": 7,
+    "category": "Furniture",
+    "brand": "UrbanLadder",
+    "dealer": "TechStore",
+    "amount": 26718.47,
+    "transaction_date": "2026-02-25"
+  },
+  {
+    "branch_id": 9,
+    "category": "Clothing",
+    "brand": "Levis",
+    "dealer": "XYZ Distributors",
+    "amount": 36764.07,
+    "transaction_date": "2026-02-06"
+  },
+  {
+    "branch_id": 12,
+    "category": "Electronics",
+    "brand": "OnePlus",
+    "dealer": "ElectroWorld",
+    "amount": 79868.69,
+    "transaction_date": "2026-02-14"
+  },
+  {
+    "branch_id": 12,
+    "category": "Clothing",
+    "brand": "H&M",
+    "dealer": "HomeNeeds",
+    "amount": 34394.9,
+    "transaction_date": "2026-01-11"
+  },
+  {
+    "branch_id": 8,
+    "category": "Clothing",
+    "brand": "H&M",
+    "dealer": "HomeNeeds",
+    "amount": 71096.66,
+    "transaction_date": "2026-03-15"
+  },
+  {
+    "branch_id": 13,
+    "category": "Furniture",
+    "brand": "UrbanLadder",
+    "dealer": "XYZ Distributors",
+    "amount": 19275.05,
+    "transaction_date": "2026-02-03"
+  },
+  {
+    "branch_id": 12,
+    "category": "Electronics",
+    "brand": "Dell",
+    "dealer": "HomeNeeds",
+    "amount": 62427.44,
+    "transaction_date": "2026-03-06"
+  },
+  {
+    "branch_id": 11,
+    "category": "Groceries",
+    "brand": "Aashirvaad",
+    "dealer": "ABC Traders",
+    "amount": 56344.87,
+    "transaction_date": "2026-03-08"
+  },
+  {
+    "branch_id": 8,
+    "category": "Furniture",
+    "brand": "Pepperfry",
+    "dealer": "FashionHub",
+    "amount": 88216.27,
+    "transaction_date": "2026-01-16"
+  },
+  {
+    "branch_id": 11,
+    "category": "Electronics",
+    "brand": "Apple",
+    "dealer": "FashionHub",
+    "amount": 84530.11,
+    "transaction_date": "2026-03-06"
+  },
+  {
+    "branch_id": 7,
+    "category": "Furniture",
+    "brand": "UrbanLadder",
+    "dealer": "ABC Traders",
+    "amount": 95787.6,
+    "transaction_date": "2026-03-26"
+  },
+  {
+    "branch_id": 11,
+    "category": "Clothing",
+    "brand": "Zara",
+    "dealer": "SuperMart",
+    "amount": 11185.03,
+    "transaction_date": "2026-01-13"
+  },
+  {
+    "branch_id": 12,
+    "category": "Electronics",
+    "brand": "Dell",
+    "dealer": "HomeNeeds",
+    "amount": 94514.3,
+    "transaction_date": "2026-01-07"
+  },
+  {
+    "branch_id": 11,
+    "category": "Groceries",
+    "brand": "Tata",
+    "dealer": "DailyNeeds",
+    "amount": 29467.77,
+    "transaction_date": "2026-03-21"
+  },
+  {
+    "branch_id": 12,
+    "category": "Furniture",
+    "brand": "UrbanLadder",
+    "dealer": "XYZ Distributors",
+    "amount": 94450.81,
+    "transaction_date": "2026-03-21"
+  },
+  {
+    "branch_id": 10,
+    "category": "Electronics",
+    "brand": "Apple",
+    "dealer": "DailyNeeds",
+    "amount": 5109.38,
+    "transaction_date": "2026-03-06"
+  },
+  {
+    "branch_id": 13,
+    "category": "Groceries",
+    "brand": "Tata",
+    "dealer": "HomeNeeds",
+    "amount": 40277.77,
+    "transaction_date": "2026-01-13"
+  },
+  {
+    "branch_id": 10,
+    "category": "Clothing",
+    "brand": "Levis",
+    "dealer": "DailyNeeds",
+    "amount": 79590.37,
+    "transaction_date": "2026-01-03"
+  },
+  {
+    "branch_id": 12,
+    "category": "Furniture",
+    "brand": "UrbanLadder",
+    "dealer": "SuperMart",
+    "amount": 61196.12,
+    "transaction_date": "2026-03-24"
+  },
+  {
+    "branch_id": 12,
+    "category": "Clothing",
+    "brand": "Levis",
+    "dealer": "SuperMart",
+    "amount": 20538.45,
+    "transaction_date": "2026-01-24"
+  },
+  {
+    "branch_id": 8,
+    "category": "Electronics",
+    "brand": "OnePlus",
+    "dealer": "HomeNeeds",
+    "amount": 44828.81,
+    "transaction_date": "2026-02-02"
+  },
+  {
+    "branch_id": 8,
+    "category": "Furniture",
+    "brand": "Ikea",
+    "dealer": "DailyNeeds",
+    "amount": 27340.47,
+    "transaction_date": "2026-01-06"
+  },
+  {
+    "branch_id": 10,
+    "category": "Groceries",
+    "brand": "Tata",
+    "dealer": "TechStore",
+    "amount": 18925.43,
+    "transaction_date": "2026-03-09"
+  },
+  {
+    "branch_id": 11,
+    "category": "Furniture",
+    "brand": "Pepperfry",
+    "dealer": "DailyNeeds",
+    "amount": 47947.92,
+    "transaction_date": "2026-01-11"
+  },
+  {
+    "branch_id": 7,
+    "category": "Groceries",
+    "brand": "Aashirvaad",
+    "dealer": "TechStore",
+    "amount": 59188.1,
+    "transaction_date": "2026-03-06"
+  },
+  {
+    "branch_id": 13,
+    "category": "Electronics",
+    "brand": "LG",
+    "dealer": "DailyNeeds",
+    "amount": 44910.49,
+    "transaction_date": "2026-03-27"
+  },
+  {
+    "branch_id": 13,
+    "category": "Furniture",
+    "brand": "Pepperfry",
+    "dealer": "XYZ Distributors",
+    "amount": 50457.4,
+    "transaction_date": "2026-03-08"
+  },
+  {
+    "branch_id": 11,
+    "category": "Electronics",
+    "brand": "Samsung",
+    "dealer": "XYZ Distributors",
+    "amount": 93654.85,
+    "transaction_date": "2026-02-20"
+  },
+  {
+    "branch_id": 10,
+    "category": "Furniture",
+    "brand": "Pepperfry",
+    "dealer": "XYZ Distributors",
+    "amount": 57444.45,
+    "transaction_date": "2026-02-03"
+  },
+  {
+    "branch_id": 10,
+    "category": "Groceries",
+    "brand": "Aashirvaad",
+    "dealer": "SuperMart",
+    "amount": 53081.09,
+    "transaction_date": "2026-03-02"
+  },
+  {
+    "branch_id": 9,
+    "category": "Groceries",
+    "brand": "Tata",
+    "dealer": "ElectroWorld",
+    "amount": 59741.29,
+    "transaction_date": "2026-02-06"
+  },
+  {
+    "branch_id": 12,
+    "category": "Furniture",
+    "brand": "UrbanLadder",
+    "dealer": "FashionHub",
+    "amount": 17502.87,
+    "transaction_date": "2026-01-13"
+  },
+  {
+    "branch_id": 10,
+    "category": "Groceries",
+    "brand": "Tata",
+    "dealer": "ABC Traders",
+    "amount": 31406.47,
+    "transaction_date": "2026-03-25"
+  },
+  {
+    "branch_id": 10,
+    "category": "Groceries",
+    "brand": "Aashirvaad",
+    "dealer": "HomeNeeds",
+    "amount": 61579.08,
+    "transaction_date": "2026-02-17"
+  },
+  {
+    "branch_id": 10,
+    "category": "Groceries",
+    "brand": "Tata",
+    "dealer": "TechStore",
+    "amount": 47131.48,
+    "transaction_date": "2026-01-16"
+  },
+  {
+    "branch_id": 11,
+    "category": "Groceries",
+    "brand": "Tata",
+    "dealer": "FashionHub",
+    "amount": 82752.37,
+    "transaction_date": "2026-02-12"
+  },
+  {
+    "branch_id": 10,
+    "category": "Furniture",
+    "brand": "UrbanLadder",
+    "dealer": "XYZ Distributors",
+    "amount": 42522.69,
+    "transaction_date": "2026-02-13"
+  },
+  {
+    "branch_id": 7,
+    "category": "Groceries",
+    "brand": "Tata",
+    "dealer": "ElectroWorld",
+    "amount": 42423.75,
+    "transaction_date": "2026-01-14"
+  },
+  {
+    "branch_id": 10,
+    "category": "Clothing",
+    "brand": "Zara",
+    "dealer": "ABC Traders",
+    "amount": 29198.64,
+    "transaction_date": "2026-01-02"
+  },
+  {
+    "branch_id": 10,
+    "category": "Furniture",
+    "brand": "UrbanLadder",
+    "dealer": "TechStore",
+    "amount": 64118.26,
+    "transaction_date": "2026-03-08"
+  },
+  {
+    "branch_id": 9,
+    "category": "Clothing",
+    "brand": "H&M",
+    "dealer": "ElectroWorld",
+    "amount": 82179.41,
+    "transaction_date": "2026-01-03"
+  },
+  {
+    "branch_id": 10,
+    "category": "Clothing",
+    "brand": "Zara",
+    "dealer": "DailyNeeds",
+    "amount": 55559.39,
+    "transaction_date": "2026-02-20"
+  },
+  {
+    "branch_id": 12,
+    "category": "Clothing",
+    "brand": "Levis",
+    "dealer": "ElectroWorld",
+    "amount": 75583.08,
+    "transaction_date": "2026-03-12"
+  },
+  {
+    "branch_id": 10,
+    "category": "Electronics",
+    "brand": "OnePlus",
+    "dealer": "ABC Traders",
+    "amount": 30403.71,
+    "transaction_date": "2026-03-26"
+  },
+  {
+    "branch_id": 8,
+    "category": "Furniture",
+    "brand": "UrbanLadder",
+    "dealer": "SuperMart",
+    "amount": 49365.05,
+    "transaction_date": "2026-01-11"
+  },
+  {
+    "branch_id": 9,
+    "category": "Furniture",
+    "brand": "Pepperfry",
+    "dealer": "ElectroWorld",
+    "amount": 60582.29,
+    "transaction_date": "2026-03-09"
+  },
+  {
+    "branch_id": 13,
+    "category": "Groceries",
+    "brand": "Aashirvaad",
+    "dealer": "ElectroWorld",
+    "amount": 96044.28,
+    "transaction_date": "2026-02-03"
+  },
+  {
+    "branch_id": 11,
+    "category": "Furniture",
+    "brand": "Ikea",
+    "dealer": "SuperMart",
+    "amount": 69610.55,
+    "transaction_date": "2026-02-17"
+  },
+  {
+    "branch_id": 8,
+    "category": "Clothing",
+    "brand": "H&M",
+    "dealer": "HomeNeeds",
+    "amount": 31358.02,
+    "transaction_date": "2026-02-17"
+  },
+  {
+    "branch_id": 11,
+    "category": "Groceries",
+    "brand": "Aashirvaad",
+    "dealer": "XYZ Distributors",
+    "amount": 33615.65,
+    "transaction_date": "2026-01-13"
+  },
+  {
+    "branch_id": 13,
+    "category": "Clothing",
+    "brand": "Zara",
+    "dealer": "HomeNeeds",
+    "amount": 73360.54,
+    "transaction_date": "2026-02-10"
+  },
+  {
+    "branch_id": 9,
+    "category": "Clothing",
+    "brand": "Zara",
+    "dealer": "XYZ Distributors",
+    "amount": 94259.82,
+    "transaction_date": "2026-01-09"
+  },
+  {
+    "branch_id": 9,
+    "category": "Electronics",
+    "brand": "Sony",
+    "dealer": "FashionHub",
+    "amount": 88265.01,
+    "transaction_date": "2026-03-03"
+  },
+  {
+    "branch_id": 7,
+    "category": "Clothing",
+    "brand": "Levis",
+    "dealer": "ABC Traders",
+    "amount": 5436.65,
+    "transaction_date": "2026-02-03"
+  },
+  {
+    "branch_id": 13,
+    "category": "Electronics",
+    "brand": "OnePlus",
+    "dealer": "SuperMart",
+    "amount": 45087.82,
+    "transaction_date": "2026-02-09"
+  },
+  {
+    "branch_id": 13,
+    "category": "Groceries",
+    "brand": "Tata",
+    "dealer": "ElectroWorld",
+    "amount": 66838.45,
+    "transaction_date": "2026-03-21"
+  },
+  {
+    "branch_id": 13,
+    "category": "Groceries",
+    "brand": "Aashirvaad",
+    "dealer": "ABC Traders",
+    "amount": 49324.04,
+    "transaction_date": "2026-02-20"
+  },
+  {
+    "branch_id": 8,
+    "category": "Clothing",
+    "brand": "Levis",
+    "dealer": "SuperMart",
+    "amount": 56916.29,
+    "transaction_date": "2026-02-19"
+  },
+  {
+    "branch_id": 8,
+    "category": "Clothing",
+    "brand": "Zara",
+    "dealer": "SuperMart",
+    "amount": 29340.71,
+    "transaction_date": "2026-03-28"
+  },
+  {
+    "branch_id": 12,
+    "category": "Groceries",
+    "brand": "Aashirvaad",
+    "dealer": "FashionHub",
+    "amount": 16734.02,
+    "transaction_date": "2026-02-02"
+  },
+  {
+    "branch_id": 9,
+    "category": "Clothing",
+    "brand": "Levis",
+    "dealer": "FashionHub",
+    "amount": 67800.74,
+    "transaction_date": "2026-01-09"
+  },
+  {
+    "branch_id": 10,
+    "category": "Electronics",
+    "brand": "Dell",
+    "dealer": "HomeNeeds",
+    "amount": 57460.43,
+    "transaction_date": "2026-02-04"
+  },
+  {
+    "branch_id": 11,
+    "category": "Groceries",
+    "brand": "Tata",
+    "dealer": "SuperMart",
+    "amount": 48768.24,
+    "transaction_date": "2026-01-01"
+  },
+  {
+    "branch_id": 11,
+    "category": "Clothing",
+    "brand": "Levis",
+    "dealer": "TechStore",
+    "amount": 46075.52,
+    "transaction_date": "2026-02-22"
+  },
+  {
+    "branch_id": 11,
+    "category": "Furniture",
+    "brand": "UrbanLadder",
+    "dealer": "SuperMart",
+    "amount": 87593.87,
+    "transaction_date": "2026-01-28"
+  },
+  {
+    "branch_id": 7,
+    "category": "Groceries",
+    "brand": "Tata",
+    "dealer": "XYZ Distributors",
+    "amount": 58065.67,
+    "transaction_date": "2026-04-01"
+  },
+  {
+    "branch_id": 11,
+    "category": "Furniture",
+    "brand": "UrbanLadder",
+    "dealer": "XYZ Distributors",
+    "amount": 73280.04,
+    "transaction_date": "2026-02-01"
+  },
+  {
+    "branch_id": 8,
+    "category": "Groceries",
+    "brand": "Tata",
+    "dealer": "FashionHub",
+    "amount": 18347.5,
+    "transaction_date": "2026-02-04"
+  },
+  {
+    "branch_id": 12,
+    "category": "Furniture",
+    "brand": "UrbanLadder",
+    "dealer": "SuperMart",
+    "amount": 33318.93,
+    "transaction_date": "2026-03-24"
+  },
+  {
+    "branch_id": 12,
+    "category": "Groceries",
+    "brand": "Tata",
+    "dealer": "FashionHub",
+    "amount": 24220.97,
+    "transaction_date": "2026-02-04"
+  },
+  {
+    "branch_id": 11,
+    "category": "Groceries",
+    "brand": "Aashirvaad",
+    "dealer": "TechStore",
+    "amount": 85911.87,
+    "transaction_date": "2026-01-13"
+  },
+  {
+    "branch_id": 8,
+    "category": "Groceries",
+    "brand": "Tata",
+    "dealer": "SuperMart",
+    "amount": 60706.94,
+    "transaction_date": "2026-01-22"
+  },
+  {
+    "branch_id": 7,
+    "category": "Furniture",
+    "brand": "Ikea",
+    "dealer": "FashionHub",
+    "amount": 56440.82,
+    "transaction_date": "2026-03-12"
+  },
+  {
+    "branch_id": 10,
+    "category": "Electronics",
+    "brand": "Sony",
+    "dealer": "TechStore",
+    "amount": 75501.52,
+    "transaction_date": "2026-03-24"
+  },
+  {
+    "branch_id": 9,
+    "category": "Electronics",
+    "brand": "Apple",
+    "dealer": "HomeNeeds",
+    "amount": 46223.98,
+    "transaction_date": "2026-02-10"
+  },
+  {
+    "branch_id": 13,
+    "category": "Furniture",
+    "brand": "UrbanLadder",
+    "dealer": "HomeNeeds",
+    "amount": 90000.54,
+    "transaction_date": "2026-01-29"
+  },
+  {
+    "branch_id": 13,
+    "category": "Electronics",
+    "brand": "Sony",
+    "dealer": "ABC Traders",
+    "amount": 23398.59,
+    "transaction_date": "2026-02-05"
+  },
+  {
+    "branch_id": 8,
+    "category": "Electronics",
+    "brand": "LG",
+    "dealer": "DailyNeeds",
+    "amount": 15968.26,
+    "transaction_date": "2026-02-15"
+  },
+  {
+    "branch_id": 11,
+    "category": "Furniture",
+    "brand": "Ikea",
+    "dealer": "XYZ Distributors",
+    "amount": 18497.23,
+    "transaction_date": "2026-03-28"
+  },
+  {
+    "branch_id": 11,
+    "category": "Clothing",
+    "brand": "Zara",
+    "dealer": "TechStore",
+    "amount": 41144.83,
+    "transaction_date": "2026-02-13"
+  },
+  {
+    "branch_id": 11,
+    "category": "Groceries",
+    "brand": "Aashirvaad",
+    "dealer": "XYZ Distributors",
+    "amount": 23192.29,
+    "transaction_date": "2026-03-05"
+  },
+  {
+    "branch_id": 8,
+    "category": "Groceries",
+    "brand": "Tata",
+    "dealer": "ABC Traders",
+    "amount": 14950.53,
+    "transaction_date": "2026-03-06"
+  },
+  {
+    "branch_id": 8,
+    "category": "Furniture",
+    "brand": "Ikea",
+    "dealer": "ABC Traders",
+    "amount": 69085.18,
+    "transaction_date": "2026-03-02"
+  },
+  {
+    "branch_id": 11,
+    "category": "Groceries",
+    "brand": "Tata",
+    "dealer": "DailyNeeds",
+    "amount": 96000.07,
+    "transaction_date": "2026-03-01"
+  },
+  {
+    "branch_id": 10,
+    "category": "Clothing",
+    "brand": "Zara",
+    "dealer": "HomeNeeds",
+    "amount": 66090.92,
+    "transaction_date": "2026-03-20"
+  },
+  {
+    "branch_id": 9,
+    "category": "Furniture",
+    "brand": "UrbanLadder",
+    "dealer": "XYZ Distributors",
+    "amount": 24960.32,
+    "transaction_date": "2026-03-16"
+  },
+  {
+    "branch_id": 7,
+    "category": "Clothing",
+    "brand": "H&M",
+    "dealer": "SuperMart",
+    "amount": 56209.18,
+    "transaction_date": "2026-03-14"
+  },
+  {
+    "branch_id": 7,
+    "category": "Electronics",
+    "brand": "OnePlus",
+    "dealer": "ElectroWorld",
+    "amount": 72752.34,
+    "transaction_date": "2026-02-02"
+  },
+  {
+    "branch_id": 7,
+    "category": "Furniture",
+    "brand": "UrbanLadder",
+    "dealer": "HomeNeeds",
+    "amount": 82096.29,
+    "transaction_date": "2026-01-21"
+  },
+  {
+    "branch_id": 8,
+    "category": "Electronics",
+    "brand": "Dell",
+    "dealer": "ElectroWorld",
+    "amount": 20718.49,
+    "transaction_date": "2026-01-24"
+  },
+  {
+    "branch_id": 10,
+    "category": "Groceries",
+    "brand": "Tata",
+    "dealer": "TechStore",
+    "amount": 94366.86,
+    "transaction_date": "2026-02-27"
+  },
+  {
+    "branch_id": 11,
+    "category": "Groceries",
+    "brand": "Tata",
+    "dealer": "XYZ Distributors",
+    "amount": 70014.97,
+    "transaction_date": "2026-02-14"
+  },
+  {
+    "branch_id": 13,
+    "category": "Furniture",
+    "brand": "Pepperfry",
+    "dealer": "TechStore",
+    "amount": 46838.01,
+    "transaction_date": "2026-01-18"
+  },
+  {
+    "branch_id": 10,
+    "category": "Groceries",
+    "brand": "Aashirvaad",
+    "dealer": "XYZ Distributors",
+    "amount": 84585.84,
+    "transaction_date": "2026-03-29"
+  },
+  {
+    "branch_id": 12,
+    "category": "Electronics",
+    "brand": "OnePlus",
+    "dealer": "TechStore",
+    "amount": 40883.91,
+    "transaction_date": "2026-02-22"
+  },
+  {
+    "branch_id": 7,
+    "category": "Groceries",
+    "brand": "Tata",
+    "dealer": "XYZ Distributors",
+    "amount": 33640.02,
+    "transaction_date": "2026-02-13"
+  },
+  {
+    "branch_id": 12,
+    "category": "Clothing",
+    "brand": "Levis",
+    "dealer": "TechStore",
+    "amount": 85968.35,
+    "transaction_date": "2026-03-06"
+  },
+  {
+    "branch_id": 12,
+    "category": "Furniture",
+    "brand": "Pepperfry",
+    "dealer": "FashionHub",
+    "amount": 51995.71,
+    "transaction_date": "2026-02-07"
+  },
+  {
+    "branch_id": 13,
+    "category": "Groceries",
+    "brand": "Aashirvaad",
+    "dealer": "ElectroWorld",
+    "amount": 90787.39,
+    "transaction_date": "2026-02-01"
+  },
+  {
+    "branch_id": 13,
+    "category": "Electronics",
+    "brand": "Dell",
+    "dealer": "ElectroWorld",
+    "amount": 9540.67,
+    "transaction_date": "2026-01-15"
+  },
+  {
+    "branch_id": 10,
+    "category": "Clothing",
+    "brand": "Zara",
+    "dealer": "DailyNeeds",
+    "amount": 5944.06,
+    "transaction_date": "2026-02-16"
+  },
+  {
+    "branch_id": 7,
+    "category": "Furniture",
+    "brand": "Pepperfry",
+    "dealer": "XYZ Distributors",
+    "amount": 70965.47,
+    "transaction_date": "2026-01-23"
+  },
+  {
+    "branch_id": 9,
+    "category": "Clothing",
+    "brand": "Zara",
+    "dealer": "HomeNeeds",
+    "amount": 79012.82,
+    "transaction_date": "2026-01-16"
+  },
+  {
+    "branch_id": 11,
+    "category": "Furniture",
+    "brand": "Pepperfry",
+    "dealer": "XYZ Distributors",
+    "amount": 52212.32,
+    "transaction_date": "2026-02-21"
+  },
+  {
+    "branch_id": 9,
+    "category": "Groceries",
+    "brand": "Aashirvaad",
+    "dealer": "HomeNeeds",
+    "amount": 50111.67,
+    "transaction_date": "2026-03-29"
+  },
+  {
+    "branch_id": 10,
+    "category": "Furniture",
+    "brand": "Pepperfry",
+    "dealer": "ElectroWorld",
+    "amount": 87752.78,
+    "transaction_date": "2026-03-25"
+  },
+  {
+    "branch_id": 12,
+    "category": "Electronics",
+    "brand": "Samsung",
+    "dealer": "XYZ Distributors",
+    "amount": 8754.48,
+    "transaction_date": "2026-03-05"
+  },
+  {
+    "branch_id": 11,
+    "category": "Groceries",
+    "brand": "Aashirvaad",
+    "dealer": "ElectroWorld",
+    "amount": 38563.67,
+    "transaction_date": "2026-01-10"
+  },
+  {
+    "branch_id": 12,
+    "category": "Electronics",
+    "brand": "Dell",
+    "dealer": "ElectroWorld",
+    "amount": 96987.09,
+    "transaction_date": "2026-02-05"
+  },
+  {
+    "branch_id": 11,
+    "category": "Groceries",
+    "brand": "Tata",
+    "dealer": "FashionHub",
+    "amount": 93406.0,
+    "transaction_date": "2026-02-14"
+  },
+  {
+    "branch_id": 9,
+    "category": "Electronics",
+    "brand": "Dell",
+    "dealer": "ABC Traders",
+    "amount": 97983.7,
+    "transaction_date": "2026-01-21"
+  },
+  {
+    "branch_id": 9,
+    "category": "Furniture",
+    "brand": "Ikea",
+    "dealer": "SuperMart",
+    "amount": 61937.75,
+    "transaction_date": "2026-03-11"
+  },
+  {
+    "branch_id": 8,
+    "category": "Electronics",
+    "brand": "Dell",
+    "dealer": "TechStore",
+    "amount": 54395.01,
+    "transaction_date": "2026-03-10"
+  },
+  {
+    "branch_id": 9,
+    "category": "Furniture",
+    "brand": "UrbanLadder",
+    "dealer": "HomeNeeds",
+    "amount": 77464.66,
+    "transaction_date": "2026-03-01"
+  },
+  {
+    "branch_id": 11,
+    "category": "Furniture",
+    "brand": "Ikea",
+    "dealer": "SuperMart",
+    "amount": 99757.46,
+    "transaction_date": "2026-03-09"
+  },
+  {
+    "branch_id": 7,
+    "category": "Electronics",
+    "brand": "Dell",
+    "dealer": "SuperMart",
+    "amount": 83918.08,
+    "transaction_date": "2026-01-01"
+  },
+  {
+    "branch_id": 7,
+    "category": "Electronics",
+    "brand": "Samsung",
+    "dealer": "ElectroWorld",
+    "amount": 26867.11,
+    "transaction_date": "2026-03-05"
+  },
+  {
+    "branch_id": 12,
+    "category": "Furniture",
+    "brand": "UrbanLadder",
+    "dealer": "HomeNeeds",
+    "amount": 97067.89,
+    "transaction_date": "2026-03-23"
+  },
+  {
+    "branch_id": 12,
+    "category": "Clothing",
+    "brand": "Zara",
+    "dealer": "ElectroWorld",
+    "amount": 41345.02,
+    "transaction_date": "2026-02-08"
+  },
+  {
+    "branch_id": 11,
+    "category": "Electronics",
+    "brand": "Apple",
+    "dealer": "XYZ Distributors",
+    "amount": 41744.04,
+    "transaction_date": "2026-03-26"
+  },
+  {
+    "branch_id": 10,
+    "category": "Furniture",
+    "brand": "Pepperfry",
+    "dealer": "ElectroWorld",
+    "amount": 29532.14,
+    "transaction_date": "2026-01-24"
+  },
+  {
+    "branch_id": 9,
+    "category": "Furniture",
+    "brand": "UrbanLadder",
+    "dealer": "TechStore",
+    "amount": 83659.48,
+    "transaction_date": "2026-02-08"
+  },
+  {
+    "branch_id": 7,
+    "category": "Groceries",
+    "brand": "Aashirvaad",
+    "dealer": "SuperMart",
+    "amount": 39949.53,
+    "transaction_date": "2026-02-04"
+  },
+  {
+    "branch_id": 7,
+    "category": "Clothing",
+    "brand": "Levis",
+    "dealer": "ElectroWorld",
+    "amount": 68932.78,
+    "transaction_date": "2026-03-24"
+  },
+  {
+    "branch_id": 8,
+    "category": "Electronics",
+    "brand": "Sony",
+    "dealer": "XYZ Distributors",
+    "amount": 91348.77,
+    "transaction_date": "2026-02-05"
+  },
+  {
+    "branch_id": 12,
+    "category": "Groceries",
+    "brand": "Aashirvaad",
+    "dealer": "SuperMart",
+    "amount": 25355.09,
+    "transaction_date": "2026-02-10"
+  },
+  {
+    "branch_id": 13,
+    "category": "Clothing",
+    "brand": "Zara",
+    "dealer": "ElectroWorld",
+    "amount": 26730.12,
+    "transaction_date": "2026-03-25"
+  },
+  {
+    "branch_id": 13,
+    "category": "Groceries",
+    "brand": "Tata",
+    "dealer": "ABC Traders",
+    "amount": 31845.47,
+    "transaction_date": "2026-01-03"
+  },
+  {
+    "branch_id": 11,
+    "category": "Groceries",
+    "brand": "Tata",
+    "dealer": "HomeNeeds",
+    "amount": 9886.81,
+    "transaction_date": "2026-02-09"
+  },
+  {
+    "branch_id": 8,
+    "category": "Clothing",
+    "brand": "Zara",
+    "dealer": "TechStore",
+    "amount": 65662.56,
+    "transaction_date": "2026-03-06"
+  },
+  {
+    "branch_id": 8,
+    "category": "Groceries",
+    "brand": "Tata",
+    "dealer": "ABC Traders",
+    "amount": 67496.48,
+    "transaction_date": "2026-03-12"
+  },
+  {
+    "branch_id": 11,
+    "category": "Clothing",
+    "brand": "Levis",
+    "dealer": "SuperMart",
+    "amount": 32794.76,
+    "transaction_date": "2026-01-05"
+  },
+  {
+    "branch_id": 13,
+    "category": "Clothing",
+    "brand": "H&M",
+    "dealer": "SuperMart",
+    "amount": 43784.47,
+    "transaction_date": "2026-01-06"
+  },
+  {
+    "branch_id": 9,
+    "category": "Furniture",
+    "brand": "Pepperfry",
+    "dealer": "HomeNeeds",
+    "amount": 38240.83,
+    "transaction_date": "2026-02-13"
+  },
+  {
+    "branch_id": 7,
+    "category": "Clothing",
+    "brand": "Zara",
+    "dealer": "TechStore",
+    "amount": 76692.22,
+    "transaction_date": "2026-02-23"
+  },
+  {
+    "branch_id": 7,
+    "category": "Furniture",
+    "brand": "UrbanLadder",
+    "dealer": "FashionHub",
+    "amount": 41173.28,
+    "transaction_date": "2026-02-07"
+  },
+  {
+    "branch_id": 13,
+    "category": "Clothing",
+    "brand": "H&M",
+    "dealer": "DailyNeeds",
+    "amount": 14833.41,
+    "transaction_date": "2026-01-19"
+  },
+  {
+    "branch_id": 8,
+    "category": "Clothing",
+    "brand": "Zara",
+    "dealer": "FashionHub",
+    "amount": 48330.88,
+    "transaction_date": "2026-03-19"
+  },
+  {
+    "branch_id": 7,
+    "category": "Clothing",
+    "brand": "Zara",
+    "dealer": "DailyNeeds",
+    "amount": 78346.04,
+    "transaction_date": "2026-01-08"
+  },
+  {
+    "branch_id": 11,
+    "category": "Clothing",
+    "brand": "Levis",
+    "dealer": "ElectroWorld",
+    "amount": 78634.02,
+    "transaction_date": "2026-03-30"
+  },
+  {
+    "branch_id": 11,
+    "category": "Groceries",
+    "brand": "Aashirvaad",
+    "dealer": "ElectroWorld",
+    "amount": 85494.18,
+    "transaction_date": "2026-01-01"
+  },
+  {
+    "branch_id": 12,
+    "category": "Clothing",
+    "brand": "Zara",
+    "dealer": "ABC Traders",
+    "amount": 24297.3,
+    "transaction_date": "2026-01-22"
+  },
+  {
+    "branch_id": 12,
+    "category": "Furniture",
+    "brand": "Pepperfry",
+    "dealer": "DailyNeeds",
+    "amount": 31861.94,
+    "transaction_date": "2026-03-12"
+  },
+  {
+    "branch_id": 9,
+    "category": "Electronics",
+    "brand": "Dell",
+    "dealer": "ABC Traders",
+    "amount": 70034.57,
+    "transaction_date": "2026-03-25"
+  },
+  {
+    "branch_id": 9,
+    "category": "Groceries",
+    "brand": "Aashirvaad",
+    "dealer": "ElectroWorld",
+    "amount": 12941.4,
+    "transaction_date": "2026-02-12"
+  },
+  {
+    "branch_id": 12,
+    "category": "Clothing",
+    "brand": "H&M",
+    "dealer": "ElectroWorld",
+    "amount": 18850.14,
+    "transaction_date": "2026-02-06"
+  },
+  {
+    "branch_id": 8,
+    "category": "Clothing",
+    "brand": "H&M",
+    "dealer": "ElectroWorld",
+    "amount": 99943.27,
+    "transaction_date": "2026-03-28"
+  },
+  {
+    "branch_id": 11,
+    "category": "Groceries",
+    "brand": "Aashirvaad",
+    "dealer": "XYZ Distributors",
+    "amount": 39850.49,
+    "transaction_date": "2026-03-04"
+  },
+  {
+    "branch_id": 9,
+    "category": "Clothing",
+    "brand": "Levis",
+    "dealer": "SuperMart",
+    "amount": 15853.24,
+    "transaction_date": "2026-03-26"
+  },
+  {
+    "branch_id": 9,
+    "category": "Groceries",
+    "brand": "Aashirvaad",
+    "dealer": "SuperMart",
+    "amount": 48003.38,
+    "transaction_date": "2026-01-16"
+  },
+  {
+    "branch_id": 12,
+    "category": "Groceries",
+    "brand": "Aashirvaad",
+    "dealer": "ABC Traders",
+    "amount": 72515.27,
+    "transaction_date": "2026-01-26"
+  },
+  {
+    "branch_id": 13,
+    "category": "Electronics",
+    "brand": "Samsung",
+    "dealer": "DailyNeeds",
+    "amount": 24822.87,
+    "transaction_date": "2026-01-12"
+  },
+  {
+    "branch_id": 7,
+    "category": "Electronics",
+    "brand": "Dell",
+    "dealer": "TechStore",
+    "amount": 71361.6,
+    "transaction_date": "2026-03-02"
+  },
+  {
+    "branch_id": 11,
+    "category": "Furniture",
+    "brand": "UrbanLadder",
+    "dealer": "XYZ Distributors",
+    "amount": 34148.78,
+    "transaction_date": "2026-01-06"
+  },
+  {
+    "branch_id": 13,
+    "category": "Groceries",
+    "brand": "Aashirvaad",
+    "dealer": "ElectroWorld",
+    "amount": 68444.07,
+    "transaction_date": "2026-03-22"
+  },
+  {
+    "branch_id": 9,
+    "category": "Clothing",
+    "brand": "H&M",
+    "dealer": "TechStore",
+    "amount": 76119.81,
+    "transaction_date": "2026-04-01"
+  },
+  {
+    "branch_id": 11,
+    "category": "Clothing",
+    "brand": "Levis",
+    "dealer": "DailyNeeds",
+    "amount": 91256.74,
+    "transaction_date": "2026-02-28"
+  },
+  {
+    "branch_id": 13,
+    "category": "Groceries",
+    "brand": "Tata",
+    "dealer": "ABC Traders",
+    "amount": 6033.75,
+    "transaction_date": "2026-03-27"
+  },
+  {
+    "branch_id": 7,
+    "category": "Electronics",
+    "brand": "Dell",
+    "dealer": "DailyNeeds",
+    "amount": 79154.48,
+    "transaction_date": "2026-03-10"
+  },
+  {
+    "branch_id": 10,
+    "category": "Groceries",
+    "brand": "Tata",
+    "dealer": "HomeNeeds",
+    "amount": 53290.13,
+    "transaction_date": "2026-03-11"
+  },
+  {
+    "branch_id": 11,
+    "category": "Clothing",
+    "brand": "Levis",
+    "dealer": "XYZ Distributors",
+    "amount": 13100.25,
+    "transaction_date": "2026-01-02"
+  },
+  {
+    "branch_id": 7,
+    "category": "Electronics",
+    "brand": "Sony",
+    "dealer": "FashionHub",
+    "amount": 95503.5,
+    "transaction_date": "2026-02-09"
+  },
+  {
+    "branch_id": 7,
+    "category": "Groceries",
+    "brand": "Tata",
+    "dealer": "SuperMart",
+    "amount": 47027.2,
+    "transaction_date": "2026-03-07"
+  },
+  {
+    "branch_id": 10,
+    "category": "Furniture",
+    "brand": "Ikea",
+    "dealer": "ElectroWorld",
+    "amount": 67860.05,
+    "transaction_date": "2026-01-11"
+  },
+  {
+    "branch_id": 11,
+    "category": "Furniture",
+    "brand": "Pepperfry",
+    "dealer": "DailyNeeds",
+    "amount": 14011.16,
+    "transaction_date": "2026-01-21"
+  },
+  {
+    "branch_id": 7,
+    "category": "Furniture",
+    "brand": "UrbanLadder",
+    "dealer": "HomeNeeds",
+    "amount": 73111.83,
+    "transaction_date": "2026-03-08"
+  },
+  {
+    "branch_id": 8,
+    "category": "Clothing",
+    "brand": "Levis",
+    "dealer": "ElectroWorld",
+    "amount": 7784.35,
+    "transaction_date": "2026-02-12"
+  },
+  {
+    "branch_id": 7,
+    "category": "Clothing",
+    "brand": "H&M",
+    "dealer": "FashionHub",
+    "amount": 46873.82,
+    "transaction_date": "2026-01-30"
+  },
+  {
+    "branch_id": 13,
+    "category": "Groceries",
+    "brand": "Aashirvaad",
+    "dealer": "SuperMart",
+    "amount": 63600.78,
+    "transaction_date": "2026-02-18"
+  },
+  {
+    "branch_id": 12,
+    "category": "Electronics",
+    "brand": "Sony",
+    "dealer": "HomeNeeds",
+    "amount": 33146.81,
+    "transaction_date": "2026-01-24"
+  },
+  {
+    "branch_id": 10,
+    "category": "Furniture",
+    "brand": "Ikea",
+    "dealer": "XYZ Distributors",
+    "amount": 39251.62,
+    "transaction_date": "2026-03-25"
+  },
+  {
+    "branch_id": 13,
+    "category": "Furniture",
+    "brand": "UrbanLadder",
+    "dealer": "XYZ Distributors",
+    "amount": 32304.86,
+    "transaction_date": "2026-01-10"
+  },
+  {
+    "branch_id": 8,
+    "category": "Groceries",
+    "brand": "Aashirvaad",
+    "dealer": "ABC Traders",
+    "amount": 13778.53,
+    "transaction_date": "2026-03-22"
+  },
+  {
+    "branch_id": 8,
+    "category": "Furniture",
+    "brand": "Ikea",
+    "dealer": "DailyNeeds",
+    "amount": 6061.49,
+    "transaction_date": "2026-01-14"
+  },
+  {
+    "branch_id": 9,
+    "category": "Groceries",
+    "brand": "Tata",
+    "dealer": "HomeNeeds",
+    "amount": 62758.83,
+    "transaction_date": "2026-01-28"
+  },
+  {
+    "branch_id": 11,
+    "category": "Electronics",
+    "brand": "Sony",
+    "dealer": "SuperMart",
+    "amount": 20651.72,
+    "transaction_date": "2026-03-15"
+  },
+  {
+    "branch_id": 9,
+    "category": "Groceries",
+    "brand": "Tata",
+    "dealer": "XYZ Distributors",
+    "amount": 35985.36,
+    "transaction_date": "2026-02-13"
+  },
+  {
+    "branch_id": 8,
+    "category": "Clothing",
+    "brand": "Levis",
+    "dealer": "TechStore",
+    "amount": 12574.79,
+    "transaction_date": "2026-03-27"
+  },
+  {
+    "branch_id": 10,
+    "category": "Furniture",
+    "brand": "UrbanLadder",
+    "dealer": "ABC Traders",
+    "amount": 68064.7,
+    "transaction_date": "2026-02-26"
+  },
+  {
+    "branch_id": 8,
+    "category": "Groceries",
+    "brand": "Tata",
+    "dealer": "FashionHub",
+    "amount": 46263.66,
+    "transaction_date": "2026-01-24"
+  },
+  {
+    "branch_id": 8,
+    "category": "Furniture",
+    "brand": "Ikea",
+    "dealer": "DailyNeeds",
+    "amount": 68474.76,
+    "transaction_date": "2026-02-23"
+  },
+  {
+    "branch_id": 11,
+    "category": "Electronics",
+    "brand": "Dell",
+    "dealer": "HomeNeeds",
+    "amount": 79069.2,
+    "transaction_date": "2026-01-11"
+  },
+  {
+    "branch_id": 7,
+    "category": "Furniture",
+    "brand": "UrbanLadder",
+    "dealer": "XYZ Distributors",
+    "amount": 13181.31,
+    "transaction_date": "2026-01-26"
+  },
+  {
+    "branch_id": 10,
+    "category": "Clothing",
+    "brand": "Zara",
+    "dealer": "XYZ Distributors",
+    "amount": 50967.5,
+    "transaction_date": "2026-01-21"
+  },
+  {
+    "branch_id": 9,
+    "category": "Groceries",
+    "brand": "Tata",
+    "dealer": "HomeNeeds",
+    "amount": 18142.52,
+    "transaction_date": "2026-02-23"
+  },
+  {
+    "branch_id": 8,
+    "category": "Furniture",
+    "brand": "Ikea",
+    "dealer": "DailyNeeds",
+    "amount": 40622.62,
+    "transaction_date": "2026-02-11"
+  },
+  {
+    "branch_id": 8,
+    "category": "Electronics",
+    "brand": "OnePlus",
+    "dealer": "TechStore",
+    "amount": 10096.35,
+    "transaction_date": "2026-02-15"
+  },
+  {
+    "branch_id": 9,
+    "category": "Clothing",
+    "brand": "H&M",
+    "dealer": "HomeNeeds",
+    "amount": 42534.79,
+    "transaction_date": "2026-02-17"
+  },
+  {
+    "branch_id": 13,
+    "category": "Groceries",
+    "brand": "Aashirvaad",
+    "dealer": "ABC Traders",
+    "amount": 11058.27,
+    "transaction_date": "2026-02-04"
+  },
+  {
+    "branch_id": 10,
+    "category": "Furniture",
+    "brand": "Pepperfry",
+    "dealer": "DailyNeeds",
+    "amount": 91188.72,
+    "transaction_date": "2026-02-25"
+  },
+  {
+    "branch_id": 11,
+    "category": "Electronics",
+    "brand": "Sony",
+    "dealer": "FashionHub",
+    "amount": 92764.72,
+    "transaction_date": "2026-01-28"
+  },
+  {
+    "branch_id": 7,
+    "category": "Groceries",
+    "brand": "Aashirvaad",
+    "dealer": "FashionHub",
+    "amount": 35562.08,
+    "transaction_date": "2026-02-24"
+  },
+  {
+    "branch_id": 9,
+    "category": "Groceries",
+    "brand": "Aashirvaad",
+    "dealer": "TechStore",
+    "amount": 55012.18,
+    "transaction_date": "2026-01-01"
+  },
+  {
+    "branch_id": 12,
+    "category": "Furniture",
+    "brand": "Pepperfry",
+    "dealer": "FashionHub",
+    "amount": 94337.66,
+    "transaction_date": "2026-03-19"
+  },
+  {
+    "branch_id": 13,
+    "category": "Electronics",
+    "brand": "Sony",
+    "dealer": "HomeNeeds",
+    "amount": 48391.23,
+    "transaction_date": "2026-03-12"
+  },
+  {
+    "branch_id": 10,
+    "category": "Furniture",
+    "brand": "UrbanLadder",
+    "dealer": "HomeNeeds",
+    "amount": 10555.5,
+    "transaction_date": "2026-01-15"
+  },
+  {
+    "branch_id": 10,
+    "category": "Groceries",
+    "brand": "Tata",
+    "dealer": "DailyNeeds",
+    "amount": 30209.16,
+    "transaction_date": "2026-02-22"
+  },
+  {
+    "branch_id": 9,
+    "category": "Furniture",
+    "brand": "UrbanLadder",
+    "dealer": "FashionHub",
+    "amount": 45066.06,
+    "transaction_date": "2026-03-18"
+  },
+  {
+    "branch_id": 13,
+    "category": "Clothing",
+    "brand": "H&M",
+    "dealer": "SuperMart",
+    "amount": 54193.73,
+    "transaction_date": "2026-02-06"
+  },
+  {
+    "branch_id": 9,
+    "category": "Furniture",
+    "brand": "UrbanLadder",
+    "dealer": "XYZ Distributors",
+    "amount": 65163.2,
+    "transaction_date": "2026-02-28"
+  },
+  {
+    "branch_id": 8,
+    "category": "Electronics",
+    "brand": "Dell",
+    "dealer": "TechStore",
+    "amount": 21357.94,
+    "transaction_date": "2026-02-04"
+  },
+  {
+    "branch_id": 7,
+    "category": "Furniture",
+    "brand": "Pepperfry",
+    "dealer": "TechStore",
+    "amount": 76379.19,
+    "transaction_date": "2026-01-11"
+  },
+  {
+    "branch_id": 9,
+    "category": "Groceries",
+    "brand": "Aashirvaad",
+    "dealer": "FashionHub",
+    "amount": 17686.14,
+    "transaction_date": "2026-03-27"
+  },
+  {
+    "branch_id": 10,
+    "category": "Electronics",
+    "brand": "Samsung",
+    "dealer": "TechStore",
+    "amount": 16708.17,
+    "transaction_date": "2026-03-11"
+  },
+  {
+    "branch_id": 7,
+    "category": "Groceries",
+    "brand": "Aashirvaad",
+    "dealer": "HomeNeeds",
+    "amount": 64269.43,
+    "transaction_date": "2026-01-26"
+  },
+  {
+    "branch_id": 10,
+    "category": "Furniture",
+    "brand": "UrbanLadder",
+    "dealer": "TechStore",
+    "amount": 17664.8,
+    "transaction_date": "2026-02-13"
+  },
+  {
+    "branch_id": 12,
+    "category": "Furniture",
+    "brand": "Pepperfry",
+    "dealer": "ElectroWorld",
+    "amount": 20532.05,
+    "transaction_date": "2026-03-25"
+  },
+  {
+    "branch_id": 12,
+    "category": "Furniture",
+    "brand": "Ikea",
+    "dealer": "ElectroWorld",
+    "amount": 81592.04,
+    "transaction_date": "2026-03-20"
+  },
+  {
+    "branch_id": 10,
+    "category": "Groceries",
+    "brand": "Tata",
+    "dealer": "ElectroWorld",
+    "amount": 80583.03,
+    "transaction_date": "2026-02-09"
+  },
+  {
+    "branch_id": 7,
+    "category": "Groceries",
+    "brand": "Tata",
+    "dealer": "DailyNeeds",
+    "amount": 31189.44,
+    "transaction_date": "2026-03-27"
+  },
+  {
+    "branch_id": 13,
+    "category": "Furniture",
+    "brand": "UrbanLadder",
+    "dealer": "ABC Traders",
+    "amount": 61267.36,
+    "transaction_date": "2026-03-10"
+  },
+  {
+    "branch_id": 10,
+    "category": "Clothing",
+    "brand": "H&M",
+    "dealer": "SuperMart",
+    "amount": 26899.0,
+    "transaction_date": "2026-03-28"
+  },
+  {
+    "branch_id": 9,
+    "category": "Furniture",
+    "brand": "Ikea",
+    "dealer": "DailyNeeds",
+    "amount": 43772.89,
+    "transaction_date": "2026-03-20"
+  },
+  {
+    "branch_id": 11,
+    "category": "Furniture",
+    "brand": "Ikea",
+    "dealer": "FashionHub",
+    "amount": 28954.6,
+    "transaction_date": "2026-03-07"
+  },
+  {
+    "branch_id": 8,
+    "category": "Furniture",
+    "brand": "Ikea",
+    "dealer": "DailyNeeds",
+    "amount": 56991.16,
+    "transaction_date": "2026-01-30"
+  },
+  {
+    "branch_id": 11,
+    "category": "Electronics",
+    "brand": "LG",
+    "dealer": "DailyNeeds",
+    "amount": 11536.32,
+    "transaction_date": "2026-03-31"
+  },
+  {
+    "branch_id": 10,
+    "category": "Electronics",
+    "brand": "LG",
+    "dealer": "SuperMart",
+    "amount": 31055.79,
+    "transaction_date": "2026-03-24"
+  },
+  {
+    "branch_id": 9,
+    "category": "Furniture",
+    "brand": "Pepperfry",
+    "dealer": "HomeNeeds",
+    "amount": 37247.71,
+    "transaction_date": "2026-03-24"
+  },
+  {
+    "branch_id": 10,
+    "category": "Groceries",
+    "brand": "Aashirvaad",
+    "dealer": "DailyNeeds",
+    "amount": 60604.38,
+    "transaction_date": "2026-01-29"
+  },
+  {
+    "branch_id": 10,
+    "category": "Electronics",
+    "brand": "LG",
+    "dealer": "SuperMart",
+    "amount": 13310.0,
+    "transaction_date": "2026-02-14"
+  },
+  {
+    "branch_id": 9,
+    "category": "Groceries",
+    "brand": "Aashirvaad",
+    "dealer": "DailyNeeds",
+    "amount": 61002.78,
+    "transaction_date": "2026-02-24"
+  },
+  {
+    "branch_id": 13,
+    "category": "Electronics",
+    "brand": "LG",
+    "dealer": "HomeNeeds",
+    "amount": 44761.08,
+    "transaction_date": "2026-03-28"
+  },
+  {
+    "branch_id": 12,
+    "category": "Furniture",
+    "brand": "Pepperfry",
+    "dealer": "XYZ Distributors",
+    "amount": 60051.01,
+    "transaction_date": "2026-03-31"
+  },
+  {
+    "branch_id": 10,
+    "category": "Electronics",
+    "brand": "Sony",
+    "dealer": "FashionHub",
+    "amount": 59477.25,
+    "transaction_date": "2026-02-14"
+  },
+  {
+    "branch_id": 13,
+    "category": "Electronics",
+    "brand": "Apple",
+    "dealer": "XYZ Distributors",
+    "amount": 12528.01,
+    "transaction_date": "2026-01-16"
+  },
+  {
+    "branch_id": 11,
+    "category": "Groceries",
+    "brand": "Tata",
+    "dealer": "HomeNeeds",
+    "amount": 80036.53,
+    "transaction_date": "2026-01-17"
+  },
+  {
+    "branch_id": 10,
+    "category": "Electronics",
+    "brand": "OnePlus",
+    "dealer": "HomeNeeds",
+    "amount": 92228.77,
+    "transaction_date": "2026-02-14"
+  },
+  {
+    "branch_id": 7,
+    "category": "Electronics",
+    "brand": "OnePlus",
+    "dealer": "SuperMart",
+    "amount": 47080.82,
+    "transaction_date": "2026-02-28"
+  },
+  {
+    "branch_id": 7,
+    "category": "Clothing",
+    "brand": "Levis",
+    "dealer": "ABC Traders",
+    "amount": 79838.24,
+    "transaction_date": "2026-03-18"
+  },
+  {
+    "branch_id": 10,
+    "category": "Furniture",
+    "brand": "Ikea",
+    "dealer": "TechStore",
+    "amount": 61178.12,
+    "transaction_date": "2026-03-22"
+  },
+  {
+    "branch_id": 13,
+    "category": "Clothing",
+    "brand": "Levis",
+    "dealer": "DailyNeeds",
+    "amount": 56606.07,
+    "transaction_date": "2026-01-13"
+  },
+  {
+    "branch_id": 13,
+    "category": "Furniture",
+    "brand": "Pepperfry",
+    "dealer": "ElectroWorld",
+    "amount": 91050.78,
+    "transaction_date": "2026-01-10"
+  },
+  {
+    "branch_id": 11,
+    "category": "Groceries",
+    "brand": "Aashirvaad",
+    "dealer": "DailyNeeds",
+    "amount": 10104.29,
+    "transaction_date": "2026-03-01"
+  },
+  {
+    "branch_id": 9,
+    "category": "Clothing",
+    "brand": "Levis",
+    "dealer": "TechStore",
+    "amount": 32203.62,
+    "transaction_date": "2026-01-06"
+  },
+  {
+    "branch_id": 10,
+    "category": "Clothing",
+    "brand": "H&M",
+    "dealer": "FashionHub",
+    "amount": 66013.43,
+    "transaction_date": "2026-02-10"
+  },
+  {
+    "branch_id": 7,
+    "category": "Groceries",
+    "brand": "Aashirvaad",
+    "dealer": "SuperMart",
+    "amount": 75583.55,
+    "transaction_date": "2026-03-13"
+  },
+  {
+    "branch_id": 7,
+    "category": "Electronics",
+    "brand": "Dell",
+    "dealer": "ABC Traders",
+    "amount": 34507.19,
+    "transaction_date": "2026-01-09"
+  },
+  {
+    "branch_id": 10,
+    "category": "Groceries",
+    "brand": "Tata",
+    "dealer": "TechStore",
+    "amount": 34169.85,
+    "transaction_date": "2026-01-28"
+  },
+  {
+    "branch_id": 11,
+    "category": "Furniture",
+    "brand": "Ikea",
+    "dealer": "DailyNeeds",
+    "amount": 83755.21,
+    "transaction_date": "2026-02-18"
+  },
+  {
+    "branch_id": 11,
+    "category": "Furniture",
+    "brand": "Ikea",
+    "dealer": "ABC Traders",
+    "amount": 12096.73,
+    "transaction_date": "2026-02-06"
+  },
+  {
+    "branch_id": 11,
+    "category": "Furniture",
+    "brand": "Ikea",
+    "dealer": "DailyNeeds",
+    "amount": 10663.3,
+    "transaction_date": "2026-01-22"
+  },
+  {
+    "branch_id": 12,
+    "category": "Groceries",
+    "brand": "Aashirvaad",
+    "dealer": "ABC Traders",
+    "amount": 40155.58,
+    "transaction_date": "2026-02-03"
+  },
+  {
+    "branch_id": 8,
+    "category": "Clothing",
+    "brand": "Levis",
+    "dealer": "DailyNeeds",
+    "amount": 35763.71,
+    "transaction_date": "2026-02-25"
+  },
+  {
+    "branch_id": 8,
+    "category": "Groceries",
+    "brand": "Aashirvaad",
+    "dealer": "TechStore",
+    "amount": 84947.35,
+    "transaction_date": "2026-03-31"
+  },
+  {
+    "branch_id": 8,
+    "category": "Clothing",
+    "brand": "H&M",
+    "dealer": "HomeNeeds",
+    "amount": 40428.38,
+    "transaction_date": "2026-01-30"
+  },
+  {
+    "branch_id": 11,
+    "category": "Furniture",
+    "brand": "UrbanLadder",
+    "dealer": "DailyNeeds",
+    "amount": 68685.95,
+    "transaction_date": "2026-03-01"
+  },
+  {
+    "branch_id": 11,
+    "category": "Clothing",
+    "brand": "Levis",
+    "dealer": "FashionHub",
+    "amount": 33523.87,
+    "transaction_date": "2026-03-07"
+  },
+  {
+    "branch_id": 11,
+    "category": "Electronics",
+    "brand": "LG",
+    "dealer": "HomeNeeds",
+    "amount": 62492.11,
+    "transaction_date": "2026-01-14"
+  },
+  {
+    "branch_id": 7,
+    "category": "Furniture",
+    "brand": "UrbanLadder",
+    "dealer": "TechStore",
+    "amount": 85280.79,
+    "transaction_date": "2026-01-07"
+  },
+  {
+    "branch_id": 9,
+    "category": "Electronics",
+    "brand": "Dell",
+    "dealer": "TechStore",
+    "amount": 57720.9,
+    "transaction_date": "2026-03-19"
+  },
+  {
+    "branch_id": 13,
+    "category": "Furniture",
+    "brand": "Pepperfry",
+    "dealer": "SuperMart",
+    "amount": 44333.54,
+    "transaction_date": "2026-01-06"
+  },
+  {
+    "branch_id": 9,
+    "category": "Electronics",
+    "brand": "Sony",
+    "dealer": "DailyNeeds",
+    "amount": 24969.57,
+    "transaction_date": "2026-02-05"
+  },
+  {
+    "branch_id": 12,
+    "category": "Clothing",
+    "brand": "Zara",
+    "dealer": "FashionHub",
+    "amount": 69384.62,
+    "transaction_date": "2026-03-04"
+  },
+  {
+    "branch_id": 12,
+    "category": "Furniture",
+    "brand": "Ikea",
+    "dealer": "HomeNeeds",
+    "amount": 33239.13,
+    "transaction_date": "2026-03-30"
+  },
+  {
+    "branch_id": 7,
+    "category": "Electronics",
+    "brand": "Dell",
+    "dealer": "ElectroWorld",
+    "amount": 88658.72,
+    "transaction_date": "2026-03-22"
+  },
+  {
+    "branch_id": 11,
+    "category": "Clothing",
+    "brand": "H&M",
+    "dealer": "DailyNeeds",
+    "amount": 74354.63,
+    "transaction_date": "2026-01-04"
+  },
+  {
+    "branch_id": 13,
+    "category": "Groceries",
+    "brand": "Aashirvaad",
+    "dealer": "TechStore",
+    "amount": 36170.73,
+    "transaction_date": "2026-02-10"
+  },
+  {
+    "branch_id": 13,
+    "category": "Groceries",
+    "brand": "Tata",
+    "dealer": "ABC Traders",
+    "amount": 52904.71,
+    "transaction_date": "2026-02-19"
+  },
+  {
+    "branch_id": 8,
+    "category": "Electronics",
+    "brand": "Samsung",
+    "dealer": "SuperMart",
+    "amount": 60745.78,
+    "transaction_date": "2026-01-28"
+  },
+  {
+    "branch_id": 7,
+    "category": "Groceries",
+    "brand": "Tata",
+    "dealer": "ABC Traders",
+    "amount": 78596.3,
+    "transaction_date": "2026-02-20"
+  },
+  {
+    "branch_id": 9,
+    "category": "Furniture",
+    "brand": "UrbanLadder",
+    "dealer": "FashionHub",
+    "amount": 14255.38,
+    "transaction_date": "2026-03-04"
+  },
+  {
+    "branch_id": 12,
+    "category": "Electronics",
+    "brand": "LG",
+    "dealer": "FashionHub",
+    "amount": 76031.13,
+    "transaction_date": "2026-02-18"
+  },
+  {
+    "branch_id": 7,
+    "category": "Electronics",
+    "brand": "Samsung",
+    "dealer": "SuperMart",
+    "amount": 50332.0,
+    "transaction_date": "2026-02-12"
+  },
+  {
+    "branch_id": 7,
+    "category": "Groceries",
+    "brand": "Tata",
+    "dealer": "SuperMart",
+    "amount": 12609.45,
+    "transaction_date": "2026-03-17"
+  },
+  {
+    "branch_id": 9,
+    "category": "Furniture",
+    "brand": "Pepperfry",
+    "dealer": "SuperMart",
+    "amount": 52048.29,
+    "transaction_date": "2026-01-20"
+  },
+  {
+    "branch_id": 12,
+    "category": "Furniture",
+    "brand": "Ikea",
+    "dealer": "TechStore",
+    "amount": 12241.17,
+    "transaction_date": "2026-01-18"
+  },
+  {
+    "branch_id": 13,
+    "category": "Groceries",
+    "brand": "Tata",
+    "dealer": "HomeNeeds",
+    "amount": 24729.92,
+    "transaction_date": "2026-03-13"
+  },
+  {
+    "branch_id": 10,
+    "category": "Groceries",
+    "brand": "Tata",
+    "dealer": "SuperMart",
+    "amount": 69021.94,
+    "transaction_date": "2026-01-14"
+  },
+  {
+    "branch_id": 9,
+    "category": "Clothing",
+    "brand": "Zara",
+    "dealer": "ElectroWorld",
+    "amount": 40915.43,
+    "transaction_date": "2026-03-24"
+  },
+  {
+    "branch_id": 11,
+    "category": "Furniture",
+    "brand": "UrbanLadder",
+    "dealer": "ABC Traders",
+    "amount": 23921.32,
+    "transaction_date": "2026-01-13"
+  },
+  {
+    "branch_id": 13,
+    "category": "Groceries",
+    "brand": "Aashirvaad",
+    "dealer": "TechStore",
+    "amount": 14713.01,
+    "transaction_date": "2026-02-18"
+  },
+  {
+    "branch_id": 13,
+    "category": "Furniture",
+    "brand": "Pepperfry",
+    "dealer": "DailyNeeds",
+    "amount": 61269.97,
+    "transaction_date": "2026-03-26"
+  },
+  {
+    "branch_id": 7,
+    "category": "Groceries",
+    "brand": "Aashirvaad",
+    "dealer": "HomeNeeds",
+    "amount": 51261.69,
+    "transaction_date": "2026-03-31"
+  },
+  {
+    "branch_id": 11,
+    "category": "Groceries",
+    "brand": "Aashirvaad",
+    "dealer": "TechStore",
+    "amount": 10225.16,
+    "transaction_date": "2026-02-17"
+  },
+  {
+    "branch_id": 7,
+    "category": "Furniture",
+    "brand": "UrbanLadder",
+    "dealer": "TechStore",
+    "amount": 25730.33,
+    "transaction_date": "2026-04-01"
+  },
+  {
+    "branch_id": 9,
+    "category": "Clothing",
+    "brand": "H&M",
+    "dealer": "FashionHub",
+    "amount": 74638.62,
+    "transaction_date": "2026-02-06"
+  },
+  {
+    "branch_id": 7,
+    "category": "Groceries",
+    "brand": "Tata",
+    "dealer": "DailyNeeds",
+    "amount": 31468.87,
+    "transaction_date": "2026-01-07"
+  },
+  {
+    "branch_id": 7,
+    "category": "Groceries",
+    "brand": "Aashirvaad",
+    "dealer": "XYZ Distributors",
+    "amount": 52764.95,
+    "transaction_date": "2026-03-05"
+  },
+  {
+    "branch_id": 11,
+    "category": "Furniture",
+    "brand": "Pepperfry",
+    "dealer": "XYZ Distributors",
+    "amount": 57131.39,
+    "transaction_date": "2026-02-15"
+  },
+  {
+    "branch_id": 9,
+    "category": "Clothing",
+    "brand": "H&M",
+    "dealer": "HomeNeeds",
+    "amount": 12433.88,
+    "transaction_date": "2026-01-25"
+  },
+  {
+    "branch_id": 8,
+    "category": "Clothing",
+    "brand": "H&M",
+    "dealer": "TechStore",
+    "amount": 49379.46,
+    "transaction_date": "2026-01-13"
+  },
+  {
+    "branch_id": 11,
+    "category": "Electronics",
+    "brand": "LG",
+    "dealer": "ElectroWorld",
+    "amount": 9599.96,
+    "transaction_date": "2026-03-06"
+  },
+  {
+    "branch_id": 13,
+    "category": "Electronics",
+    "brand": "Apple",
+    "dealer": "SuperMart",
+    "amount": 64872.15,
+    "transaction_date": "2026-01-14"
+  },
+  {
+    "branch_id": 9,
+    "category": "Groceries",
+    "brand": "Aashirvaad",
+    "dealer": "SuperMart",
+    "amount": 34172.18,
+    "transaction_date": "2026-03-31"
+  },
+  {
+    "branch_id": 8,
+    "category": "Furniture",
+    "brand": "Ikea",
+    "dealer": "TechStore",
+    "amount": 21625.08,
+    "transaction_date": "2026-03-02"
+  },
+  {
+    "branch_id": 13,
+    "category": "Groceries",
+    "brand": "Aashirvaad",
+    "dealer": "XYZ Distributors",
+    "amount": 64528.73,
+    "transaction_date": "2026-02-16"
+  },
+  {
+    "branch_id": 12,
+    "category": "Furniture",
+    "brand": "Ikea",
+    "dealer": "ABC Traders",
+    "amount": 50049.67,
+    "transaction_date": "2026-03-29"
+  },
+  {
+    "branch_id": 13,
+    "category": "Groceries",
+    "brand": "Tata",
+    "dealer": "DailyNeeds",
+    "amount": 90773.53,
+    "transaction_date": "2026-01-19"
+  },
+  {
+    "branch_id": 12,
+    "category": "Clothing",
+    "brand": "Zara",
+    "dealer": "SuperMart",
+    "amount": 10295.8,
+    "transaction_date": "2026-02-28"
+  },
+  {
+    "branch_id": 11,
+    "category": "Groceries",
+    "brand": "Aashirvaad",
+    "dealer": "SuperMart",
+    "amount": 36492.75,
+    "transaction_date": "2026-01-24"
+  },
+  {
+    "branch_id": 11,
+    "category": "Furniture",
+    "brand": "Ikea",
+    "dealer": "FashionHub",
+    "amount": 90787.14,
+    "transaction_date": "2026-01-24"
+  },
+  {
+    "branch_id": 8,
+    "category": "Groceries",
+    "brand": "Tata",
+    "dealer": "ElectroWorld",
+    "amount": 23280.38,
+    "transaction_date": "2026-01-14"
+  },
+  {
+    "branch_id": 13,
+    "category": "Electronics",
+    "brand": "Dell",
+    "dealer": "HomeNeeds",
+    "amount": 90283.48,
+    "transaction_date": "2026-03-09"
+  },
+  {
+    "branch_id": 8,
+    "category": "Electronics",
+    "brand": "LG",
+    "dealer": "TechStore",
+    "amount": 60899.1,
+    "transaction_date": "2026-01-03"
+  },
+  {
+    "branch_id": 7,
+    "category": "Groceries",
+    "brand": "Tata",
+    "dealer": "SuperMart",
+    "amount": 53863.94,
+    "transaction_date": "2026-02-14"
+  },
+  {
+    "branch_id": 13,
+    "category": "Electronics",
+    "brand": "OnePlus",
+    "dealer": "TechStore",
+    "amount": 11364.64,
+    "transaction_date": "2026-01-05"
+  },
+  {
+    "branch_id": 7,
+    "category": "Clothing",
+    "brand": "Levis",
+    "dealer": "XYZ Distributors",
+    "amount": 80813.61,
+    "transaction_date": "2026-01-31"
+  },
+  {
+    "branch_id": 9,
+    "category": "Electronics",
+    "brand": "Dell",
+    "dealer": "TechStore",
+    "amount": 41385.32,
+    "transaction_date": "2026-01-16"
+  },
+  {
+    "branch_id": 9,
+    "category": "Clothing",
+    "brand": "Levis",
+    "dealer": "ABC Traders",
+    "amount": 41331.96,
+    "transaction_date": "2026-02-02"
+  },
+  {
+    "branch_id": 9,
+    "category": "Groceries",
+    "brand": "Aashirvaad",
+    "dealer": "SuperMart",
+    "amount": 29130.85,
+    "transaction_date": "2026-02-01"
+  },
+  {
+    "branch_id": 8,
+    "category": "Groceries",
+    "brand": "Tata",
+    "dealer": "DailyNeeds",
+    "amount": 32441.23,
+    "transaction_date": "2026-03-17"
+  },
+  {
+    "branch_id": 8,
+    "category": "Groceries",
+    "brand": "Tata",
+    "dealer": "DailyNeeds",
+    "amount": 77982.17,
+    "transaction_date": "2026-02-02"
+  },
+  {
+    "branch_id": 7,
+    "category": "Clothing",
+    "brand": "Levis",
+    "dealer": "XYZ Distributors",
+    "amount": 69130.39,
+    "transaction_date": "2026-03-24"
+  },
+  {
+    "branch_id": 11,
+    "category": "Furniture",
+    "brand": "UrbanLadder",
+    "dealer": "ABC Traders",
+    "amount": 87877.95,
+    "transaction_date": "2026-04-01"
+  },
+  {
+    "branch_id": 9,
+    "category": "Furniture",
+    "brand": "Pepperfry",
+    "dealer": "SuperMart",
+    "amount": 99330.05,
+    "transaction_date": "2026-03-04"
+  },
+  {
+    "branch_id": 13,
+    "category": "Furniture",
+    "brand": "Ikea",
+    "dealer": "HomeNeeds",
+    "amount": 48446.52,
+    "transaction_date": "2026-02-25"
+  },
+  {
+    "branch_id": 13,
+    "category": "Groceries",
+    "brand": "Tata",
+    "dealer": "SuperMart",
+    "amount": 22087.53,
+    "transaction_date": "2026-03-11"
+  },
+  {
+    "branch_id": 8,
+    "category": "Clothing",
+    "brand": "Levis",
+    "dealer": "XYZ Distributors",
+    "amount": 85870.89,
+    "transaction_date": "2026-03-22"
+  },
+  {
+    "branch_id": 8,
+    "category": "Clothing",
+    "brand": "Levis",
+    "dealer": "TechStore",
+    "amount": 20677.57,
+    "transaction_date": "2026-01-20"
+  },
+  {
+    "branch_id": 12,
+    "category": "Groceries",
+    "brand": "Aashirvaad",
+    "dealer": "TechStore",
+    "amount": 27542.05,
+    "transaction_date": "2026-02-21"
+  },
+  {
+    "branch_id": 12,
+    "category": "Furniture",
+    "brand": "Pepperfry",
+    "dealer": "ABC Traders",
+    "amount": 16987.08,
+    "transaction_date": "2026-02-24"
+  },
+  {
+    "branch_id": 13,
+    "category": "Groceries",
+    "brand": "Aashirvaad",
+    "dealer": "SuperMart",
+    "amount": 82562.92,
+    "transaction_date": "2026-03-05"
+  },
+  {
+    "branch_id": 7,
+    "category": "Groceries",
+    "brand": "Tata",
+    "dealer": "TechStore",
+    "amount": 95152.5,
+    "transaction_date": "2026-01-17"
+  },
+  {
+    "branch_id": 11,
+    "category": "Electronics",
+    "brand": "Samsung",
+    "dealer": "FashionHub",
+    "amount": 57942.47,
+    "transaction_date": "2026-02-03"
+  },
+  {
+    "branch_id": 11,
+    "category": "Electronics",
+    "brand": "Sony",
+    "dealer": "XYZ Distributors",
+    "amount": 92797.03,
+    "transaction_date": "2026-01-30"
+  },
+  {
+    "branch_id": 12,
+    "category": "Electronics",
+    "brand": "OnePlus",
+    "dealer": "FashionHub",
+    "amount": 26583.32,
+    "transaction_date": "2026-03-26"
+  },
+  {
+    "branch_id": 8,
+    "category": "Clothing",
+    "brand": "Levis",
+    "dealer": "ElectroWorld",
+    "amount": 43721.72,
+    "transaction_date": "2026-02-08"
+  },
+  {
+    "branch_id": 11,
+    "category": "Clothing",
+    "brand": "H&M",
+    "dealer": "XYZ Distributors",
+    "amount": 64381.38,
+    "transaction_date": "2026-03-21"
+  },
+  {
+    "branch_id": 13,
+    "category": "Furniture",
+    "brand": "UrbanLadder",
+    "dealer": "HomeNeeds",
+    "amount": 90149.71,
+    "transaction_date": "2026-02-03"
+  },
+  {
+    "branch_id": 13,
+    "category": "Furniture",
+    "brand": "Ikea",
+    "dealer": "TechStore",
+    "amount": 73526.69,
+    "transaction_date": "2026-02-28"
+  },
+  {
+    "branch_id": 10,
+    "category": "Clothing",
+    "brand": "H&M",
+    "dealer": "SuperMart",
+    "amount": 64624.24,
+    "transaction_date": "2026-02-08"
+  },
+  {
+    "branch_id": 10,
+    "category": "Groceries",
+    "brand": "Aashirvaad",
+    "dealer": "TechStore",
+    "amount": 93122.9,
+    "transaction_date": "2026-02-12"
+  },
+  {
+    "branch_id": 9,
+    "category": "Groceries",
+    "brand": "Tata",
+    "dealer": "FashionHub",
+    "amount": 49965.66,
+    "transaction_date": "2026-03-15"
+  },
+  {
+    "branch_id": 8,
+    "category": "Electronics",
+    "brand": "LG",
+    "dealer": "DailyNeeds",
+    "amount": 82964.07,
+    "transaction_date": "2026-02-16"
+  },
+  {
+    "branch_id": 11,
+    "category": "Groceries",
+    "brand": "Aashirvaad",
+    "dealer": "SuperMart",
+    "amount": 90577.24,
+    "transaction_date": "2026-01-19"
+  },
+  {
+    "branch_id": 9,
+    "category": "Groceries",
+    "brand": "Tata",
+    "dealer": "ElectroWorld",
+    "amount": 55720.2,
+    "transaction_date": "2026-01-21"
+  },
+  {
+    "branch_id": 9,
+    "category": "Groceries",
+    "brand": "Tata",
+    "dealer": "ElectroWorld",
+    "amount": 94089.28,
+    "transaction_date": "2026-01-28"
+  },
+  {
+    "branch_id": 7,
+    "category": "Clothing",
+    "brand": "Levis",
+    "dealer": "ElectroWorld",
+    "amount": 87854.64,
+    "transaction_date": "2026-01-02"
+  },
+  {
+    "branch_id": 13,
+    "category": "Groceries",
+    "brand": "Aashirvaad",
+    "dealer": "XYZ Distributors",
+    "amount": 34804.14,
+    "transaction_date": "2026-03-07"
+  },
+  {
+    "branch_id": 11,
+    "category": "Furniture",
+    "brand": "UrbanLadder",
+    "dealer": "DailyNeeds",
+    "amount": 46742.83,
+    "transaction_date": "2026-03-01"
+  },
+  {
+    "branch_id": 7,
+    "category": "Furniture",
+    "brand": "Ikea",
+    "dealer": "ABC Traders",
+    "amount": 20785.67,
+    "transaction_date": "2026-01-14"
+  },
+  {
+    "branch_id": 7,
+    "category": "Clothing",
+    "brand": "Levis",
+    "dealer": "ElectroWorld",
+    "amount": 70772.47,
+    "transaction_date": "2026-01-23"
+  },
+  {
+    "branch_id": 12,
+    "category": "Groceries",
+    "brand": "Aashirvaad",
+    "dealer": "SuperMart",
+    "amount": 66773.71,
+    "transaction_date": "2026-03-30"
+  },
+  {
+    "branch_id": 11,
+    "category": "Clothing",
+    "brand": "Zara",
+    "dealer": "FashionHub",
+    "amount": 74624.5,
+    "transaction_date": "2026-01-27"
+  },
+  {
+    "branch_id": 8,
+    "category": "Furniture",
+    "brand": "UrbanLadder",
+    "dealer": "HomeNeeds",
+    "amount": 82103.45,
+    "transaction_date": "2026-03-18"
+  },
+  {
+    "branch_id": 8,
+    "category": "Furniture",
+    "brand": "Ikea",
+    "dealer": "HomeNeeds",
+    "amount": 75695.78,
+    "transaction_date": "2026-01-12"
+  },
+  {
+    "branch_id": 10,
+    "category": "Clothing",
+    "brand": "Levis",
+    "dealer": "DailyNeeds",
+    "amount": 10071.99,
+    "transaction_date": "2026-03-02"
+  },
+  {
+    "branch_id": 10,
+    "category": "Groceries",
+    "brand": "Tata",
+    "dealer": "DailyNeeds",
+    "amount": 39629.62,
+    "transaction_date": "2026-03-20"
+  },
+  {
+    "branch_id": 10,
+    "category": "Clothing",
+    "brand": "Zara",
+    "dealer": "ABC Traders",
+    "amount": 60016.01,
+    "transaction_date": "2026-01-06"
+  },
+  {
+    "branch_id": 10,
+    "category": "Electronics",
+    "brand": "Samsung",
+    "dealer": "TechStore",
+    "amount": 21909.41,
+    "transaction_date": "2026-01-30"
+  },
+  {
+    "branch_id": 8,
+    "category": "Clothing",
+    "brand": "Zara",
+    "dealer": "XYZ Distributors",
+    "amount": 48853.55,
+    "transaction_date": "2026-02-06"
+  },
+  {
+    "branch_id": 13,
+    "category": "Electronics",
+    "brand": "Sony",
+    "dealer": "SuperMart",
+    "amount": 77348.16,
+    "transaction_date": "2026-03-18"
+  },
+  {
+    "branch_id": 12,
+    "category": "Furniture",
+    "brand": "Pepperfry",
+    "dealer": "HomeNeeds",
+    "amount": 43274.95,
+    "transaction_date": "2026-02-17"
+  },
+  {
+    "branch_id": 8,
+    "category": "Furniture",
+    "brand": "Ikea",
+    "dealer": "ABC Traders",
+    "amount": 24246.03,
+    "transaction_date": "2026-01-17"
+  },
+  {
+    "branch_id": 11,
+    "category": "Electronics",
+    "brand": "Dell",
+    "dealer": "TechStore",
+    "amount": 61504.25,
+    "transaction_date": "2026-02-21"
+  },
+  {
+    "branch_id": 10,
+    "category": "Furniture",
+    "brand": "Pepperfry",
+    "dealer": "ABC Traders",
+    "amount": 73712.64,
+    "transaction_date": "2026-02-07"
+  },
+  {
+    "branch_id": 7,
+    "category": "Furniture",
+    "brand": "Ikea",
+    "dealer": "ABC Traders",
+    "amount": 78532.66,
+    "transaction_date": "2026-02-05"
+  },
+  {
+    "branch_id": 8,
+    "category": "Electronics",
+    "brand": "OnePlus",
+    "dealer": "HomeNeeds",
+    "amount": 97067.04,
+    "transaction_date": "2026-02-23"
+  },
+  {
+    "branch_id": 9,
+    "category": "Furniture",
+    "brand": "Ikea",
+    "dealer": "TechStore",
+    "amount": 59946.04,
+    "transaction_date": "2026-03-11"
+  },
+  {
+    "branch_id": 11,
+    "category": "Electronics",
+    "brand": "Apple",
+    "dealer": "HomeNeeds",
+    "amount": 96148.24,
+    "transaction_date": "2026-01-03"
+  },
+  {
+    "branch_id": 10,
+    "category": "Groceries",
+    "brand": "Aashirvaad",
+    "dealer": "ABC Traders",
+    "amount": 79687.51,
+    "transaction_date": "2026-01-17"
+  },
+  {
+    "branch_id": 10,
+    "category": "Electronics",
+    "brand": "OnePlus",
+    "dealer": "HomeNeeds",
+    "amount": 56276.19,
+    "transaction_date": "2026-01-27"
+  },
+  {
+    "branch_id": 12,
+    "category": "Clothing",
+    "brand": "Zara",
+    "dealer": "DailyNeeds",
+    "amount": 27615.87,
+    "transaction_date": "2026-03-09"
+  },
+  {
+    "branch_id": 8,
+    "category": "Furniture",
+    "brand": "Ikea",
+    "dealer": "FashionHub",
+    "amount": 27941.18,
+    "transaction_date": "2026-03-24"
+  },
+  {
+    "branch_id": 13,
+    "category": "Furniture",
+    "brand": "UrbanLadder",
+    "dealer": "SuperMart",
+    "amount": 88120.43,
+    "transaction_date": "2026-01-10"
+  },
+  {
+    "branch_id": 8,
+    "category": "Electronics",
+    "brand": "Sony",
+    "dealer": "DailyNeeds",
+    "amount": 23428.52,
+    "transaction_date": "2026-01-29"
+  },
+  {
+    "branch_id": 12,
+    "category": "Electronics",
+    "brand": "Dell",
+    "dealer": "ElectroWorld",
+    "amount": 7234.94,
+    "transaction_date": "2026-03-10"
+  },
+  {
+    "branch_id": 7,
+    "category": "Groceries",
+    "brand": "Aashirvaad",
+    "dealer": "XYZ Distributors",
+    "amount": 61987.69,
+    "transaction_date": "2026-02-15"
+  },
+  {
+    "branch_id": 12,
+    "category": "Furniture",
+    "brand": "Pepperfry",
+    "dealer": "SuperMart",
+    "amount": 62892.26,
+    "transaction_date": "2026-03-29"
+  },
+  {
+    "branch_id": 13,
+    "category": "Electronics",
+    "brand": "Dell",
+    "dealer": "HomeNeeds",
+    "amount": 49820.55,
+    "transaction_date": "2026-01-12"
+  },
+  {
+    "branch_id": 11,
+    "category": "Groceries",
+    "brand": "Tata",
+    "dealer": "SuperMart",
+    "amount": 33482.26,
+    "transaction_date": "2026-01-18"
+  },
+  {
+    "branch_id": 8,
+    "category": "Furniture",
+    "brand": "Ikea",
+    "dealer": "TechStore",
+    "amount": 76190.01,
+    "transaction_date": "2026-01-17"
+  },
+  {
+    "branch_id": 9,
+    "category": "Clothing",
+    "brand": "H&M",
+    "dealer": "ABC Traders",
+    "amount": 53742.5,
+    "transaction_date": "2026-01-02"
+  },
+  {
+    "branch_id": 10,
+    "category": "Clothing",
+    "brand": "Zara",
+    "dealer": "HomeNeeds",
+    "amount": 58359.79,
+    "transaction_date": "2026-02-20"
+  },
+  {
+    "branch_id": 13,
+    "category": "Groceries",
+    "brand": "Tata",
+    "dealer": "FashionHub",
+    "amount": 60690.29,
+    "transaction_date": "2026-02-21"
+  },
+  {
+    "branch_id": 11,
+    "category": "Groceries",
+    "brand": "Aashirvaad",
+    "dealer": "HomeNeeds",
+    "amount": 69091.78,
+    "transaction_date": "2026-03-24"
+  },
+  {
+    "branch_id": 10,
+    "category": "Clothing",
+    "brand": "H&M",
+    "dealer": "FashionHub",
+    "amount": 71516.86,
+    "transaction_date": "2026-02-27"
+  },
+  {
+    "branch_id": 8,
+    "category": "Furniture",
+    "brand": "Pepperfry",
+    "dealer": "ABC Traders",
+    "amount": 22221.54,
+    "transaction_date": "2026-02-11"
+  },
+  {
+    "branch_id": 11,
+    "category": "Furniture",
+    "brand": "Ikea",
+    "dealer": "TechStore",
+    "amount": 40548.43,
+    "transaction_date": "2026-02-21"
+  },
+  {
+    "branch_id": 10,
+    "category": "Electronics",
+    "brand": "Samsung",
+    "dealer": "XYZ Distributors",
+    "amount": 84907.92,
+    "transaction_date": "2026-03-23"
+  },
+  {
+    "branch_id": 9,
+    "category": "Clothing",
+    "brand": "Levis",
+    "dealer": "SuperMart",
+    "amount": 92535.57,
+    "transaction_date": "2026-03-09"
+  },
+  {
+    "branch_id": 11,
+    "category": "Furniture",
+    "brand": "Pepperfry",
+    "dealer": "FashionHub",
+    "amount": 85010.6,
+    "transaction_date": "2026-03-05"
+  },
+  {
+    "branch_id": 9,
+    "category": "Clothing",
+    "brand": "H&M",
+    "dealer": "SuperMart",
+    "amount": 77986.47,
+    "transaction_date": "2026-01-23"
+  },
+  {
+    "branch_id": 13,
+    "category": "Furniture",
+    "brand": "UrbanLadder",
+    "dealer": "SuperMart",
+    "amount": 54732.26,
+    "transaction_date": "2026-02-03"
+  },
+  {
+    "branch_id": 13,
+    "category": "Electronics",
+    "brand": "Dell",
+    "dealer": "FashionHub",
+    "amount": 86171.23,
+    "transaction_date": "2026-03-29"
+  },
+  {
+    "branch_id": 11,
+    "category": "Groceries",
+    "brand": "Aashirvaad",
+    "dealer": "ElectroWorld",
+    "amount": 34653.75,
+    "transaction_date": "2026-02-14"
+  },
+  {
+    "branch_id": 13,
+    "category": "Electronics",
+    "brand": "Apple",
+    "dealer": "ABC Traders",
+    "amount": 90406.74,
+    "transaction_date": "2026-03-08"
+  },
+  {
+    "branch_id": 7,
+    "category": "Electronics",
+    "brand": "LG",
+    "dealer": "HomeNeeds",
+    "amount": 76795.41,
+    "transaction_date": "2026-03-29"
+  },
+  {
+    "branch_id": 8,
+    "category": "Groceries",
+    "brand": "Tata",
+    "dealer": "TechStore",
+    "amount": 37825.34,
+    "transaction_date": "2026-01-07"
+  },
+  {
+    "branch_id": 12,
+    "category": "Groceries",
+    "brand": "Aashirvaad",
+    "dealer": "XYZ Distributors",
+    "amount": 48360.89,
+    "transaction_date": "2026-03-28"
+  },
+  {
+    "branch_id": 9,
+    "category": "Electronics",
+    "brand": "LG",
+    "dealer": "FashionHub",
+    "amount": 96216.75,
+    "transaction_date": "2026-02-10"
+  },
+  {
+    "branch_id": 10,
+    "category": "Electronics",
+    "brand": "Apple",
+    "dealer": "DailyNeeds",
+    "amount": 21234.81,
+    "transaction_date": "2026-02-17"
+  },
+  {
+    "branch_id": 12,
+    "category": "Clothing",
+    "brand": "H&M",
+    "dealer": "HomeNeeds",
+    "amount": 13727.01,
+    "transaction_date": "2026-02-06"
+  },
+  {
+    "branch_id": 10,
+    "category": "Clothing",
+    "brand": "H&M",
+    "dealer": "FashionHub",
+    "amount": 74832.67,
+    "transaction_date": "2026-01-30"
+  },
+  {
+    "branch_id": 9,
+    "category": "Groceries",
+    "brand": "Tata",
+    "dealer": "TechStore",
+    "amount": 20244.55,
+    "transaction_date": "2026-03-21"
+  },
+  {
+    "branch_id": 11,
+    "category": "Furniture",
+    "brand": "UrbanLadder",
+    "dealer": "ElectroWorld",
+    "amount": 5400.76,
+    "transaction_date": "2026-02-27"
+  },
+  {
+    "branch_id": 13,
+    "category": "Electronics",
+    "brand": "Dell",
+    "dealer": "FashionHub",
+    "amount": 47089.6,
+    "transaction_date": "2026-01-17"
+  },
+  {
+    "branch_id": 10,
+    "category": "Furniture",
+    "brand": "UrbanLadder",
+    "dealer": "TechStore",
+    "amount": 16105.81,
+    "transaction_date": "2026-03-27"
+  },
+  {
+    "branch_id": 11,
+    "category": "Groceries",
+    "brand": "Tata",
+    "dealer": "ElectroWorld",
+    "amount": 13475.3,
+    "transaction_date": "2026-01-14"
+  },
+  {
+    "branch_id": 11,
+    "category": "Electronics",
+    "brand": "OnePlus",
+    "dealer": "FashionHub",
+    "amount": 20513.85,
+    "transaction_date": "2026-01-06"
+  },
+  {
+    "branch_id": 7,
+    "category": "Groceries",
+    "brand": "Aashirvaad",
+    "dealer": "TechStore",
+    "amount": 73887.96,
+    "transaction_date": "2026-03-04"
+  },
+  {
+    "branch_id": 11,
+    "category": "Furniture",
+    "brand": "Pepperfry",
+    "dealer": "SuperMart",
+    "amount": 37937.84,
+    "transaction_date": "2026-03-13"
+  },
+  {
+    "branch_id": 10,
+    "category": "Clothing",
+    "brand": "H&M",
+    "dealer": "FashionHub",
+    "amount": 93584.29,
+    "transaction_date": "2026-01-27"
+  },
+  {
+    "branch_id": 7,
+    "category": "Electronics",
+    "brand": "Dell",
+    "dealer": "DailyNeeds",
+    "amount": 31500.02,
+    "transaction_date": "2026-01-01"
+  },
+  {
+    "branch_id": 12,
+    "category": "Furniture",
+    "brand": "Pepperfry",
+    "dealer": "HomeNeeds",
+    "amount": 85949.68,
+    "transaction_date": "2026-02-24"
+  },
+  {
+    "branch_id": 9,
+    "category": "Electronics",
+    "brand": "Sony",
+    "dealer": "DailyNeeds",
+    "amount": 99758.39,
+    "transaction_date": "2026-03-02"
+  },
+  {
+    "branch_id": 13,
+    "category": "Furniture",
+    "brand": "Ikea",
+    "dealer": "XYZ Distributors",
+    "amount": 56889.78,
+    "transaction_date": "2026-03-10"
+  },
+  {
+    "branch_id": 9,
+    "category": "Groceries",
+    "brand": "Tata",
+    "dealer": "FashionHub",
+    "amount": 66574.08,
+    "transaction_date": "2026-01-08"
+  },
+  {
+    "branch_id": 11,
+    "category": "Electronics",
+    "brand": "LG",
+    "dealer": "ABC Traders",
+    "amount": 89649.02,
+    "transaction_date": "2026-01-16"
+  },
+  {
+    "branch_id": 10,
+    "category": "Electronics",
+    "brand": "Samsung",
+    "dealer": "ElectroWorld",
+    "amount": 76230.28,
+    "transaction_date": "2026-01-13"
+  },
+  {
+    "branch_id": 9,
+    "category": "Electronics",
+    "brand": "Apple",
+    "dealer": "TechStore",
+    "amount": 8358.14,
+    "transaction_date": "2026-03-04"
+  },
+  {
+    "branch_id": 11,
+    "category": "Clothing",
+    "brand": "Levis",
+    "dealer": "XYZ Distributors",
+    "amount": 22768.76,
+    "transaction_date": "2026-02-27"
+  },
+  {
+    "branch_id": 10,
+    "category": "Groceries",
+    "brand": "Aashirvaad",
+    "dealer": "DailyNeeds",
+    "amount": 58023.91,
+    "transaction_date": "2026-02-26"
+  },
+  {
+    "branch_id": 12,
+    "category": "Clothing",
+    "brand": "Zara",
+    "dealer": "TechStore",
+    "amount": 6036.47,
+    "transaction_date": "2026-03-22"
+  },
+  {
+    "branch_id": 11,
+    "category": "Electronics",
+    "brand": "Samsung",
+    "dealer": "HomeNeeds",
+    "amount": 13674.65,
+    "transaction_date": "2026-03-04"
+  },
+  {
+    "branch_id": 8,
+    "category": "Groceries",
+    "brand": "Aashirvaad",
+    "dealer": "TechStore",
+    "amount": 35613.75,
+    "transaction_date": "2026-02-15"
+  },
+  {
+    "branch_id": 13,
+    "category": "Groceries",
+    "brand": "Tata",
+    "dealer": "TechStore",
+    "amount": 58535.24,
+    "transaction_date": "2026-01-16"
+  },
+  {
+    "branch_id": 7,
+    "category": "Electronics",
+    "brand": "Dell",
+    "dealer": "HomeNeeds",
+    "amount": 83081.03,
+    "transaction_date": "2026-03-22"
+  },
+  {
+    "branch_id": 9,
+    "category": "Furniture",
+    "brand": "Pepperfry",
+    "dealer": "ABC Traders",
+    "amount": 27000.76,
+    "transaction_date": "2026-01-04"
+  },
+  {
+    "branch_id": 9,
+    "category": "Groceries",
+    "brand": "Aashirvaad",
+    "dealer": "ABC Traders",
+    "amount": 30190.56,
+    "transaction_date": "2026-01-20"
+  },
+  {
+    "branch_id": 9,
+    "category": "Furniture",
+    "brand": "Pepperfry",
+    "dealer": "DailyNeeds",
+    "amount": 53686.46,
+    "transaction_date": "2026-03-27"
+  },
+  {
+    "branch_id": 13,
+    "category": "Groceries",
+    "brand": "Tata",
+    "dealer": "HomeNeeds",
+    "amount": 9511.16,
+    "transaction_date": "2026-02-04"
+  },
+  {
+    "branch_id": 11,
+    "category": "Clothing",
+    "brand": "Levis",
+    "dealer": "XYZ Distributors",
+    "amount": 19216.46,
+    "transaction_date": "2026-03-15"
+  },
+  {
+    "branch_id": 13,
+    "category": "Electronics",
+    "brand": "OnePlus",
+    "dealer": "TechStore",
+    "amount": 93385.03,
+    "transaction_date": "2026-01-20"
+  },
+  {
+    "branch_id": 9,
+    "category": "Groceries",
+    "brand": "Aashirvaad",
+    "dealer": "SuperMart",
+    "amount": 67095.43,
+    "transaction_date": "2026-03-25"
+  },
+  {
+    "branch_id": 10,
+    "category": "Furniture",
+    "brand": "Pepperfry",
+    "dealer": "SuperMart",
+    "amount": 16342.61,
+    "transaction_date": "2026-02-04"
+  },
+  {
+    "branch_id": 8,
+    "category": "Clothing",
+    "brand": "Levis",
+    "dealer": "SuperMart",
+    "amount": 11631.78,
+    "transaction_date": "2026-03-05"
+  },
+  {
+    "branch_id": 8,
+    "category": "Clothing",
+    "brand": "H&M",
+    "dealer": "SuperMart",
+    "amount": 85319.97,
+    "transaction_date": "2026-02-25"
+  },
+  {
+    "branch_id": 13,
+    "category": "Furniture",
+    "brand": "Pepperfry",
+    "dealer": "DailyNeeds",
+    "amount": 12491.92,
+    "transaction_date": "2026-02-06"
+  },
+  {
+    "branch_id": 10,
+    "category": "Furniture",
+    "brand": "Pepperfry",
+    "dealer": "DailyNeeds",
+    "amount": 26980.92,
+    "transaction_date": "2026-01-14"
+  },
+  {
+    "branch_id": 13,
+    "category": "Clothing",
+    "brand": "Levis",
+    "dealer": "ABC Traders",
+    "amount": 22525.54,
+    "transaction_date": "2026-03-02"
+  },
+  {
+    "branch_id": 7,
+    "category": "Electronics",
+    "brand": "Samsung",
+    "dealer": "SuperMart",
+    "amount": 99433.07,
+    "transaction_date": "2026-03-06"
+  },
+  {
+    "branch_id": 7,
+    "category": "Furniture",
+    "brand": "Ikea",
+    "dealer": "ABC Traders",
+    "amount": 34499.88,
+    "transaction_date": "2026-02-18"
+  },
+  {
+    "branch_id": 7,
+    "category": "Furniture",
+    "brand": "Pepperfry",
+    "dealer": "SuperMart",
+    "amount": 97717.02,
+    "transaction_date": "2026-02-27"
+  },
+  {
+    "branch_id": 11,
+    "category": "Furniture",
+    "brand": "UrbanLadder",
+    "dealer": "DailyNeeds",
+    "amount": 40452.73,
+    "transaction_date": "2026-03-09"
+  },
+  {
+    "branch_id": 7,
+    "category": "Groceries",
+    "brand": "Tata",
+    "dealer": "TechStore",
+    "amount": 42654.06,
+    "transaction_date": "2026-01-02"
+  },
+  {
+    "branch_id": 7,
+    "category": "Electronics",
+    "brand": "Dell",
+    "dealer": "XYZ Distributors",
+    "amount": 79304.82,
+    "transaction_date": "2026-03-12"
+  },
+  {
+    "branch_id": 9,
+    "category": "Clothing",
+    "brand": "H&M",
+    "dealer": "HomeNeeds",
+    "amount": 72108.92,
+    "transaction_date": "2026-01-08"
+  },
+  {
+    "branch_id": 13,
+    "category": "Electronics",
+    "brand": "Dell",
+    "dealer": "DailyNeeds",
+    "amount": 28196.78,
+    "transaction_date": "2026-03-27"
+  },
+  {
+    "branch_id": 12,
+    "category": "Groceries",
+    "brand": "Tata",
+    "dealer": "HomeNeeds",
+    "amount": 90219.86,
+    "transaction_date": "2026-03-01"
+  },
+  {
+    "branch_id": 8,
+    "category": "Furniture",
+    "brand": "Pepperfry",
+    "dealer": "TechStore",
+    "amount": 72669.97,
+    "transaction_date": "2026-03-03"
+  },
+  {
+    "branch_id": 11,
+    "category": "Groceries",
+    "brand": "Aashirvaad",
+    "dealer": "ElectroWorld",
+    "amount": 9851.55,
+    "transaction_date": "2026-03-19"
+  },
+  {
+    "branch_id": 11,
+    "category": "Clothing",
+    "brand": "Zara",
+    "dealer": "ABC Traders",
+    "amount": 20418.61,
+    "transaction_date": "2026-03-09"
+  },
+  {
+    "branch_id": 13,
+    "category": "Electronics",
+    "brand": "Apple",
+    "dealer": "FashionHub",
+    "amount": 89693.46,
+    "transaction_date": "2026-03-08"
+  },
+  {
+    "branch_id": 10,
+    "category": "Furniture",
+    "brand": "UrbanLadder",
+    "dealer": "TechStore",
+    "amount": 37097.55,
+    "transaction_date": "2026-02-09"
+  },
+  {
+    "branch_id": 9,
+    "category": "Groceries",
+    "brand": "Tata",
+    "dealer": "ABC Traders",
+    "amount": 20557.15,
+    "transaction_date": "2026-02-18"
+  },
+  {
+    "branch_id": 10,
+    "category": "Furniture",
+    "brand": "Ikea",
+    "dealer": "SuperMart",
+    "amount": 49274.43,
+    "transaction_date": "2026-02-03"
+  },
+  {
+    "branch_id": 13,
+    "category": "Electronics",
+    "brand": "Sony",
+    "dealer": "XYZ Distributors",
+    "amount": 34957.75,
+    "transaction_date": "2026-02-26"
+  },
+  {
+    "branch_id": 7,
+    "category": "Electronics",
+    "brand": "OnePlus",
+    "dealer": "TechStore",
+    "amount": 77582.48,
+    "transaction_date": "2026-03-21"
+  },
+  {
+    "branch_id": 12,
+    "category": "Furniture",
+    "brand": "Ikea",
+    "dealer": "FashionHub",
+    "amount": 8560.34,
+    "transaction_date": "2026-03-05"
+  },
+  {
+    "branch_id": 8,
+    "category": "Clothing",
+    "brand": "H&M",
+    "dealer": "SuperMart",
+    "amount": 38781.45,
+    "transaction_date": "2026-03-10"
+  },
+  {
+    "branch_id": 8,
+    "category": "Electronics",
+    "brand": "Apple",
+    "dealer": "TechStore",
+    "amount": 65625.18,
+    "transaction_date": "2026-03-24"
+  },
+  {
+    "branch_id": 13,
+    "category": "Clothing",
+    "brand": "Levis",
+    "dealer": "ABC Traders",
+    "amount": 31114.5,
+    "transaction_date": "2026-03-10"
+  },
+  {
+    "branch_id": 13,
+    "category": "Groceries",
+    "brand": "Tata",
+    "dealer": "ABC Traders",
+    "amount": 20598.18,
+    "transaction_date": "2026-02-26"
+  },
+  {
+    "branch_id": 11,
+    "category": "Electronics",
+    "brand": "OnePlus",
+    "dealer": "XYZ Distributors",
+    "amount": 69598.33,
+    "transaction_date": "2026-01-29"
+  },
+  {
+    "branch_id": 12,
+    "category": "Groceries",
+    "brand": "Tata",
+    "dealer": "SuperMart",
+    "amount": 62665.06,
+    "transaction_date": "2026-02-03"
+  },
+  {
+    "branch_id": 7,
+    "category": "Furniture",
+    "brand": "Pepperfry",
+    "dealer": "ABC Traders",
+    "amount": 56811.04,
+    "transaction_date": "2026-02-10"
+  },
+  {
+    "branch_id": 13,
+    "category": "Groceries",
+    "brand": "Aashirvaad",
+    "dealer": "ABC Traders",
+    "amount": 59851.74,
+    "transaction_date": "2026-01-16"
+  },
+  {
+    "branch_id": 11,
+    "category": "Electronics",
+    "brand": "Samsung",
+    "dealer": "SuperMart",
+    "amount": 94426.53,
+    "transaction_date": "2026-01-11"
+  },
+  {
+    "branch_id": 13,
+    "category": "Furniture",
+    "brand": "Ikea",
+    "dealer": "HomeNeeds",
+    "amount": 27927.2,
+    "transaction_date": "2026-01-13"
+  },
+  {
+    "branch_id": 13,
+    "category": "Groceries",
+    "brand": "Tata",
+    "dealer": "ABC Traders",
+    "amount": 84995.24,
+    "transaction_date": "2026-03-02"
+  },
+  {
+    "branch_id": 8,
+    "category": "Furniture",
+    "brand": "UrbanLadder",
+    "dealer": "HomeNeeds",
+    "amount": 62976.32,
+    "transaction_date": "2026-02-17"
+  },
+  {
+    "branch_id": 13,
+    "category": "Furniture",
+    "brand": "Pepperfry",
+    "dealer": "DailyNeeds",
+    "amount": 95208.72,
+    "transaction_date": "2026-02-24"
+  },
+  {
+    "branch_id": 9,
+    "category": "Furniture",
+    "brand": "Pepperfry",
+    "dealer": "ABC Traders",
+    "amount": 38911.49,
+    "transaction_date": "2026-02-02"
+  },
+  {
+    "branch_id": 8,
+    "category": "Groceries",
+    "brand": "Tata",
+    "dealer": "DailyNeeds",
+    "amount": 24532.66,
+    "transaction_date": "2026-02-21"
+  },
+  {
+    "branch_id": 8,
+    "category": "Furniture",
+    "brand": "UrbanLadder",
+    "dealer": "ABC Traders",
+    "amount": 87804.45,
+    "transaction_date": "2026-01-06"
+  },
+  {
+    "branch_id": 13,
+    "category": "Electronics",
+    "brand": "Samsung",
+    "dealer": "HomeNeeds",
+    "amount": 94131.71,
+    "transaction_date": "2026-03-22"
+  },
+  {
+    "branch_id": 12,
+    "category": "Furniture",
+    "brand": "Pepperfry",
+    "dealer": "DailyNeeds",
+    "amount": 57928.3,
+    "transaction_date": "2026-02-07"
+  },
+  {
+    "branch_id": 8,
+    "category": "Electronics",
+    "brand": "OnePlus",
+    "dealer": "XYZ Distributors",
+    "amount": 71851.08,
+    "transaction_date": "2026-03-09"
+  },
+  {
+    "branch_id": 8,
+    "category": "Furniture",
+    "brand": "UrbanLadder",
+    "dealer": "SuperMart",
+    "amount": 85433.71,
+    "transaction_date": "2026-02-25"
+  },
+  {
+    "branch_id": 7,
+    "category": "Electronics",
+    "brand": "Dell",
+    "dealer": "FashionHub",
+    "amount": 51225.72,
+    "transaction_date": "2026-01-09"
+  },
+  {
+    "branch_id": 12,
+    "category": "Furniture",
+    "brand": "UrbanLadder",
+    "dealer": "ABC Traders",
+    "amount": 81831.33,
+    "transaction_date": "2026-01-22"
+  },
+  {
+    "branch_id": 12,
+    "category": "Electronics",
+    "brand": "Apple",
+    "dealer": "ElectroWorld",
+    "amount": 36669.6,
+    "transaction_date": "2026-01-01"
+  },
+  {
+    "branch_id": 9,
+    "category": "Electronics",
+    "brand": "Sony",
+    "dealer": "DailyNeeds",
+    "amount": 56012.37,
+    "transaction_date": "2026-03-13"
+  },
+  {
+    "branch_id": 11,
+    "category": "Furniture",
+    "brand": "UrbanLadder",
+    "dealer": "FashionHub",
+    "amount": 22747.85,
+    "transaction_date": "2026-01-17"
+  },
+  {
+    "branch_id": 13,
+    "category": "Electronics",
+    "brand": "Dell",
+    "dealer": "ElectroWorld",
+    "amount": 15140.38,
+    "transaction_date": "2026-01-29"
+  },
+  {
+    "branch_id": 9,
+    "category": "Groceries",
+    "brand": "Aashirvaad",
+    "dealer": "DailyNeeds",
+    "amount": 74328.07,
+    "transaction_date": "2026-02-25"
+  },
+  {
+    "branch_id": 7,
+    "category": "Furniture",
+    "brand": "Pepperfry",
+    "dealer": "ABC Traders",
+    "amount": 75337.8,
+    "transaction_date": "2026-02-07"
+  },
+  {
+    "branch_id": 11,
+    "category": "Clothing",
+    "brand": "H&M",
+    "dealer": "SuperMart",
+    "amount": 74692.41,
+    "transaction_date": "2026-03-09"
+  },
+  {
+    "branch_id": 9,
+    "category": "Clothing",
+    "brand": "Levis",
+    "dealer": "HomeNeeds",
+    "amount": 29614.83,
+    "transaction_date": "2026-03-03"
+  },
+  {
+    "branch_id": 11,
+    "category": "Clothing",
+    "brand": "Zara",
+    "dealer": "TechStore",
+    "amount": 96511.55,
+    "transaction_date": "2026-03-10"
+  },
+  {
+    "branch_id": 9,
+    "category": "Clothing",
+    "brand": "Zara",
+    "dealer": "FashionHub",
+    "amount": 95895.65,
+    "transaction_date": "2026-02-18"
+  },
+  {
+    "branch_id": 10,
+    "category": "Electronics",
+    "brand": "Dell",
+    "dealer": "HomeNeeds",
+    "amount": 69397.88,
+    "transaction_date": "2026-02-23"
+  },
+  {
+    "branch_id": 10,
+    "category": "Clothing",
+    "brand": "H&M",
+    "dealer": "ElectroWorld",
+    "amount": 28847.34,
+    "transaction_date": "2026-03-07"
+  },
+  {
+    "branch_id": 12,
+    "category": "Groceries",
+    "brand": "Tata",
+    "dealer": "TechStore",
+    "amount": 72302.72,
+    "transaction_date": "2026-02-17"
+  },
+  {
+    "branch_id": 9,
+    "category": "Furniture",
+    "brand": "Ikea",
+    "dealer": "SuperMart",
+    "amount": 48353.52,
+    "transaction_date": "2026-02-26"
+  },
+  {
+    "branch_id": 12,
+    "category": "Electronics",
+    "brand": "Apple",
+    "dealer": "ElectroWorld",
+    "amount": 82354.96,
+    "transaction_date": "2026-03-27"
+  },
+  {
+    "branch_id": 10,
+    "category": "Groceries",
+    "brand": "Aashirvaad",
+    "dealer": "ElectroWorld",
+    "amount": 77414.61,
+    "transaction_date": "2026-01-12"
+  },
+  {
+    "branch_id": 9,
+    "category": "Electronics",
+    "brand": "Dell",
+    "dealer": "FashionHub",
+    "amount": 91868.34,
+    "transaction_date": "2026-02-23"
+  },
+  {
+    "branch_id": 10,
+    "category": "Clothing",
+    "brand": "Levis",
+    "dealer": "HomeNeeds",
+    "amount": 22867.5,
+    "transaction_date": "2026-03-28"
+  },
+  {
+    "branch_id": 9,
+    "category": "Furniture",
+    "brand": "Ikea",
+    "dealer": "XYZ Distributors",
+    "amount": 88177.03,
+    "transaction_date": "2026-01-20"
+  },
+  {
+    "branch_id": 10,
+    "category": "Electronics",
+    "brand": "LG",
+    "dealer": "SuperMart",
+    "amount": 95388.34,
+    "transaction_date": "2026-03-16"
+  },
+  {
+    "branch_id": 10,
+    "category": "Furniture",
+    "brand": "Ikea",
+    "dealer": "HomeNeeds",
+    "amount": 75906.28,
+    "transaction_date": "2026-02-27"
+  },
+  {
+    "branch_id": 7,
+    "category": "Clothing",
+    "brand": "Zara",
+    "dealer": "SuperMart",
+    "amount": 40907.33,
+    "transaction_date": "2026-02-21"
+  },
+  {
+    "branch_id": 10,
+    "category": "Clothing",
+    "brand": "H&M",
+    "dealer": "HomeNeeds",
+    "amount": 88611.6,
+    "transaction_date": "2026-01-21"
+  },
+  {
+    "branch_id": 13,
+    "category": "Groceries",
+    "brand": "Tata",
+    "dealer": "DailyNeeds",
+    "amount": 40000.82,
+    "transaction_date": "2026-03-05"
+  },
+  {
+    "branch_id": 7,
+    "category": "Groceries",
+    "brand": "Tata",
+    "dealer": "ABC Traders",
+    "amount": 29898.52,
+    "transaction_date": "2026-03-17"
+  },
+  {
+    "branch_id": 10,
+    "category": "Electronics",
+    "brand": "Sony",
+    "dealer": "ABC Traders",
+    "amount": 58534.17,
+    "transaction_date": "2026-02-07"
+  },
+  {
+    "branch_id": 8,
+    "category": "Groceries",
+    "brand": "Aashirvaad",
+    "dealer": "TechStore",
+    "amount": 41761.79,
+    "transaction_date": "2026-03-11"
+  },
+  {
+    "branch_id": 13,
+    "category": "Clothing",
+    "brand": "Levis",
+    "dealer": "FashionHub",
+    "amount": 48022.06,
+    "transaction_date": "2026-03-18"
+  },
+  {
+    "branch_id": 10,
+    "category": "Clothing",
+    "brand": "H&M",
+    "dealer": "FashionHub",
+    "amount": 64476.52,
+    "transaction_date": "2026-01-21"
+  },
+  {
+    "branch_id": 13,
+    "category": "Electronics",
+    "brand": "OnePlus",
+    "dealer": "TechStore",
+    "amount": 39032.24,
+    "transaction_date": "2026-01-23"
+  },
+  {
+    "branch_id": 10,
+    "category": "Groceries",
+    "brand": "Aashirvaad",
+    "dealer": "FashionHub",
+    "amount": 5195.67,
+    "transaction_date": "2026-02-03"
+  },
+  {
+    "branch_id": 10,
+    "category": "Electronics",
+    "brand": "LG",
+    "dealer": "ABC Traders",
+    "amount": 6510.33,
+    "transaction_date": "2026-02-10"
+  },
+  {
+    "branch_id": 11,
+    "category": "Furniture",
+    "brand": "Pepperfry",
+    "dealer": "SuperMart",
+    "amount": 32433.66,
+    "transaction_date": "2026-03-10"
+  },
+  {
+    "branch_id": 8,
+    "category": "Groceries",
+    "brand": "Aashirvaad",
+    "dealer": "TechStore",
+    "amount": 32469.98,
+    "transaction_date": "2026-03-21"
+  },
+  {
+    "branch_id": 9,
+    "category": "Clothing",
+    "brand": "Levis",
+    "dealer": "TechStore",
+    "amount": 76787.39,
+    "transaction_date": "2026-01-30"
+  },
+  {
+    "branch_id": 11,
+    "category": "Electronics",
+    "brand": "OnePlus",
+    "dealer": "SuperMart",
+    "amount": 77059.79,
+    "transaction_date": "2026-01-01"
+  },
+  {
+    "branch_id": 13,
+    "category": "Clothing",
+    "brand": "Levis",
+    "dealer": "FashionHub",
+    "amount": 96543.85,
+    "transaction_date": "2026-03-09"
+  },
+  {
+    "branch_id": 7,
+    "category": "Furniture",
+    "brand": "Ikea",
+    "dealer": "ABC Traders",
+    "amount": 15632.38,
+    "transaction_date": "2026-03-11"
+  },
+  {
+    "branch_id": 10,
+    "category": "Groceries",
+    "brand": "Tata",
+    "dealer": "XYZ Distributors",
+    "amount": 60134.32,
+    "transaction_date": "2026-03-18"
+  },
+  {
+    "branch_id": 13,
+    "category": "Groceries",
+    "brand": "Aashirvaad",
+    "dealer": "SuperMart",
+    "amount": 95380.09,
+    "transaction_date": "2026-03-30"
+  },
+  {
+    "branch_id": 7,
+    "category": "Groceries",
+    "brand": "Tata",
+    "dealer": "HomeNeeds",
+    "amount": 95135.62,
+    "transaction_date": "2026-01-17"
+  },
+  {
+    "branch_id": 13,
+    "category": "Electronics",
+    "brand": "Sony",
+    "dealer": "HomeNeeds",
+    "amount": 94902.3,
+    "transaction_date": "2026-03-05"
+  },
+  {
+    "branch_id": 8,
+    "category": "Furniture",
+    "brand": "UrbanLadder",
+    "dealer": "FashionHub",
+    "amount": 49706.39,
+    "transaction_date": "2026-01-19"
+  },
+  {
+    "branch_id": 13,
+    "category": "Clothing",
+    "brand": "Levis",
+    "dealer": "FashionHub",
+    "amount": 95894.21,
+    "transaction_date": "2026-01-31"
+  },
+  {
+    "branch_id": 11,
+    "category": "Electronics",
+    "brand": "Sony",
+    "dealer": "ElectroWorld",
+    "amount": 76656.3,
+    "transaction_date": "2026-03-01"
+  },
+  {
+    "branch_id": 11,
+    "category": "Electronics",
+    "brand": "Dell",
+    "dealer": "TechStore",
+    "amount": 43418.11,
+    "transaction_date": "2026-01-16"
+  },
+  {
+    "branch_id": 8,
+    "category": "Electronics",
+    "brand": "Sony",
+    "dealer": "SuperMart",
+    "amount": 18839.91,
+    "transaction_date": "2026-03-13"
+  },
+  {
+    "branch_id": 10,
+    "category": "Furniture",
+    "brand": "Ikea",
+    "dealer": "DailyNeeds",
+    "amount": 33599.17,
+    "transaction_date": "2026-03-05"
+  },
+  {
+    "branch_id": 11,
+    "category": "Clothing",
+    "brand": "Zara",
+    "dealer": "ElectroWorld",
+    "amount": 17692.08,
+    "transaction_date": "2026-03-13"
+  },
+  {
+    "branch_id": 9,
+    "category": "Clothing",
+    "brand": "H&M",
+    "dealer": "ElectroWorld",
+    "amount": 81540.64,
+    "transaction_date": "2026-01-27"
+  },
+  {
+    "branch_id": 9,
+    "category": "Groceries",
+    "brand": "Tata",
+    "dealer": "SuperMart",
+    "amount": 88577.4,
+    "transaction_date": "2026-01-28"
+  },
+  {
+    "branch_id": 10,
+    "category": "Furniture",
+    "brand": "UrbanLadder",
+    "dealer": "SuperMart",
+    "amount": 98359.83,
+    "transaction_date": "2026-03-14"
+  },
+  {
+    "branch_id": 12,
+    "category": "Electronics",
+    "brand": "Apple",
+    "dealer": "DailyNeeds",
+    "amount": 75384.09,
+    "transaction_date": "2026-01-07"
+  },
+  {
+    "branch_id": 8,
+    "category": "Groceries",
+    "brand": "Aashirvaad",
+    "dealer": "TechStore",
+    "amount": 61881.12,
+    "transaction_date": "2026-03-19"
+  },
+  {
+    "branch_id": 11,
+    "category": "Clothing",
+    "brand": "Levis",
+    "dealer": "TechStore",
+    "amount": 82542.84,
+    "transaction_date": "2026-01-25"
+  },
+  {
+    "branch_id": 10,
+    "category": "Electronics",
+    "brand": "Apple",
+    "dealer": "FashionHub",
+    "amount": 7566.42,
+    "transaction_date": "2026-01-18"
+  },
+  {
+    "branch_id": 10,
+    "category": "Furniture",
+    "brand": "UrbanLadder",
+    "dealer": "FashionHub",
+    "amount": 93932.74,
+    "transaction_date": "2026-03-07"
+  },
+  {
+    "branch_id": 9,
+    "category": "Furniture",
+    "brand": "Ikea",
+    "dealer": "HomeNeeds",
+    "amount": 5212.07,
+    "transaction_date": "2026-02-15"
+  },
+  {
+    "branch_id": 8,
+    "category": "Furniture",
+    "brand": "Pepperfry",
+    "dealer": "TechStore",
+    "amount": 68503.7,
+    "transaction_date": "2026-02-05"
+  },
+  {
+    "branch_id": 12,
+    "category": "Groceries",
+    "brand": "Tata",
+    "dealer": "FashionHub",
+    "amount": 54827.03,
+    "transaction_date": "2026-01-16"
+  },
+  {
+    "branch_id": 12,
+    "category": "Electronics",
+    "brand": "Samsung",
+    "dealer": "FashionHub",
+    "amount": 76440.44,
+    "transaction_date": "2026-03-12"
+  },
+  {
+    "branch_id": 13,
+    "category": "Groceries",
+    "brand": "Aashirvaad",
+    "dealer": "ElectroWorld",
+    "amount": 25575.05,
+    "transaction_date": "2026-02-20"
+  },
+  {
+    "branch_id": 12,
+    "category": "Furniture",
+    "brand": "Ikea",
+    "dealer": "TechStore",
+    "amount": 98720.78,
+    "transaction_date": "2026-03-14"
+  },
+  {
+    "branch_id": 13,
+    "category": "Electronics",
+    "brand": "Apple",
+    "dealer": "SuperMart",
+    "amount": 79932.05,
+    "transaction_date": "2026-01-17"
+  },
+  {
+    "branch_id": 9,
+    "category": "Electronics",
+    "brand": "Sony",
+    "dealer": "ABC Traders",
+    "amount": 12342.33,
+    "transaction_date": "2026-02-02"
+  },
+  {
+    "branch_id": 8,
+    "category": "Electronics",
+    "brand": "Sony",
+    "dealer": "TechStore",
+    "amount": 66702.1,
+    "transaction_date": "2026-02-14"
+  },
+  {
+    "branch_id": 7,
+    "category": "Clothing",
+    "brand": "H&M",
+    "dealer": "FashionHub",
+    "amount": 65946.68,
+    "transaction_date": "2026-01-28"
+  },
+  {
+    "branch_id": 7,
+    "category": "Furniture",
+    "brand": "UrbanLadder",
+    "dealer": "SuperMart",
+    "amount": 67564.56,
+    "transaction_date": "2026-02-05"
+  },
+  {
+    "branch_id": 10,
+    "category": "Clothing",
+    "brand": "Zara",
+    "dealer": "DailyNeeds",
+    "amount": 91229.45,
+    "transaction_date": "2026-03-21"
+  },
+  {
+    "branch_id": 9,
+    "category": "Clothing",
+    "brand": "H&M",
+    "dealer": "ElectroWorld",
+    "amount": 85776.72,
+    "transaction_date": "2026-01-29"
+  },
+  {
+    "branch_id": 11,
+    "category": "Furniture",
+    "brand": "Ikea",
+    "dealer": "SuperMart",
+    "amount": 61391.62,
+    "transaction_date": "2026-02-23"
+  },
+  {
+    "branch_id": 7,
+    "category": "Electronics",
+    "brand": "Dell",
+    "dealer": "ElectroWorld",
+    "amount": 7888.68,
+    "transaction_date": "2026-02-13"
+  },
+  {
+    "branch_id": 10,
+    "category": "Groceries",
+    "brand": "Aashirvaad",
+    "dealer": "TechStore",
+    "amount": 51250.84,
+    "transaction_date": "2026-01-19"
+  },
+  {
+    "branch_id": 9,
+    "category": "Clothing",
+    "brand": "H&M",
+    "dealer": "FashionHub",
+    "amount": 19257.41,
+    "transaction_date": "2026-03-19"
+  },
+  {
+    "branch_id": 7,
+    "category": "Groceries",
+    "brand": "Tata",
+    "dealer": "ElectroWorld",
+    "amount": 20494.85,
+    "transaction_date": "2026-02-08"
+  },
+  {
+    "branch_id": 12,
+    "category": "Furniture",
+    "brand": "Pepperfry",
+    "dealer": "ElectroWorld",
+    "amount": 23193.58,
+    "transaction_date": "2026-02-15"
+  },
+  {
+    "branch_id": 9,
+    "category": "Electronics",
+    "brand": "Samsung",
+    "dealer": "XYZ Distributors",
+    "amount": 5440.54,
+    "transaction_date": "2026-02-18"
+  },
+  {
+    "branch_id": 8,
+    "category": "Groceries",
+    "brand": "Tata",
+    "dealer": "FashionHub",
+    "amount": 86145.74,
+    "transaction_date": "2026-01-19"
+  },
+  {
+    "branch_id": 10,
+    "category": "Clothing",
+    "brand": "Levis",
+    "dealer": "HomeNeeds",
+    "amount": 35786.94,
+    "transaction_date": "2026-03-08"
+  },
+  {
+    "branch_id": 9,
+    "category": "Electronics",
+    "brand": "Sony",
+    "dealer": "XYZ Distributors",
+    "amount": 64781.2,
+    "transaction_date": "2026-02-13"
+  },
+  {
+    "branch_id": 10,
+    "category": "Electronics",
+    "brand": "Dell",
+    "dealer": "DailyNeeds",
+    "amount": 13936.92,
+    "transaction_date": "2026-03-08"
+  },
+  {
+    "branch_id": 11,
+    "category": "Groceries",
+    "brand": "Aashirvaad",
+    "dealer": "HomeNeeds",
+    "amount": 42690.84,
+    "transaction_date": "2026-01-06"
+  },
+  {
+    "branch_id": 10,
+    "category": "Electronics",
+    "brand": "LG",
+    "dealer": "ABC Traders",
+    "amount": 62302.32,
+    "transaction_date": "2026-02-08"
+  },
+  {
+    "branch_id": 8,
+    "category": "Electronics",
+    "brand": "Samsung",
+    "dealer": "ABC Traders",
+    "amount": 77945.23,
+    "transaction_date": "2026-02-14"
+  },
+  {
+    "branch_id": 12,
+    "category": "Electronics",
+    "brand": "OnePlus",
+    "dealer": "SuperMart",
+    "amount": 16597.88,
+    "transaction_date": "2026-03-07"
+  },
+  {
+    "branch_id": 10,
+    "category": "Clothing",
+    "brand": "Levis",
+    "dealer": "XYZ Distributors",
+    "amount": 86839.47,
+    "transaction_date": "2026-02-21"
+  },
+  {
+    "branch_id": 7,
+    "category": "Electronics",
+    "brand": "Apple",
+    "dealer": "ElectroWorld",
+    "amount": 80122.28,
+    "transaction_date": "2026-01-01"
+  },
+  {
+    "branch_id": 8,
+    "category": "Groceries",
+    "brand": "Tata",
+    "dealer": "ElectroWorld",
+    "amount": 32746.54,
+    "transaction_date": "2026-03-29"
+  },
+  {
+    "branch_id": 7,
+    "category": "Furniture",
+    "brand": "Pepperfry",
+    "dealer": "HomeNeeds",
+    "amount": 32488.43,
+    "transaction_date": "2026-01-23"
+  },
+  {
+    "branch_id": 10,
+    "category": "Furniture",
+    "brand": "UrbanLadder",
+    "dealer": "XYZ Distributors",
+    "amount": 77855.34,
+    "transaction_date": "2026-01-25"
+  },
+  {
+    "branch_id": 13,
+    "category": "Clothing",
+    "brand": "Zara",
+    "dealer": "SuperMart",
+    "amount": 62534.39,
+    "transaction_date": "2026-02-08"
+  },
+  {
+    "branch_id": 11,
+    "category": "Clothing",
+    "brand": "Levis",
+    "dealer": "ABC Traders",
+    "amount": 33245.87,
+    "transaction_date": "2026-03-02"
+  },
+  {
+    "branch_id": 8,
+    "category": "Groceries",
+    "brand": "Aashirvaad",
+    "dealer": "FashionHub",
+    "amount": 72382.89,
+    "transaction_date": "2026-02-26"
+  },
+  {
+    "branch_id": 13,
+    "category": "Furniture",
+    "brand": "UrbanLadder",
+    "dealer": "DailyNeeds",
+    "amount": 83258.87,
+    "transaction_date": "2026-02-23"
+  },
+  {
+    "branch_id": 9,
+    "category": "Furniture",
+    "brand": "UrbanLadder",
+    "dealer": "XYZ Distributors",
+    "amount": 49717.46,
+    "transaction_date": "2026-01-06"
+  },
+  {
+    "branch_id": 11,
+    "category": "Clothing",
+    "brand": "Levis",
+    "dealer": "HomeNeeds",
+    "amount": 15299.01,
+    "transaction_date": "2026-03-06"
+  },
+  {
+    "branch_id": 12,
+    "category": "Furniture",
+    "brand": "Ikea",
+    "dealer": "ElectroWorld",
+    "amount": 74265.3,
+    "transaction_date": "2026-02-10"
+  },
+  {
+    "branch_id": 7,
+    "category": "Furniture",
+    "brand": "Ikea",
+    "dealer": "TechStore",
+    "amount": 79470.1,
+    "transaction_date": "2026-02-23"
+  },
+  {
+    "branch_id": 11,
+    "category": "Groceries",
+    "brand": "Tata",
+    "dealer": "TechStore",
+    "amount": 51540.64,
+    "transaction_date": "2026-01-28"
+  },
+  {
+    "branch_id": 12,
+    "category": "Furniture",
+    "brand": "Pepperfry",
+    "dealer": "TechStore",
+    "amount": 27526.75,
+    "transaction_date": "2026-02-26"
+  },
+  {
+    "branch_id": 11,
+    "category": "Furniture",
+    "brand": "Ikea",
+    "dealer": "HomeNeeds",
+    "amount": 25532.82,
+    "transaction_date": "2026-02-24"
+  },
+  {
+    "branch_id": 13,
+    "category": "Clothing",
+    "brand": "Zara",
+    "dealer": "ABC Traders",
+    "amount": 10252.99,
+    "transaction_date": "2026-03-13"
+  },
+  {
+    "branch_id": 11,
+    "category": "Clothing",
+    "brand": "H&M",
+    "dealer": "XYZ Distributors",
+    "amount": 47038.35,
+    "transaction_date": "2026-02-23"
+  },
+  {
+    "branch_id": 10,
+    "category": "Groceries",
+    "brand": "Tata",
+    "dealer": "FashionHub",
+    "amount": 96714.78,
+    "transaction_date": "2026-01-04"
+  },
+  {
+    "branch_id": 11,
+    "category": "Electronics",
+    "brand": "Apple",
+    "dealer": "ElectroWorld",
+    "amount": 38617.87,
+    "transaction_date": "2026-02-19"
+  },
+  {
+    "branch_id": 13,
+    "category": "Clothing",
+    "brand": "Zara",
+    "dealer": "SuperMart",
+    "amount": 94942.14,
+    "transaction_date": "2026-03-30"
+  },
+  {
+    "branch_id": 12,
+    "category": "Groceries",
+    "brand": "Aashirvaad",
+    "dealer": "ElectroWorld",
+    "amount": 21466.58,
+    "transaction_date": "2026-01-10"
+  },
+  {
+    "branch_id": 12,
+    "category": "Electronics",
+    "brand": "Sony",
+    "dealer": "ElectroWorld",
+    "amount": 7951.4,
+    "transaction_date": "2026-02-27"
+  },
+  {
+    "branch_id": 13,
+    "category": "Clothing",
+    "brand": "Zara",
+    "dealer": "TechStore",
+    "amount": 34388.91,
+    "transaction_date": "2026-02-21"
+  },
+  {
+    "branch_id": 7,
+    "category": "Groceries",
+    "brand": "Tata",
+    "dealer": "TechStore",
+    "amount": 33929.46,
+    "transaction_date": "2026-01-31"
+  },
+  {
+    "branch_id": 8,
+    "category": "Clothing",
+    "brand": "Zara",
+    "dealer": "SuperMart",
+    "amount": 94477.07,
+    "transaction_date": "2026-01-14"
+  },
+  {
+    "branch_id": 7,
+    "category": "Groceries",
+    "brand": "Aashirvaad",
+    "dealer": "DailyNeeds",
+    "amount": 49944.28,
+    "transaction_date": "2026-01-25"
+  },
+  {
+    "branch_id": 7,
+    "category": "Electronics",
+    "brand": "LG",
+    "dealer": "XYZ Distributors",
+    "amount": 72546.47,
+    "transaction_date": "2026-02-06"
+  },
+  {
+    "branch_id": 13,
+    "category": "Clothing",
+    "brand": "H&M",
+    "dealer": "TechStore",
+    "amount": 37033.6,
+    "transaction_date": "2026-03-09"
+  },
+  {
+    "branch_id": 10,
+    "category": "Furniture",
+    "brand": "Pepperfry",
+    "dealer": "FashionHub",
+    "amount": 27907.43,
+    "transaction_date": "2026-02-20"
+  },
+  {
+    "branch_id": 10,
+    "category": "Furniture",
+    "brand": "Pepperfry",
+    "dealer": "DailyNeeds",
+    "amount": 51673.26,
+    "transaction_date": "2026-01-22"
+  },
+  {
+    "branch_id": 13,
+    "category": "Furniture",
+    "brand": "UrbanLadder",
+    "dealer": "FashionHub",
+    "amount": 31968.55,
+    "transaction_date": "2026-01-04"
+  },
+  {
+    "branch_id": 7,
+    "category": "Electronics",
+    "brand": "OnePlus",
+    "dealer": "XYZ Distributors",
+    "amount": 5011.65,
+    "transaction_date": "2026-02-07"
+  },
+  {
+    "branch_id": 9,
+    "category": "Groceries",
+    "brand": "Tata",
+    "dealer": "HomeNeeds",
+    "amount": 66160.55,
+    "transaction_date": "2026-01-03"
+  },
+  {
+    "branch_id": 8,
+    "category": "Electronics",
+    "brand": "Sony",
+    "dealer": "FashionHub",
+    "amount": 9398.52,
+    "transaction_date": "2026-01-07"
+  },
+  {
+    "branch_id": 11,
+    "category": "Clothing",
+    "brand": "H&M",
+    "dealer": "FashionHub",
+    "amount": 96586.16,
+    "transaction_date": "2026-03-27"
+  },
+  {
+    "branch_id": 13,
+    "category": "Electronics",
+    "brand": "Sony",
+    "dealer": "FashionHub",
+    "amount": 60134.83,
+    "transaction_date": "2026-01-13"
+  },
+  {
+    "branch_id": 11,
+    "category": "Electronics",
+    "brand": "Apple",
+    "dealer": "XYZ Distributors",
+    "amount": 20539.36,
+    "transaction_date": "2026-03-16"
+  },
+  {
+    "branch_id": 13,
+    "category": "Electronics",
+    "brand": "LG",
+    "dealer": "HomeNeeds",
+    "amount": 98914.8,
+    "transaction_date": "2026-01-14"
+  },
+  {
+    "branch_id": 9,
+    "category": "Groceries",
+    "brand": "Tata",
+    "dealer": "DailyNeeds",
+    "amount": 58411.64,
+    "transaction_date": "2026-02-01"
+  },
+  {
+    "branch_id": 12,
+    "category": "Furniture",
+    "brand": "Pepperfry",
+    "dealer": "XYZ Distributors",
+    "amount": 53115.31,
+    "transaction_date": "2026-03-29"
+  },
+  {
+    "branch_id": 8,
+    "category": "Groceries",
+    "brand": "Aashirvaad",
+    "dealer": "ElectroWorld",
+    "amount": 95776.71,
+    "transaction_date": "2026-02-24"
+  },
+  {
+    "branch_id": 11,
+    "category": "Clothing",
+    "brand": "Zara",
+    "dealer": "HomeNeeds",
+    "amount": 55943.32,
+    "transaction_date": "2026-01-05"
+  },
+  {
+    "branch_id": 9,
+    "category": "Groceries",
+    "brand": "Tata",
+    "dealer": "FashionHub",
+    "amount": 98332.32,
+    "transaction_date": "2026-01-04"
+  },
+  {
+    "branch_id": 10,
+    "category": "Clothing",
+    "brand": "Levis",
+    "dealer": "FashionHub",
+    "amount": 48720.64,
+    "transaction_date": "2026-03-07"
+  },
+  {
+    "branch_id": 11,
+    "category": "Groceries",
+    "brand": "Tata",
+    "dealer": "SuperMart",
+    "amount": 52805.18,
+    "transaction_date": "2026-01-26"
+  },
+  {
+    "branch_id": 7,
+    "category": "Groceries",
+    "brand": "Aashirvaad",
+    "dealer": "HomeNeeds",
+    "amount": 29129.64,
+    "transaction_date": "2026-03-20"
+  },
+  {
+    "branch_id": 8,
+    "category": "Furniture",
+    "brand": "UrbanLadder",
+    "dealer": "SuperMart",
+    "amount": 57242.0,
+    "transaction_date": "2026-02-22"
+  },
+  {
+    "branch_id": 9,
+    "category": "Groceries",
+    "brand": "Aashirvaad",
+    "dealer": "FashionHub",
+    "amount": 31062.6,
+    "transaction_date": "2026-02-27"
+  },
+  {
+    "branch_id": 12,
+    "category": "Clothing",
+    "brand": "Levis",
+    "dealer": "ABC Traders",
+    "amount": 53509.92,
+    "transaction_date": "2026-01-19"
+  },
+  {
+    "branch_id": 9,
+    "category": "Clothing",
+    "brand": "H&M",
+    "dealer": "SuperMart",
+    "amount": 11013.83,
+    "transaction_date": "2026-03-07"
+  },
+  {
+    "branch_id": 13,
+    "category": "Furniture",
+    "brand": "Ikea",
+    "dealer": "XYZ Distributors",
+    "amount": 86762.12,
+    "transaction_date": "2026-01-03"
+  },
+  {
+    "branch_id": 10,
+    "category": "Electronics",
+    "brand": "LG",
+    "dealer": "SuperMart",
+    "amount": 50913.23,
+    "transaction_date": "2026-01-31"
+  },
+  {
+    "branch_id": 11,
+    "category": "Clothing",
+    "brand": "Zara",
+    "dealer": "HomeNeeds",
+    "amount": 82189.53,
+    "transaction_date": "2026-01-14"
+  },
+  {
+    "branch_id": 8,
+    "category": "Groceries",
+    "brand": "Tata",
+    "dealer": "HomeNeeds",
+    "amount": 87131.96,
+    "transaction_date": "2026-01-13"
+  },
+  {
+    "branch_id": 10,
+    "category": "Furniture",
+    "brand": "UrbanLadder",
+    "dealer": "XYZ Distributors",
+    "amount": 48760.79,
+    "transaction_date": "2026-01-08"
+  },
+  {
+    "branch_id": 7,
+    "category": "Electronics",
+    "brand": "Samsung",
+    "dealer": "DailyNeeds",
+    "amount": 76297.95,
+    "transaction_date": "2026-01-22"
+  },
+  {
+    "branch_id": 8,
+    "category": "Electronics",
+    "brand": "Sony",
+    "dealer": "ABC Traders",
+    "amount": 77829.78,
+    "transaction_date": "2026-02-04"
+  },
+  {
+    "branch_id": 10,
+    "category": "Furniture",
+    "brand": "UrbanLadder",
+    "dealer": "TechStore",
+    "amount": 34276.38,
+    "transaction_date": "2026-03-24"
+  },
+  {
+    "branch_id": 8,
+    "category": "Clothing",
+    "brand": "H&M",
+    "dealer": "ElectroWorld",
+    "amount": 73731.49,
+    "transaction_date": "2026-02-27"
+  },
+  {
+    "branch_id": 11,
+    "category": "Clothing",
+    "brand": "H&M",
+    "dealer": "SuperMart",
+    "amount": 9731.56,
+    "transaction_date": "2026-03-25"
+  },
+  {
+    "branch_id": 11,
+    "category": "Clothing",
+    "brand": "H&M",
+    "dealer": "HomeNeeds",
+    "amount": 46310.98,
+    "transaction_date": "2026-03-13"
+  },
+  {
+    "branch_id": 13,
+    "category": "Clothing",
+    "brand": "H&M",
+    "dealer": "ElectroWorld",
+    "amount": 10643.22,
+    "transaction_date": "2026-02-26"
+  },
+  {
+    "branch_id": 13,
+    "category": "Electronics",
+    "brand": "Apple",
+    "dealer": "ABC Traders",
+    "amount": 70360.66,
+    "transaction_date": "2026-01-11"
+  },
+  {
+    "branch_id": 13,
+    "category": "Furniture",
+    "brand": "Ikea",
+    "dealer": "XYZ Distributors",
+    "amount": 18873.74,
+    "transaction_date": "2026-03-30"
+  },
+  {
+    "branch_id": 9,
+    "category": "Clothing",
+    "brand": "Levis",
+    "dealer": "XYZ Distributors",
+    "amount": 83575.55,
+    "transaction_date": "2026-01-11"
+  },
+  {
+    "branch_id": 10,
+    "category": "Groceries",
+    "brand": "Tata",
+    "dealer": "TechStore",
+    "amount": 40198.46,
+    "transaction_date": "2026-03-15"
+  },
+  {
+    "branch_id": 8,
+    "category": "Electronics",
+    "brand": "Samsung",
+    "dealer": "DailyNeeds",
+    "amount": 17391.03,
+    "transaction_date": "2026-01-03"
+  },
+  {
+    "branch_id": 13,
+    "category": "Groceries",
+    "brand": "Tata",
+    "dealer": "FashionHub",
+    "amount": 61395.78,
+    "transaction_date": "2026-01-20"
+  },
+  {
+    "branch_id": 10,
+    "category": "Groceries",
+    "brand": "Tata",
+    "dealer": "ElectroWorld",
+    "amount": 41003.33,
+    "transaction_date": "2026-01-14"
+  },
+  {
+    "branch_id": 13,
+    "category": "Clothing",
+    "brand": "Zara",
+    "dealer": "ABC Traders",
+    "amount": 58286.11,
+    "transaction_date": "2026-02-22"
+  },
+  {
+    "branch_id": 7,
+    "category": "Electronics",
+    "brand": "Samsung",
+    "dealer": "ABC Traders",
+    "amount": 72040.13,
+    "transaction_date": "2026-01-24"
+  },
+  {
+    "branch_id": 11,
+    "category": "Electronics",
+    "brand": "Dell",
+    "dealer": "XYZ Distributors",
+    "amount": 20678.68,
+    "transaction_date": "2026-02-10"
+  },
+  {
+    "branch_id": 10,
+    "category": "Clothing",
+    "brand": "Zara",
+    "dealer": "DailyNeeds",
+    "amount": 87405.15,
+    "transaction_date": "2026-01-19"
+  },
+  {
+    "branch_id": 8,
+    "category": "Furniture",
+    "brand": "UrbanLadder",
+    "dealer": "DailyNeeds",
+    "amount": 50666.68,
+    "transaction_date": "2026-01-15"
+  },
+  {
+    "branch_id": 13,
+    "category": "Clothing",
+    "brand": "H&M",
+    "dealer": "FashionHub",
+    "amount": 46517.57,
+    "transaction_date": "2026-03-26"
+  },
+  {
+    "branch_id": 8,
+    "category": "Clothing",
+    "brand": "Levis",
+    "dealer": "ElectroWorld",
+    "amount": 49680.72,
+    "transaction_date": "2026-01-01"
+  },
+  {
+    "branch_id": 9,
+    "category": "Groceries",
+    "brand": "Tata",
+    "dealer": "SuperMart",
+    "amount": 19739.74,
+    "transaction_date": "2026-01-21"
+  },
+  {
+    "branch_id": 9,
+    "category": "Clothing",
+    "brand": "Levis",
+    "dealer": "DailyNeeds",
+    "amount": 43921.11,
+    "transaction_date": "2026-01-27"
+  },
+  {
+    "branch_id": 9,
+    "category": "Furniture",
+    "brand": "Pepperfry",
+    "dealer": "ElectroWorld",
+    "amount": 37782.15,
+    "transaction_date": "2026-03-13"
+  },
+  {
+    "branch_id": 13,
+    "category": "Electronics",
+    "brand": "OnePlus",
+    "dealer": "TechStore",
+    "amount": 38134.2,
+    "transaction_date": "2026-01-30"
+  },
+  {
+    "branch_id": 11,
+    "category": "Groceries",
+    "brand": "Tata",
+    "dealer": "ElectroWorld",
+    "amount": 91703.92,
+    "transaction_date": "2026-02-22"
+  },
+  {
+    "branch_id": 10,
+    "category": "Groceries",
+    "brand": "Tata",
+    "dealer": "TechStore",
+    "amount": 7679.02,
+    "transaction_date": "2026-01-10"
+  },
+  {
+    "branch_id": 10,
+    "category": "Furniture",
+    "brand": "Ikea",
+    "dealer": "DailyNeeds",
+    "amount": 81841.28,
+    "transaction_date": "2026-01-03"
+  },
+  {
+    "branch_id": 11,
+    "category": "Furniture",
+    "brand": "UrbanLadder",
+    "dealer": "TechStore",
+    "amount": 98041.66,
+    "transaction_date": "2026-02-02"
+  },
+  {
+    "branch_id": 7,
+    "category": "Electronics",
+    "brand": "Dell",
+    "dealer": "HomeNeeds",
+    "amount": 77542.92,
+    "transaction_date": "2026-01-12"
+  },
+  {
+    "branch_id": 10,
+    "category": "Clothing",
+    "brand": "H&M",
+    "dealer": "SuperMart",
+    "amount": 49632.77,
+    "transaction_date": "2026-02-06"
+  },
+  {
+    "branch_id": 7,
+    "category": "Furniture",
+    "brand": "Pepperfry",
+    "dealer": "DailyNeeds",
+    "amount": 56396.87,
+    "transaction_date": "2026-03-27"
+  },
+  {
+    "branch_id": 10,
+    "category": "Clothing",
+    "brand": "Levis",
+    "dealer": "TechStore",
+    "amount": 55318.43,
+    "transaction_date": "2026-03-16"
+  },
+  {
+    "branch_id": 10,
+    "category": "Furniture",
+    "brand": "UrbanLadder",
+    "dealer": "SuperMart",
+    "amount": 21834.69,
+    "transaction_date": "2026-03-17"
+  },
+  {
+    "branch_id": 11,
+    "category": "Furniture",
+    "brand": "Pepperfry",
+    "dealer": "SuperMart",
+    "amount": 46894.67,
+    "transaction_date": "2026-01-09"
+  },
+  {
+    "branch_id": 13,
+    "category": "Furniture",
+    "brand": "Ikea",
+    "dealer": "ElectroWorld",
+    "amount": 11044.93,
+    "transaction_date": "2026-03-13"
+  },
+  {
+    "branch_id": 8,
+    "category": "Electronics",
+    "brand": "Dell",
+    "dealer": "DailyNeeds",
+    "amount": 97218.41,
+    "transaction_date": "2026-03-25"
+  },
+  {
+    "branch_id": 8,
+    "category": "Groceries",
+    "brand": "Aashirvaad",
+    "dealer": "ElectroWorld",
+    "amount": 5306.78,
+    "transaction_date": "2026-01-22"
+  },
+  {
+    "branch_id": 13,
+    "category": "Electronics",
+    "brand": "Dell",
+    "dealer": "ABC Traders",
+    "amount": 62658.66,
+    "transaction_date": "2026-02-06"
+  },
+  {
+    "branch_id": 13,
+    "category": "Furniture",
+    "brand": "Ikea",
+    "dealer": "XYZ Distributors",
+    "amount": 46925.87,
+    "transaction_date": "2026-01-02"
+  },
+  {
+    "branch_id": 9,
+    "category": "Groceries",
+    "brand": "Tata",
+    "dealer": "TechStore",
+    "amount": 76658.37,
+    "transaction_date": "2026-02-09"
+  },
+  {
+    "branch_id": 7,
+    "category": "Clothing",
+    "brand": "Zara",
+    "dealer": "SuperMart",
+    "amount": 14186.75,
+    "transaction_date": "2026-01-12"
+  },
+  {
+    "branch_id": 11,
+    "category": "Groceries",
+    "brand": "Tata",
+    "dealer": "DailyNeeds",
+    "amount": 9637.67,
+    "transaction_date": "2026-01-15"
+  },
+  {
+    "branch_id": 10,
+    "category": "Furniture",
+    "brand": "Pepperfry",
+    "dealer": "ElectroWorld",
+    "amount": 51831.53,
+    "transaction_date": "2026-03-11"
+  },
+  {
+    "branch_id": 9,
+    "category": "Clothing",
+    "brand": "H&M",
+    "dealer": "XYZ Distributors",
+    "amount": 99271.77,
+    "transaction_date": "2026-03-17"
+  },
+  {
+    "branch_id": 8,
+    "category": "Electronics",
+    "brand": "OnePlus",
+    "dealer": "ElectroWorld",
+    "amount": 34922.91,
+    "transaction_date": "2026-01-05"
+  },
+  {
+    "branch_id": 7,
+    "category": "Clothing",
+    "brand": "H&M",
+    "dealer": "ElectroWorld",
+    "amount": 81890.66,
+    "transaction_date": "2026-01-22"
+  },
+  {
+    "branch_id": 13,
+    "category": "Groceries",
+    "brand": "Aashirvaad",
+    "dealer": "HomeNeeds",
+    "amount": 33961.1,
+    "transaction_date": "2026-03-17"
+  },
+  {
+    "branch_id": 10,
+    "category": "Furniture",
+    "brand": "UrbanLadder",
+    "dealer": "ElectroWorld",
+    "amount": 59554.95,
+    "transaction_date": "2026-02-18"
+  },
+  {
+    "branch_id": 12,
+    "category": "Groceries",
+    "brand": "Aashirvaad",
+    "dealer": "DailyNeeds",
+    "amount": 30841.63,
+    "transaction_date": "2026-03-29"
+  },
+  {
+    "branch_id": 13,
+    "category": "Furniture",
+    "brand": "Ikea",
+    "dealer": "HomeNeeds",
+    "amount": 96157.42,
+    "transaction_date": "2026-03-11"
+  },
+  {
+    "branch_id": 10,
+    "category": "Groceries",
+    "brand": "Tata",
+    "dealer": "TechStore",
+    "amount": 8677.45,
+    "transaction_date": "2026-02-14"
+  },
+  {
+    "branch_id": 12,
+    "category": "Electronics",
+    "brand": "Apple",
+    "dealer": "SuperMart",
+    "amount": 37788.98,
+    "transaction_date": "2026-01-13"
+  },
+  {
+    "branch_id": 8,
+    "category": "Groceries",
+    "brand": "Tata",
+    "dealer": "ABC Traders",
+    "amount": 90182.84,
+    "transaction_date": "2026-02-22"
+  },
+  {
+    "branch_id": 9,
+    "category": "Groceries",
+    "brand": "Tata",
+    "dealer": "FashionHub",
+    "amount": 20862.17,
+    "transaction_date": "2026-01-12"
+  },
+  {
+    "branch_id": 7,
+    "category": "Clothing",
+    "brand": "Zara",
+    "dealer": "FashionHub",
+    "amount": 53684.93,
+    "transaction_date": "2026-03-17"
+  },
+  {
+    "branch_id": 8,
+    "category": "Groceries",
+    "brand": "Aashirvaad",
+    "dealer": "HomeNeeds",
+    "amount": 88372.22,
+    "transaction_date": "2026-03-25"
+  },
+  {
+    "branch_id": 9,
+    "category": "Furniture",
+    "brand": "Pepperfry",
+    "dealer": "FashionHub",
+    "amount": 8834.93,
+    "transaction_date": "2026-03-03"
+  },
+  {
+    "branch_id": 7,
+    "category": "Electronics",
+    "brand": "OnePlus",
+    "dealer": "FashionHub",
+    "amount": 56584.49,
+    "transaction_date": "2026-01-20"
+  },
+  {
+    "branch_id": 11,
+    "category": "Furniture",
+    "brand": "UrbanLadder",
+    "dealer": "HomeNeeds",
+    "amount": 24611.04,
+    "transaction_date": "2026-03-04"
+  },
+  {
+    "branch_id": 7,
+    "category": "Furniture",
+    "brand": "Ikea",
+    "dealer": "DailyNeeds",
+    "amount": 95938.54,
+    "transaction_date": "2026-02-13"
+  },
+  {
+    "branch_id": 7,
+    "category": "Furniture",
+    "brand": "Ikea",
+    "dealer": "HomeNeeds",
+    "amount": 96014.77,
+    "transaction_date": "2026-01-06"
+  },
+  {
+    "branch_id": 13,
+    "category": "Electronics",
+    "brand": "Samsung",
+    "dealer": "XYZ Distributors",
+    "amount": 69910.22,
+    "transaction_date": "2026-01-06"
+  },
+  {
+    "branch_id": 9,
+    "category": "Groceries",
+    "brand": "Aashirvaad",
+    "dealer": "SuperMart",
+    "amount": 23607.44,
+    "transaction_date": "2026-01-13"
+  },
+  {
+    "branch_id": 8,
+    "category": "Electronics",
+    "brand": "Apple",
+    "dealer": "DailyNeeds",
+    "amount": 15931.53,
+    "transaction_date": "2026-02-03"
+  },
+  {
+    "branch_id": 11,
+    "category": "Furniture",
+    "brand": "Pepperfry",
+    "dealer": "ABC Traders",
+    "amount": 68394.28,
+    "transaction_date": "2026-03-09"
+  },
+  {
+    "branch_id": 10,
+    "category": "Clothing",
+    "brand": "H&M",
+    "dealer": "XYZ Distributors",
+    "amount": 68010.24,
+    "transaction_date": "2026-01-06"
+  },
+  {
+    "branch_id": 11,
+    "category": "Electronics",
+    "brand": "LG",
+    "dealer": "FashionHub",
+    "amount": 18774.49,
+    "transaction_date": "2026-01-23"
+  },
+  {
+    "branch_id": 9,
+    "category": "Furniture",
+    "brand": "UrbanLadder",
+    "dealer": "ABC Traders",
+    "amount": 7626.64,
+    "transaction_date": "2026-01-19"
+  },
+  {
+    "branch_id": 12,
+    "category": "Clothing",
+    "brand": "H&M",
+    "dealer": "FashionHub",
+    "amount": 7987.97,
+    "transaction_date": "2026-01-01"
+  },
+  {
+    "branch_id": 9,
+    "category": "Clothing",
+    "brand": "H&M",
+    "dealer": "TechStore",
+    "amount": 49516.12,
+    "transaction_date": "2026-03-10"
+  },
+  {
+    "branch_id": 7,
+    "category": "Groceries",
+    "brand": "Aashirvaad",
+    "dealer": "TechStore",
+    "amount": 18060.22,
+    "transaction_date": "2026-03-08"
+  },
+  {
+    "branch_id": 12,
+    "category": "Electronics",
+    "brand": "Samsung",
+    "dealer": "ElectroWorld",
+    "amount": 12428.38,
+    "transaction_date": "2026-03-05"
+  },
+  {
+    "branch_id": 11,
+    "category": "Electronics",
+    "brand": "Apple",
+    "dealer": "SuperMart",
+    "amount": 61677.74,
+    "transaction_date": "2026-01-28"
+  },
+  {
+    "branch_id": 11,
+    "category": "Electronics",
+    "brand": "Samsung",
+    "dealer": "ElectroWorld",
+    "amount": 93105.91,
+    "transaction_date": "2026-02-18"
+  },
+  {
+    "branch_id": 11,
+    "category": "Groceries",
+    "brand": "Aashirvaad",
+    "dealer": "TechStore",
+    "amount": 98115.72,
+    "transaction_date": "2026-01-09"
+  },
+  {
+    "branch_id": 9,
+    "category": "Electronics",
+    "brand": "Samsung",
+    "dealer": "TechStore",
+    "amount": 61827.52,
+    "transaction_date": "2026-01-13"
+  },
+  {
+    "branch_id": 12,
+    "category": "Clothing",
+    "brand": "Levis",
+    "dealer": "ABC Traders",
+    "amount": 45221.89,
+    "transaction_date": "2026-01-14"
+  },
+  {
+    "branch_id": 12,
+    "category": "Clothing",
+    "brand": "H&M",
+    "dealer": "XYZ Distributors",
+    "amount": 63083.08,
+    "transaction_date": "2026-03-01"
+  },
+  {
+    "branch_id": 11,
+    "category": "Furniture",
+    "brand": "Ikea",
+    "dealer": "FashionHub",
+    "amount": 60555.52,
+    "transaction_date": "2026-02-08"
+  },
+  {
+    "branch_id": 8,
+    "category": "Clothing",
+    "brand": "Zara",
+    "dealer": "SuperMart",
+    "amount": 52105.35,
+    "transaction_date": "2026-03-24"
+  },
+  {
+    "branch_id": 13,
+    "category": "Furniture",
+    "brand": "Ikea",
+    "dealer": "TechStore",
+    "amount": 60873.19,
+    "transaction_date": "2026-02-27"
+  },
+  {
+    "branch_id": 10,
+    "category": "Clothing",
+    "brand": "Levis",
+    "dealer": "XYZ Distributors",
+    "amount": 87829.69,
+    "transaction_date": "2026-03-13"
+  },
+  {
+    "branch_id": 7,
+    "category": "Electronics",
+    "brand": "Dell",
+    "dealer": "ElectroWorld",
+    "amount": 48483.34,
+    "transaction_date": "2026-03-12"
+  },
+  {
+    "branch_id": 7,
+    "category": "Clothing",
+    "brand": "H&M",
+    "dealer": "FashionHub",
+    "amount": 88304.37,
+    "transaction_date": "2026-04-01"
+  },
+  {
+    "branch_id": 11,
+    "category": "Furniture",
+    "brand": "Pepperfry",
+    "dealer": "FashionHub",
+    "amount": 49445.63,
+    "transaction_date": "2026-01-20"
+  },
+  {
+    "branch_id": 9,
+    "category": "Clothing",
+    "brand": "H&M",
+    "dealer": "DailyNeeds",
+    "amount": 19965.18,
+    "transaction_date": "2026-03-06"
+  },
+  {
+    "branch_id": 11,
+    "category": "Groceries",
+    "brand": "Aashirvaad",
+    "dealer": "FashionHub",
+    "amount": 86321.0,
+    "transaction_date": "2026-02-05"
+  },
+  {
+    "branch_id": 9,
+    "category": "Furniture",
+    "brand": "Ikea",
+    "dealer": "ElectroWorld",
+    "amount": 97992.25,
+    "transaction_date": "2026-01-02"
+  },
+  {
+    "branch_id": 9,
+    "category": "Electronics",
+    "brand": "Dell",
+    "dealer": "SuperMart",
+    "amount": 74797.38,
+    "transaction_date": "2026-01-09"
+  },
+  {
+    "branch_id": 11,
+    "category": "Electronics",
+    "brand": "OnePlus",
+    "dealer": "ElectroWorld",
+    "amount": 5443.35,
+    "transaction_date": "2026-01-20"
+  },
+  {
+    "branch_id": 12,
+    "category": "Clothing",
+    "brand": "Zara",
+    "dealer": "SuperMart",
+    "amount": 22332.14,
+    "transaction_date": "2026-02-08"
+  },
+  {
+    "branch_id": 9,
+    "category": "Furniture",
+    "brand": "UrbanLadder",
+    "dealer": "FashionHub",
+    "amount": 85712.4,
+    "transaction_date": "2026-02-05"
+  },
+  {
+    "branch_id": 10,
+    "category": "Furniture",
+    "brand": "Pepperfry",
+    "dealer": "TechStore",
+    "amount": 92281.19,
+    "transaction_date": "2026-02-02"
+  },
+  {
+    "branch_id": 9,
+    "category": "Electronics",
+    "brand": "Dell",
+    "dealer": "TechStore",
+    "amount": 64625.75,
+    "transaction_date": "2026-02-15"
+  },
+  {
+    "branch_id": 9,
+    "category": "Furniture",
+    "brand": "Ikea",
+    "dealer": "FashionHub",
+    "amount": 41926.86,
+    "transaction_date": "2026-03-09"
+  },
+  {
+    "branch_id": 10,
+    "category": "Groceries",
+    "brand": "Tata",
+    "dealer": "ElectroWorld",
+    "amount": 66091.27,
+    "transaction_date": "2026-04-01"
+  },
+  {
+    "branch_id": 7,
+    "category": "Electronics",
+    "brand": "Dell",
+    "dealer": "HomeNeeds",
+    "amount": 72947.12,
+    "transaction_date": "2026-01-25"
+  },
+  {
+    "branch_id": 13,
+    "category": "Electronics",
+    "brand": "OnePlus",
+    "dealer": "ABC Traders",
+    "amount": 64637.75,
+    "transaction_date": "2026-01-09"
+  },
+  {
+    "branch_id": 12,
+    "category": "Clothing",
+    "brand": "H&M",
+    "dealer": "XYZ Distributors",
+    "amount": 31312.94,
+    "transaction_date": "2026-03-24"
+  },
+  {
+    "branch_id": 11,
+    "category": "Electronics",
+    "brand": "LG",
+    "dealer": "FashionHub",
+    "amount": 51912.84,
+    "transaction_date": "2026-02-23"
+  },
+  {
+    "branch_id": 9,
+    "category": "Clothing",
+    "brand": "H&M",
+    "dealer": "ElectroWorld",
+    "amount": 89926.62,
+    "transaction_date": "2026-03-17"
+  },
+  {
+    "branch_id": 10,
+    "category": "Electronics",
+    "brand": "OnePlus",
+    "dealer": "ElectroWorld",
+    "amount": 76812.19,
+    "transaction_date": "2026-01-18"
+  },
+  {
+    "branch_id": 13,
+    "category": "Electronics",
+    "brand": "Dell",
+    "dealer": "DailyNeeds",
+    "amount": 92526.0,
+    "transaction_date": "2026-02-23"
+  },
+  {
+    "branch_id": 9,
+    "category": "Furniture",
+    "brand": "Ikea",
+    "dealer": "ElectroWorld",
+    "amount": 22062.13,
+    "transaction_date": "2026-01-17"
+  },
+  {
+    "branch_id": 12,
+    "category": "Furniture",
+    "brand": "Ikea",
+    "dealer": "XYZ Distributors",
+    "amount": 15384.17,
+    "transaction_date": "2026-02-14"
+  },
+  {
+    "branch_id": 12,
+    "category": "Groceries",
+    "brand": "Aashirvaad",
+    "dealer": "DailyNeeds",
+    "amount": 44401.58,
+    "transaction_date": "2026-01-13"
+  },
+  {
+    "branch_id": 9,
+    "category": "Groceries",
+    "brand": "Tata",
+    "dealer": "FashionHub",
+    "amount": 22454.03,
+    "transaction_date": "2026-02-19"
+  },
+  {
+    "branch_id": 10,
+    "category": "Furniture",
+    "brand": "UrbanLadder",
+    "dealer": "HomeNeeds",
+    "amount": 36778.03,
+    "transaction_date": "2026-01-27"
+  },
+  {
+    "branch_id": 9,
+    "category": "Electronics",
+    "brand": "LG",
+    "dealer": "TechStore",
+    "amount": 55086.12,
+    "transaction_date": "2026-02-28"
+  },
+  {
+    "branch_id": 8,
+    "category": "Clothing",
+    "brand": "H&M",
+    "dealer": "ABC Traders",
+    "amount": 76951.94,
+    "transaction_date": "2026-01-12"
+  },
+  {
+    "branch_id": 11,
+    "category": "Clothing",
+    "brand": "H&M",
+    "dealer": "SuperMart",
+    "amount": 17490.02,
+    "transaction_date": "2026-03-13"
+  },
+  {
+    "branch_id": 8,
+    "category": "Electronics",
+    "brand": "LG",
+    "dealer": "FashionHub",
+    "amount": 78845.74,
+    "transaction_date": "2026-01-14"
+  },
+  {
+    "branch_id": 12,
+    "category": "Clothing",
+    "brand": "H&M",
+    "dealer": "ElectroWorld",
+    "amount": 20999.83,
+    "transaction_date": "2026-01-24"
+  },
+  {
+    "branch_id": 10,
+    "category": "Groceries",
+    "brand": "Aashirvaad",
+    "dealer": "FashionHub",
+    "amount": 38264.44,
+    "transaction_date": "2026-02-06"
+  },
+  {
+    "branch_id": 8,
+    "category": "Furniture",
+    "brand": "Ikea",
+    "dealer": "FashionHub",
+    "amount": 33401.17,
+    "transaction_date": "2026-01-17"
+  },
+  {
+    "branch_id": 13,
+    "category": "Furniture",
+    "brand": "Pepperfry",
+    "dealer": "ElectroWorld",
+    "amount": 11569.67,
+    "transaction_date": "2026-01-04"
+  },
+  {
+    "branch_id": 7,
+    "category": "Groceries",
+    "brand": "Aashirvaad",
+    "dealer": "ElectroWorld",
+    "amount": 97375.75,
+    "transaction_date": "2026-01-06"
+  },
+  {
+    "branch_id": 10,
+    "category": "Electronics",
+    "brand": "Apple",
+    "dealer": "XYZ Distributors",
+    "amount": 48694.69,
+    "transaction_date": "2026-03-20"
+  },
+  {
+    "branch_id": 9,
+    "category": "Electronics",
+    "brand": "Dell",
+    "dealer": "SuperMart",
+    "amount": 80004.93,
+    "transaction_date": "2026-02-22"
+  },
+  {
+    "branch_id": 10,
+    "category": "Furniture",
+    "brand": "Pepperfry",
+    "dealer": "HomeNeeds",
+    "amount": 20900.55,
+    "transaction_date": "2026-01-05"
+  },
+  {
+    "branch_id": 9,
+    "category": "Groceries",
+    "brand": "Tata",
+    "dealer": "ElectroWorld",
+    "amount": 28364.45,
+    "transaction_date": "2026-02-20"
+  },
+  {
+    "branch_id": 11,
+    "category": "Clothing",
+    "brand": "Zara",
+    "dealer": "ElectroWorld",
+    "amount": 86858.25,
+    "transaction_date": "2026-01-23"
+  },
+  {
+    "branch_id": 12,
+    "category": "Groceries",
+    "brand": "Tata",
+    "dealer": "HomeNeeds",
+    "amount": 90297.23,
+    "transaction_date": "2026-01-09"
+  },
+  {
+    "branch_id": 13,
+    "category": "Groceries",
+    "brand": "Aashirvaad",
+    "dealer": "FashionHub",
+    "amount": 95620.06,
+    "transaction_date": "2026-02-25"
+  },
+  {
+    "branch_id": 13,
+    "category": "Clothing",
+    "brand": "Zara",
+    "dealer": "FashionHub",
+    "amount": 88582.37,
+    "transaction_date": "2026-03-21"
+  },
+  {
+    "branch_id": 9,
+    "category": "Groceries",
+    "brand": "Tata",
+    "dealer": "DailyNeeds",
+    "amount": 71440.44,
+    "transaction_date": "2026-02-18"
+  },
+  {
+    "branch_id": 11,
+    "category": "Groceries",
+    "brand": "Tata",
+    "dealer": "ElectroWorld",
+    "amount": 68680.15,
+    "transaction_date": "2026-03-09"
+  },
+  {
+    "branch_id": 7,
+    "category": "Electronics",
+    "brand": "Sony",
+    "dealer": "TechStore",
+    "amount": 98061.12,
+    "transaction_date": "2026-03-14"
+  },
+  {
+    "branch_id": 12,
+    "category": "Electronics",
+    "brand": "Apple",
+    "dealer": "DailyNeeds",
+    "amount": 74632.0,
+    "transaction_date": "2026-02-07"
+  },
+  {
+    "branch_id": 8,
+    "category": "Electronics",
+    "brand": "LG",
+    "dealer": "TechStore",
+    "amount": 22737.14,
+    "transaction_date": "2026-01-28"
+  },
+  {
+    "branch_id": 13,
+    "category": "Groceries",
+    "brand": "Aashirvaad",
+    "dealer": "ABC Traders",
+    "amount": 87707.5,
+    "transaction_date": "2026-02-15"
+  },
+  {
+    "branch_id": 7,
+    "category": "Clothing",
+    "brand": "Zara",
+    "dealer": "XYZ Distributors",
+    "amount": 20560.58,
+    "transaction_date": "2026-03-31"
+  },
+  {
+    "branch_id": 12,
+    "category": "Furniture",
+    "brand": "Ikea",
+    "dealer": "FashionHub",
+    "amount": 24319.68,
+    "transaction_date": "2026-02-27"
+  },
+  {
+    "branch_id": 9,
+    "category": "Electronics",
+    "brand": "Dell",
+    "dealer": "HomeNeeds",
+    "amount": 98851.12,
+    "transaction_date": "2026-02-12"
+  },
+  {
+    "branch_id": 13,
+    "category": "Groceries",
+    "brand": "Aashirvaad",
+    "dealer": "XYZ Distributors",
+    "amount": 79243.55,
+    "transaction_date": "2026-01-22"
+  },
+  {
+    "branch_id": 11,
+    "category": "Electronics",
+    "brand": "LG",
+    "dealer": "SuperMart",
+    "amount": 66848.57,
+    "transaction_date": "2026-01-01"
+  },
+  {
+    "branch_id": 12,
+    "category": "Furniture",
+    "brand": "Ikea",
+    "dealer": "FashionHub",
+    "amount": 81560.61,
+    "transaction_date": "2026-02-26"
+  },
+  {
+    "branch_id": 13,
+    "category": "Electronics",
+    "brand": "LG",
+    "dealer": "DailyNeeds",
+    "amount": 76688.16,
+    "transaction_date": "2026-01-20"
+  },
+  {
+    "branch_id": 13,
+    "category": "Clothing",
+    "brand": "Zara",
+    "dealer": "DailyNeeds",
+    "amount": 19977.32,
+    "transaction_date": "2026-01-31"
+  },
+  {
+    "branch_id": 11,
+    "category": "Groceries",
+    "brand": "Tata",
+    "dealer": "SuperMart",
+    "amount": 49528.91,
+    "transaction_date": "2026-03-24"
+  },
+  {
+    "branch_id": 13,
+    "category": "Electronics",
+    "brand": "Sony",
+    "dealer": "XYZ Distributors",
+    "amount": 5056.65,
+    "transaction_date": "2026-02-17"
+  },
+  {
+    "branch_id": 7,
+    "category": "Furniture",
+    "brand": "Pepperfry",
+    "dealer": "ABC Traders",
+    "amount": 94237.58,
+    "transaction_date": "2026-03-25"
+  },
+  {
+    "branch_id": 10,
+    "category": "Clothing",
+    "brand": "Zara",
+    "dealer": "HomeNeeds",
+    "amount": 33896.35,
+    "transaction_date": "2026-01-31"
+  },
+  {
+    "branch_id": 11,
+    "category": "Electronics",
+    "brand": "Samsung",
+    "dealer": "FashionHub",
+    "amount": 57996.62,
+    "transaction_date": "2026-03-22"
+  },
+  {
+    "branch_id": 10,
+    "category": "Electronics",
+    "brand": "Samsung",
+    "dealer": "DailyNeeds",
+    "amount": 96312.09,
+    "transaction_date": "2026-01-25"
+  },
+  {
+    "branch_id": 12,
+    "category": "Groceries",
+    "brand": "Aashirvaad",
+    "dealer": "XYZ Distributors",
+    "amount": 60714.39,
+    "transaction_date": "2026-03-24"
+  },
+  {
+    "branch_id": 10,
+    "category": "Electronics",
+    "brand": "Dell",
+    "dealer": "ElectroWorld",
+    "amount": 84253.49,
+    "transaction_date": "2026-03-05"
+  },
+  {
+    "branch_id": 7,
+    "category": "Electronics",
+    "brand": "Sony",
+    "dealer": "SuperMart",
+    "amount": 72419.3,
+    "transaction_date": "2026-03-01"
+  },
+  {
+    "branch_id": 13,
+    "category": "Groceries",
+    "brand": "Tata",
+    "dealer": "FashionHub",
+    "amount": 42605.85,
+    "transaction_date": "2026-03-26"
+  },
+  {
+    "branch_id": 11,
+    "category": "Furniture",
+    "brand": "Ikea",
+    "dealer": "ABC Traders",
+    "amount": 73948.14,
+    "transaction_date": "2026-02-23"
+  },
+  {
+    "branch_id": 8,
+    "category": "Groceries",
+    "brand": "Aashirvaad",
+    "dealer": "TechStore",
+    "amount": 40475.46,
+    "transaction_date": "2026-01-05"
+  },
+  {
+    "branch_id": 10,
+    "category": "Electronics",
+    "brand": "Dell",
+    "dealer": "XYZ Distributors",
+    "amount": 74094.49,
+    "transaction_date": "2026-01-30"
+  },
+  {
+    "branch_id": 10,
+    "category": "Clothing",
+    "brand": "H&M",
+    "dealer": "SuperMart",
+    "amount": 28682.58,
+    "transaction_date": "2026-01-08"
+  },
+  {
+    "branch_id": 11,
+    "category": "Electronics",
+    "brand": "OnePlus",
+    "dealer": "ElectroWorld",
+    "amount": 9493.16,
+    "transaction_date": "2026-01-27"
+  },
+  {
+    "branch_id": 13,
+    "category": "Electronics",
+    "brand": "Sony",
+    "dealer": "FashionHub",
+    "amount": 63857.05,
+    "transaction_date": "2026-03-18"
+  },
+  {
+    "branch_id": 12,
+    "category": "Electronics",
+    "brand": "Samsung",
+    "dealer": "TechStore",
+    "amount": 77872.56,
+    "transaction_date": "2026-02-22"
+  },
+  {
+    "branch_id": 9,
+    "category": "Furniture",
+    "brand": "Pepperfry",
+    "dealer": "ElectroWorld",
+    "amount": 65110.55,
+    "transaction_date": "2026-01-16"
+  },
+  {
+    "branch_id": 12,
+    "category": "Groceries",
+    "brand": "Tata",
+    "dealer": "HomeNeeds",
+    "amount": 37778.09,
+    "transaction_date": "2026-02-05"
+  },
+  {
+    "branch_id": 8,
+    "category": "Furniture",
+    "brand": "Pepperfry",
+    "dealer": "ElectroWorld",
+    "amount": 31617.46,
+    "transaction_date": "2026-01-07"
+  },
+  {
+    "branch_id": 13,
+    "category": "Electronics",
+    "brand": "Dell",
+    "dealer": "HomeNeeds",
+    "amount": 22823.47,
+    "transaction_date": "2026-03-12"
+  },
+  {
+    "branch_id": 9,
+    "category": "Groceries",
+    "brand": "Tata",
+    "dealer": "TechStore",
+    "amount": 9671.62,
+    "transaction_date": "2026-03-02"
+  },
+  {
+    "branch_id": 9,
+    "category": "Groceries",
+    "brand": "Aashirvaad",
+    "dealer": "HomeNeeds",
+    "amount": 86260.15,
+    "transaction_date": "2026-02-04"
+  },
+  {
+    "branch_id": 13,
+    "category": "Electronics",
+    "brand": "LG",
+    "dealer": "SuperMart",
+    "amount": 82735.92,
+    "transaction_date": "2026-02-26"
+  },
+  {
+    "branch_id": 11,
+    "category": "Electronics",
+    "brand": "Apple",
+    "dealer": "SuperMart",
+    "amount": 76596.65,
+    "transaction_date": "2026-02-20"
+  },
+  {
+    "branch_id": 11,
+    "category": "Groceries",
+    "brand": "Aashirvaad",
+    "dealer": "SuperMart",
+    "amount": 9843.92,
+    "transaction_date": "2026-03-31"
+  },
+  {
+    "branch_id": 8,
+    "category": "Furniture",
+    "brand": "Pepperfry",
+    "dealer": "SuperMart",
+    "amount": 42898.66,
+    "transaction_date": "2026-04-01"
+  },
+  {
+    "branch_id": 13,
+    "category": "Furniture",
+    "brand": "Pepperfry",
+    "dealer": "TechStore",
+    "amount": 30329.2,
+    "transaction_date": "2026-03-22"
+  },
+  {
+    "branch_id": 13,
+    "category": "Furniture",
+    "brand": "Ikea",
+    "dealer": "ABC Traders",
+    "amount": 87302.06,
+    "transaction_date": "2026-03-16"
+  },
+  {
+    "branch_id": 10,
+    "category": "Clothing",
+    "brand": "Zara",
+    "dealer": "ElectroWorld",
+    "amount": 32478.23,
+    "transaction_date": "2026-01-15"
+  },
+  {
+    "branch_id": 9,
+    "category": "Groceries",
+    "brand": "Aashirvaad",
+    "dealer": "HomeNeeds",
+    "amount": 92644.1,
+    "transaction_date": "2026-03-30"
+  },
+  {
+    "branch_id": 12,
+    "category": "Electronics",
+    "brand": "Apple",
+    "dealer": "TechStore",
+    "amount": 6399.84,
+    "transaction_date": "2026-02-20"
+  },
+  {
+    "branch_id": 11,
+    "category": "Electronics",
+    "brand": "Apple",
+    "dealer": "SuperMart",
+    "amount": 41045.83,
+    "transaction_date": "2026-01-03"
+  },
+  {
+    "branch_id": 13,
+    "category": "Furniture",
+    "brand": "Ikea",
+    "dealer": "ABC Traders",
+    "amount": 53259.06,
+    "transaction_date": "2026-03-07"
+  },
+  {
+    "branch_id": 11,
+    "category": "Clothing",
+    "brand": "Zara",
+    "dealer": "HomeNeeds",
+    "amount": 60564.32,
+    "transaction_date": "2026-03-12"
+  },
+  {
+    "branch_id": 12,
+    "category": "Electronics",
+    "brand": "OnePlus",
+    "dealer": "FashionHub",
+    "amount": 38072.59,
+    "transaction_date": "2026-01-17"
+  },
+  {
+    "branch_id": 12,
+    "category": "Groceries",
+    "brand": "Tata",
+    "dealer": "ABC Traders",
+    "amount": 71043.22,
+    "transaction_date": "2026-02-19"
+  },
+  {
+    "branch_id": 9,
+    "category": "Clothing",
+    "brand": "Zara",
+    "dealer": "ABC Traders",
+    "amount": 49553.01,
+    "transaction_date": "2026-01-15"
+  },
+  {
+    "branch_id": 10,
+    "category": "Clothing",
+    "brand": "H&M",
+    "dealer": "ABC Traders",
+    "amount": 30714.39,
+    "transaction_date": "2026-02-12"
+  },
+  {
+    "branch_id": 11,
+    "category": "Clothing",
+    "brand": "Zara",
+    "dealer": "HomeNeeds",
+    "amount": 76540.58,
+    "transaction_date": "2026-02-26"
+  },
+  {
+    "branch_id": 12,
+    "category": "Electronics",
+    "brand": "OnePlus",
+    "dealer": "FashionHub",
+    "amount": 8506.69,
+    "transaction_date": "2026-03-19"
+  },
+  {
+    "branch_id": 8,
+    "category": "Electronics",
+    "brand": "Apple",
+    "dealer": "FashionHub",
+    "amount": 97136.53,
+    "transaction_date": "2026-01-11"
+  },
+  {
+    "branch_id": 10,
+    "category": "Groceries",
+    "brand": "Aashirvaad",
+    "dealer": "XYZ Distributors",
+    "amount": 67794.48,
+    "transaction_date": "2026-01-14"
+  },
+  {
+    "branch_id": 11,
+    "category": "Electronics",
+    "brand": "LG",
+    "dealer": "TechStore",
+    "amount": 58676.94,
+    "transaction_date": "2026-03-03"
+  },
+  {
+    "branch_id": 12,
+    "category": "Groceries",
+    "brand": "Aashirvaad",
+    "dealer": "TechStore",
+    "amount": 75477.47,
+    "transaction_date": "2026-03-27"
+  },
+  {
+    "branch_id": 7,
+    "category": "Electronics",
+    "brand": "LG",
+    "dealer": "ElectroWorld",
+    "amount": 83915.69,
+    "transaction_date": "2026-02-27"
+  },
+  {
+    "branch_id": 11,
+    "category": "Electronics",
+    "brand": "LG",
+    "dealer": "SuperMart",
+    "amount": 13316.28,
+    "transaction_date": "2026-03-22"
+  },
+  {
+    "branch_id": 7,
+    "category": "Groceries",
+    "brand": "Aashirvaad",
+    "dealer": "FashionHub",
+    "amount": 67500.63,
+    "transaction_date": "2026-03-15"
+  },
+  {
+    "branch_id": 8,
+    "category": "Groceries",
+    "brand": "Aashirvaad",
+    "dealer": "TechStore",
+    "amount": 14279.7,
+    "transaction_date": "2026-02-21"
+  },
+  {
+    "branch_id": 11,
+    "category": "Groceries",
+    "brand": "Tata",
+    "dealer": "FashionHub",
+    "amount": 31018.33,
+    "transaction_date": "2026-02-08"
+  },
+  {
+    "branch_id": 8,
+    "category": "Electronics",
+    "brand": "LG",
+    "dealer": "FashionHub",
+    "amount": 96581.88,
+    "transaction_date": "2026-01-22"
+  },
+  {
+    "branch_id": 10,
+    "category": "Clothing",
+    "brand": "H&M",
+    "dealer": "SuperMart",
+    "amount": 88673.94,
+    "transaction_date": "2026-03-13"
+  },
+  {
+    "branch_id": 9,
+    "category": "Furniture",
+    "brand": "Ikea",
+    "dealer": "SuperMart",
+    "amount": 93738.58,
+    "transaction_date": "2026-03-01"
+  },
+  {
+    "branch_id": 9,
+    "category": "Groceries",
+    "brand": "Tata",
+    "dealer": "ABC Traders",
+    "amount": 52104.98,
+    "transaction_date": "2026-03-02"
+  },
+  {
+    "branch_id": 13,
+    "category": "Furniture",
+    "brand": "Ikea",
+    "dealer": "FashionHub",
+    "amount": 29556.25,
+    "transaction_date": "2026-03-19"
+  },
+  {
+    "branch_id": 12,
+    "category": "Groceries",
+    "brand": "Tata",
+    "dealer": "DailyNeeds",
+    "amount": 79510.39,
+    "transaction_date": "2026-03-15"
+  },
+  {
+    "branch_id": 10,
+    "category": "Furniture",
+    "brand": "Pepperfry",
+    "dealer": "DailyNeeds",
+    "amount": 61719.69,
+    "transaction_date": "2026-02-17"
+  },
+  {
+    "branch_id": 8,
+    "category": "Clothing",
+    "brand": "Levis",
+    "dealer": "ABC Traders",
+    "amount": 57127.96,
+    "transaction_date": "2026-03-16"
+  },
+  {
+    "branch_id": 11,
+    "category": "Furniture",
+    "brand": "Ikea",
+    "dealer": "SuperMart",
+    "amount": 93921.29,
+    "transaction_date": "2026-01-07"
+  },
+  {
+    "branch_id": 7,
+    "category": "Groceries",
+    "brand": "Tata",
+    "dealer": "DailyNeeds",
+    "amount": 62261.72,
+    "transaction_date": "2026-01-07"
+  },
+  {
+    "branch_id": 11,
+    "category": "Groceries",
+    "brand": "Aashirvaad",
+    "dealer": "ElectroWorld",
+    "amount": 41706.38,
+    "transaction_date": "2026-01-24"
+  },
+  {
+    "branch_id": 11,
+    "category": "Groceries",
+    "brand": "Aashirvaad",
+    "dealer": "ElectroWorld",
+    "amount": 32314.42,
+    "transaction_date": "2026-02-19"
+  },
+  {
+    "branch_id": 13,
+    "category": "Clothing",
+    "brand": "H&M",
+    "dealer": "HomeNeeds",
+    "amount": 23463.28,
+    "transaction_date": "2026-03-21"
+  },
+  {
+    "branch_id": 13,
+    "category": "Groceries",
+    "brand": "Aashirvaad",
+    "dealer": "SuperMart",
+    "amount": 91057.79,
+    "transaction_date": "2026-02-15"
+  },
+  {
+    "branch_id": 8,
+    "category": "Electronics",
+    "brand": "Apple",
+    "dealer": "ElectroWorld",
+    "amount": 42187.49,
+    "transaction_date": "2026-02-08"
+  },
+  {
+    "branch_id": 8,
+    "category": "Furniture",
+    "brand": "UrbanLadder",
+    "dealer": "HomeNeeds",
+    "amount": 37882.22,
+    "transaction_date": "2026-03-03"
+  },
+  {
+    "branch_id": 9,
+    "category": "Electronics",
+    "brand": "OnePlus",
+    "dealer": "DailyNeeds",
+    "amount": 15153.21,
+    "transaction_date": "2026-03-10"
+  },
+  {
+    "branch_id": 13,
+    "category": "Furniture",
+    "brand": "Pepperfry",
+    "dealer": "FashionHub",
+    "amount": 56155.35,
+    "transaction_date": "2026-02-12"
+  },
+  {
+    "branch_id": 7,
+    "category": "Groceries",
+    "brand": "Tata",
+    "dealer": "ABC Traders",
+    "amount": 95899.13,
+    "transaction_date": "2026-03-09"
+  },
+  {
+    "branch_id": 9,
+    "category": "Electronics",
+    "brand": "OnePlus",
+    "dealer": "ElectroWorld",
+    "amount": 25473.77,
+    "transaction_date": "2026-02-12"
+  },
+  {
+    "branch_id": 11,
+    "category": "Groceries",
+    "brand": "Tata",
+    "dealer": "DailyNeeds",
+    "amount": 14716.95,
+    "transaction_date": "2026-01-01"
+  },
+  {
+    "branch_id": 9,
+    "category": "Clothing",
+    "brand": "Zara",
+    "dealer": "ElectroWorld",
+    "amount": 77545.22,
+    "transaction_date": "2026-03-11"
+  },
+  {
+    "branch_id": 11,
+    "category": "Groceries",
+    "brand": "Aashirvaad",
+    "dealer": "ElectroWorld",
+    "amount": 57600.44,
+    "transaction_date": "2026-02-22"
+  },
+  {
+    "branch_id": 8,
+    "category": "Electronics",
+    "brand": "LG",
+    "dealer": "DailyNeeds",
+    "amount": 10895.68,
+    "transaction_date": "2026-03-09"
+  },
+  {
+    "branch_id": 11,
+    "category": "Clothing",
+    "brand": "Levis",
+    "dealer": "HomeNeeds",
+    "amount": 73028.92,
+    "transaction_date": "2026-02-13"
+  },
+  {
+    "branch_id": 8,
+    "category": "Electronics",
+    "brand": "OnePlus",
+    "dealer": "ABC Traders",
+    "amount": 21420.85,
+    "transaction_date": "2026-01-05"
+  },
+  {
+    "branch_id": 12,
+    "category": "Electronics",
+    "brand": "Samsung",
+    "dealer": "ABC Traders",
+    "amount": 92901.82,
+    "transaction_date": "2026-01-18"
+  },
+  {
+    "branch_id": 7,
+    "category": "Groceries",
+    "brand": "Tata",
+    "dealer": "XYZ Distributors",
+    "amount": 40633.03,
+    "transaction_date": "2026-01-07"
+  },
+  {
+    "branch_id": 13,
+    "category": "Furniture",
+    "brand": "Ikea",
+    "dealer": "SuperMart",
+    "amount": 65249.7,
+    "transaction_date": "2026-03-06"
+  },
+  {
+    "branch_id": 8,
+    "category": "Groceries",
+    "brand": "Aashirvaad",
+    "dealer": "SuperMart",
+    "amount": 39813.98,
+    "transaction_date": "2026-02-28"
+  }
+]
